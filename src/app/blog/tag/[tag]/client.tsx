@@ -23,10 +23,10 @@ export function TagSearchClient({ tag }: { tag: string }) {
           <div className="flex flex-col items-center justify-center h-[calc(100vh-200px)] text-2xl text-center">
             No entries found for tag &quot;{params.tag}&quot; 🥴
             <div className="my-10">
-              <Link
-                href="/blog"
-                className="text-[var(--accent)] hover:underline">
-                Go back to blog home
+              <Link href="/blog" className="group">
+                <span className="text-[var(--accent)] group-hover:underline">
+                  Go back to blog home
+                </span>
               </Link>
             </div>
           </div>

@@ -9,7 +9,6 @@ import MenuIcon from '@mui/icons-material/Menu';
 import CloseIcon from '@mui/icons-material/Close';
 import { sitetree } from '@/app/models/sitetree/sitetree';
 import Link from 'next/link';
-import { useRouter } from 'next/navigation';
 import ThemeContext from './theme-context';
 
 const THEME_STORAGE_KEY = 'jacobheater-theme';
@@ -22,7 +21,6 @@ export default function LayoutClient({
   const [theme, setTheme] = useState<string>('dark');
   const [mounted, setMounted] = useState(false);
   const [drawerOpen, setDrawerOpen] = useState(false);
-  const router = useRouter();
 
   useLayoutEffect(() => {
     const savedTheme = window.localStorage.getItem(THEME_STORAGE_KEY);
@@ -74,28 +72,32 @@ export default function LayoutClient({
           setTheme,
         }}>
         <header className="no-print fixed top-0 left-0 right-0 flex justify-between items-center p-4 bg-[var(--background)] z-10 border-b border-[var(--primary)]">
-          <div
-            className={`text-[var(--primary)] text-2xl md:text-4xl cursive cursor-pointer select-none hover:text-[var(--secondary)] transition-colors duration-300`}
-            onClick={() => router.push('/')}>
+          <Link
+            href="/"
+            className="text-[var(--primary)] text-2xl md:text-4xl cursive cursor-pointer select-none hover:text-[var(--secondary)] transition-colors duration-300 rounded-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--primary)]">
             Jacob Heater
-          </div>
+          </Link>
           <nav className="absolute hidden md:block left-1/2 transform -translate-x-1/2">
             <div className="flex space-x-4">
               {sitetree.map((entry) => (
                 <Link
                   key={entry.url}
                   href={entry.url}
-                  className="text-[var(--primary)] hover:text-[var(--secondary)] hover:underline transition-colors duration-300">
+                  className="text-[var(--primary)] hover:text-[var(--secondary)] hover:underline transition-colors duration-300 rounded-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--primary)]">
                   {entry.displayText}
                 </Link>
               ))}
             </div>
           </nav>
           <div className="flex md:hidden">
-            <MenuIcon
-              className="text-[var(--primary)] hover:text-[var(--secondary)] cursor-pointer transition-all duration-300 hover:scale-110 hover:drop-shadow-lg"
+            <button
+              type="button"
+              aria-label="Open menu"
+              aria-expanded={drawerOpen}
               onClick={() => setDrawerOpen(true)}
-            />
+              className="inline-flex items-center justify-center rounded-md p-1 text-[var(--primary)] hover:text-[var(--secondary)] cursor-pointer transition-all duration-300 hover:scale-110 hover:drop-shadow-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--primary)]">
+              <MenuIcon aria-hidden="true" />
+            </button>
           </div>
           <div className="flex items-center space-x-2">
             <Tooltip
@@ -103,13 +105,43 @@ export default function LayoutClient({
               content={`Switch to ${theme === 'light' ? 'dark' : 'light'} mode`}
               className="no-print invisible md:visible"
             />
-            <LightModeIcon />
+            <LightModeIcon aria-hidden="true" />
             {mounted ? (
               <Switch
                 data-tooltip-id="toggle-theme-tooltip"
                 size="medium"
                 checked={theme === 'dark'}
                 onChange={toggleTheme}
+                inputProps={{ 'aria-label': 'Toggle dark mode' }}
+                sx={{
+                  '& .MuiSwitch-switchBase': {
+                    color: 'var(--secondary)',
+                    '&:hover': {
+                      backgroundColor:
+                        'color-mix(in srgb, var(--secondary) 12%, transparent)',
+                    },
+                  },
+                  '& .MuiSwitch-switchBase + .MuiSwitch-track': {
+                    backgroundColor: 'var(--secondary)',
+                    opacity: 0.4,
+                  },
+                  '& .MuiSwitch-switchBase.Mui-checked': {
+                    color: 'var(--primary)',
+                    '&:hover': {
+                      backgroundColor:
+                        'color-mix(in srgb, var(--primary) 12%, transparent)',
+                    },
+                  },
+                  '& .MuiSwitch-switchBase.Mui-checked + .MuiSwitch-track': {
+                    backgroundColor: 'var(--primary)',
+                    opacity: 0.5,
+                  },
+                  '& .MuiSwitch-switchBase.Mui-focusVisible .MuiSwitch-thumb':
+                    {
+                      outline: '2px solid var(--primary)',
+                      outlineOffset: '2px',
+                    },
+                }}
               />
             ) : (
               <span
@@ -135,7 +167,7 @@ export default function LayoutClient({
                 </span>
               </span>
             )}
-            <DarkModeIcon />
+            <DarkModeIcon aria-hidden="true" />
           </div>
         </header>
         <main className="flex-grow flex-shrink-0 py-10 pt-[72px] print:pt-0 print:py-0 w-[90vw] md:w-[70vw] print:w-[95vw] mx-auto">
@@ -158,20 +190,23 @@ export default function LayoutClient({
             <span className="text-xl font-semibold text-[var(--primary)] tracking-wider uppercase">
               Menu
             </span>
-            <CloseIcon
-              className="text-[var(--primary)] hover:text-[var(--secondary)] cursor-pointer transition-colors duration-200"
+            <button
+              type="button"
+              aria-label="Close menu"
               onClick={() => setDrawerOpen(false)}
-            />
+              className="inline-flex items-center justify-center rounded-md p-1 text-[var(--primary)] hover:text-[var(--secondary)] cursor-pointer transition-colors duration-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--primary)]">
+              <CloseIcon aria-hidden="true" />
+            </button>
           </div>
           <nav className="p-3 mt-2">
             {sitetree.map((entry) => (
               <Link
                 key={entry.url}
                 href={entry.url}
-                className="flex items-center p-4 mb-2 rounded-md border-l-4 border-transparent hover:border-[var(--primary)] hover:bg-[var(--primary)] hover:bg-opacity-10 transition-all duration-200 group"
+                className="flex items-center p-4 mb-2 rounded-md border-l-4 border-transparent hover:border-[var(--primary)] hover:bg-[var(--primary)]/10 focus-visible:border-[var(--primary)] focus-visible:bg-[var(--primary)]/10 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--primary)] transition-all duration-200 group"
                 onClick={() => setDrawerOpen(false)}>
-                <entry.icon className="text-2xl mr-4 text-[var(--secondary)] group-hover:text-[var(--primary)] transition-colors duration-200"></entry.icon>
-                <span className="text-lg text-[var(--foreground)] group-hover:text-[var(--primary)] font-medium transition-colors duration-200">
+                <entry.icon className="text-2xl mr-4 text-[var(--secondary)] group-hover:text-[var(--primary)] group-focus-visible:text-[var(--primary)] transition-colors duration-200"></entry.icon>
+                <span className="text-lg text-[var(--foreground)] group-hover:text-[var(--primary)] group-focus-visible:text-[var(--primary)] font-medium transition-colors duration-200">
                   {entry.displayText}
                 </span>
               </Link>

@@ -1,6 +1,7 @@
 import { Metadata } from 'next';
 import { HtmlTitle } from './components/html-title';
 import Image from 'next/image';
+import Link from 'next/link';
 import { resume } from './about/resume/data/resume/resume';
 
 export const metadata: Metadata = {
@@ -80,7 +81,7 @@ export default function Home() {
         />
       </div>
 
-      <div className="prose prose-lg prose-invert mx-auto">
+      <div className="prose prose-lg mx-auto">
         <p className="lead">
           I&apos;m a highly skilled, full stack software engineering leader with
           extensive experience in systems design, software architecture, and
@@ -93,12 +94,12 @@ export default function Home() {
         <p>
           My technical foundation spans multiple domains with particular
           strength in
-          <strong className="text-[var(--cyan-400)] text-[var(--foreground)]">
+          <strong>
             {' '}
             JavaScript ecosystems
           </strong>{' '}
           (React, Angular, Node.js),
-          <strong className="text-[var(--cyan-400)] text-[var(--foreground)]">
+          <strong>
             {' '}
             .NET development
           </strong>{' '}
@@ -127,7 +128,7 @@ export default function Home() {
             href="https://www.npmjs.com/package/system-restore"
             target="_blank"
             rel="noopener noreferrer"
-            className="text-[var(--cyan-400)] hover:text-[var(--cyan-300)]">
+            className="text-[var(--primary)] hover:text-[var(--secondary)]">
             system-restore
           </a>
           , and actively contribute to the developer community. You can find my
@@ -136,7 +137,7 @@ export default function Home() {
             href={resume.github}
             target="_blank"
             rel="noopener noreferrer"
-            className="text-[var(--cyan-400)] hover:text-[var(--cyan-300)]">
+            className="text-[var(--primary)] hover:text-[var(--secondary)]">
             GitHub
           </a>{' '}
           and{' '}
@@ -178,12 +179,12 @@ export default function Home() {
           linked profiles in my resume.
         </p>
 
-        <div className="mt-10 flex justify-center">
-          <a
+        <div className="not-prose mt-10 flex justify-center">
+          <Link
             href="/about/resume"
-            className="inline-flex items-center px-6 py-3 border border-[var(--primary)] text-base font-medium rounded-md shadow-sm text-[var(--foreground)] bg-transparent hover:bg-[var(--secondary)] transition-colors duration-200">
+            className="inline-flex items-center px-6 py-3 border border-[var(--primary)] text-base font-medium rounded-md shadow-sm text-[var(--foreground)] no-underline bg-transparent hover:bg-[var(--secondary)] hover:text-white transition-colors duration-200">
             View Full Resume
-          </a>
+          </Link>
         </div>
       </div>
     </section>

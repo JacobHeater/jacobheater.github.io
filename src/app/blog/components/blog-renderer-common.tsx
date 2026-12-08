@@ -17,6 +17,19 @@ interface BlogRendererCommonProps {
   content: string;
 }
 
+// Outlined button matching src/app/components/button.tsx: hovers to
+// --secondary with white text. Text color is on the inner span (see blog-link).
+const seriesButtonClass =
+  'group items-center px-2 py-1 text-sm border border-[var(--primary)] font-medium rounded shadow-sm bg-transparent hover:bg-[var(--secondary)] transition-colors duration-200';
+const seriesButtonTextClass =
+  'text-[var(--foreground)] group-hover:text-white transition-colors duration-200';
+
+/**
+ * Renders a blog article (title, meta, description, markdown body) as a single
+ * `.prose` article. UI chrome inside it is marked `not-prose`. Width is
+ * controlled by the caller's column container, so prose's own max-width is
+ * disabled here to avoid a double cap.
+ */
 export function BlogRendererCommon({
   blog,
   backArrow = true,
@@ -34,50 +47,53 @@ export function BlogRendererCommon({
   return (
     <>
       {autoSetHtmlTitle && <HtmlTitle title={`Blog | ${blog.title}`} />}
-      <div className={`${className}`}>
+      <article className={`prose max-w-none break-words ${className ?? ''}`}>
         {dividerBar && (
-          <DividerBar
-            barStyle={{
-              margin: '0 0 3rem 0',
-            }}
-          />
+          <div className="not-prose">
+            <DividerBar
+              barStyle={{
+                margin: '0 0 3rem 0',
+              }}
+            />
+          </div>
         )}
         {backArrow && (
-          <div className="py-8 flex items-center">
-            <Link href="/blog" className="hover:underline flex items-center gap-1">
+          <div className="not-prose py-8 flex items-center">
+            <Link href="/blog" className="group flex items-center gap-1">
               <ChevronLeft className="w-5 h-5" />
-              Back
+              <span className="group-hover:underline">Back</span>
             </Link>
           </div>
         )}
-        <div className="text-4xl font-bold mb-4 flex flex-row items-center">
+        <div className="not-prose text-4xl font-bold mb-4 flex flex-row items-center text-[var(--foreground)]">
           {blog.title}
           {isSeries && (
             <>
-              <span className="ml-6 px-2 py-1 text-sm bg-[var(--primary)] text-white rounded cursor-default select-none">
+              <span className="ml-6 px-2 py-1 text-sm bg-[var(--primary)] text-[var(--background)] rounded cursor-default select-none">
                 Series
               </span>
               {seriesButtonVisible && (
-                <>
-                  <Link prefetch={true} href={`/blog/series/${blogPath}`} className="hidden md:inline-flex items-center ml-4 px-2 py-1 text-sm border border-[var(--primary)] font-medium rounded shadow-sm text-[var(--foreground)] bg-transparent hover:bg-[var(--secondary)] transition-colors duration-200">
-                    Read the Series
-                  </Link>
-                </>
+                <Link
+                  prefetch={true}
+                  href={`/blog/series/${blogPath}`}
+                  className={`hidden md:inline-flex ml-4 ${seriesButtonClass}`}>
+                  <span className={seriesButtonTextClass}>Read the Series</span>
+                </Link>
               )}
             </>
           )}
         </div>
         {seriesButtonVisible && (
-          <div className="block md:hidden w-full my-8">
+          <div className="not-prose block md:hidden w-full my-8">
             <Link
               prefetch={true}
               href={`/blog/series/${blogPath}`}
-              className="w-full px-2 py-1 text-sm border border-[var(--primary)] font-medium rounded shadow-sm text-[var(--foreground)] bg-transparent hover:bg-[var(--secondary)] transition-colors duration-200">
-              Read the Series
+              className={`inline-flex ${seriesButtonClass}`}>
+              <span className={seriesButtonTextClass}>Read the Series</span>
             </Link>
           </div>
         )}
-        <div className="mb-4 flex flex-col gap-2 sm:flex-row sm:items-center">
+        <div className="not-prose mb-4 flex flex-col gap-2 sm:flex-row sm:items-center">
           <div>
             <span className="font-bold">Published on:&nbsp;</span>
             <span className="text-[var(--accent)]">
@@ -101,11 +117,13 @@ export function BlogRendererCommon({
             </div>
           )}
         </div>
-        {blog.description && <p className="mb-8 italic">{blog.description}</p>}
-        <div className="prose flex flex-col break-words">
+        {blog.description && (
+          <p className="not-prose mb-8 italic">{blog.description}</p>
+        )}
+        <div>
           <MarkdownViewer>{content}</MarkdownViewer>
         </div>
-      </div>
+      </article>
     </>
   );
 }

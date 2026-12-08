@@ -25,8 +25,8 @@ export function RenderTree({
         style={{ paddingLeft: `${level * 2}rem` }}>
         <Link
           href={`/blog${entry.path}`}
-          className="text-primary hover:underline flex items-center gap-2 flex-1 min-w-0">
-          <span className="text-lg font-medium break-words md:flex-[0.7] flex-1 min-w-0">
+          className="group flex items-center gap-2 flex-1 min-w-0">
+          <span className="text-lg font-medium break-words md:flex-[0.7] flex-1 min-w-0 text-[var(--primary)] group-hover:underline">
             {entry.title}
             {children && children.length > 0 && (
               <span className="ml-3 px-[6px] py-[3px] bg-[var(--primary)] text-[var(--background)] text-xs rounded select-none">
@@ -59,8 +59,8 @@ export function RenderFlat({ entries }: { entries: BlogEntry[] }) {
           <div className="pt-2 flex items-center" /* no paddingLeft for flat */>
             <Link
               href={`/blog${entry.path}`}
-              className="text-primary hover:underline flex items-center gap-2 flex-1 min-w-0">
-              <span className="text-lg font-medium break-words md:flex-[0.7] flex-1 min-w-0">
+              className="group flex items-center gap-2 flex-1 min-w-0">
+              <span className="text-lg font-medium break-words md:flex-[0.7] flex-1 min-w-0 text-[var(--primary)] group-hover:underline">
                 {entry.title}
               </span>
             </Link>

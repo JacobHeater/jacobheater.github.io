@@ -1,7 +1,6 @@
 import type { Metadata } from 'next';
-import { Geist, Geist_Mono } from 'next/font/google';
+import { Geist, Geist_Mono, Whisper } from 'next/font/google';
 import './globals.css';
-import './fonts.css';
 import LayoutClient from './layout-client';
 
 const geistSans = Geist({
@@ -11,6 +10,13 @@ const geistSans = Geist({
 
 const geistMono = Geist_Mono({
   variable: '--font-geist-mono',
+  subsets: ['latin'],
+});
+
+// Logo script font (used by the .cursive class)
+const whisper = Whisper({
+  variable: '--font-whisper',
+  weight: '400',
   subsets: ['latin'],
 });
 
@@ -65,9 +71,11 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html
+      lang="en"
+      className={`${geistSans.variable} ${geistMono.variable} ${whisper.variable}`}>
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased bg-background text-foreground relative flex flex-col min-h-[calc(100vh-74px)] dark print:m-0 print:p-0`}>
+        className={`antialiased bg-background text-foreground relative flex flex-col min-h-[calc(100vh-74px)] dark print:m-0 print:p-0`}>
         <script dangerouslySetInnerHTML={{ __html: themeInitScript }} />
         <LayoutClient>{children}</LayoutClient>
       </body>

@@ -9,32 +9,25 @@ import { DividerBar } from '@/app/about/resume/components/divider-bar';
 import { Tooltip } from '@/app/components/tooltip/tooltip';
 
 interface CodeBlockProps {
-  className?: string;
-  children: React.ReactNode;
-  inline?: boolean;
+  children?: React.ReactNode;
 }
 
-function CodeBlock({ className, children, inline }: CodeBlockProps) {
-  const match = /language-(\w+)/.exec(className || '');
-
-  if (inline || !match) {
-    return (
-      <pre className="p-2 overflow-auto text-wrap inline bg-[var(--gray-200)] text-[var(--foreground)] rounded">
-        <code className={className}>{children}</code>
-      </pre>
-    );
-  }
-
+/**
+ * Fenced code block wrapper. react-markdown renders fenced blocks as
+ * <pre><code>; inline code is a bare <code> (styled in globals.css via
+ * `.markdown-body :not(pre) > code`).
+ */
+function CodeBlock({ children }: CodeBlockProps) {
   return (
-    <pre className="my-4 p-4 overflow-x-auto bg-[var(--gray-900)] text-[var(--gray-100)] rounded">
-      <code className={className}>{children}</code>
+    <pre className="p-4 overflow-x-auto rounded bg-[var(--code-bg)] text-[var(--code-fg)]">
+      {children}
     </pre>
   );
 }
 
 export function MarkdownViewer({ children }: { children: React.ReactNode }) {
   return (
-    <div className={'hljs-light'}>
+    <div className="markdown-body">
       <ReactMarkdown
         skipHtml={false}
         remarkPlugins={[remarkGfm, remarkMath]}
@@ -42,14 +35,12 @@ export function MarkdownViewer({ children }: { children: React.ReactNode }) {
         components={{
           p: ({ ...props }) => <div className="my-4" {...props} />,
           hr: ({ ...props }) => <DividerBar {...props} />,
-          code: ({ className, children: codeChildren, node, ...props }) => {
-            const inline = node?.properties?.inline;
-            return (
-              <CodeBlock className={className} inline={!!inline} {...props}>
-                {codeChildren}
-              </CodeBlock>
-            );
-          },
+          pre: ({ children: preChildren }) => (
+            <CodeBlock>{preChildren}</CodeBlock>
+          ),
+          code: ({ className, children: codeChildren }) => (
+            <code className={className}>{codeChildren}</code>
+          ),
           table: ({ ...props }) => (
             <table
               className="table-auto border-collapse border border-[var(--gray-600)] w-full"
@@ -75,46 +66,11 @@ export function MarkdownViewer({ children }: { children: React.ReactNode }) {
           td: ({ ...props }) => (
             <td className="border px-4 py-2 border-[var(--gray-500)]" {...props} />
           ),
-          blockquote: ({ ...props }) => (
-            <blockquote
-              className="border-l-4 pl-4 my-4 ml-4 text-[var(--foreground)]"
-              style={{
-                borderColor: 'var(--accent)',
-              }}
-              {...props}
-            />
-          ),
+          blockquote: ({ ...props }) => <blockquote className="ml-4" {...props} />,
+          // Headings, lists, and links use prose spacing; colors/sizes come
+          // from the .markdown-body rules in globals.css.
           a: ({ ...props }) => (
-            <a
-              className="hover:underline text-[var(--primary)]"
-              target="_blank"
-              rel="noopener noreferrer"
-              {...props}
-            />
-          ),
-          ul: ({ ...props }) => (
-            <ul className="list-disc ml-4 my-4" {...props} />
-          ),
-          ol: ({ ...props }) => (
-            <ol className="list-decimal ml-4 my-4" {...props} />
-          ),
-          h1: ({ ...props }) => (
-            <h1 className="text-4xl font-bold my-4 text-[var(--primary)]" {...props} />
-          ),
-          h2: ({ ...props }) => (
-            <h2 className="text-3xl font-semibold my-3 text-[var(--primary)]" {...props} />
-          ),
-          h3: ({ ...props }) => (
-            <h3 className="text-2xl font-medium my-2 text-[var(--primary)]" {...props} />
-          ),
-          h4: ({ ...props }) => (
-            <h4 className="text-xl font-medium my-2 text-[var(--primary)]" {...props} />
-          ),
-          h5: ({ ...props }) => (
-            <h5 className="text-lg font-medium my-1 text-[var(--primary)]" {...props} />
-          ),
-          h6: ({ ...props }) => (
-            <h6 className="text-base font-medium my-1 text-[var(--primary)]" {...props} />
+            <a target="_blank" rel="noopener noreferrer" {...props} />
           ),
           img: ({ ...props }) => (
             <Image
