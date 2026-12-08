@@ -303,7 +303,7 @@ export default function ResumePdfDocument({
       title={`${data.fullName} - Resume`}
       author={data.fullName}
       subject="Professional Resume"
-      keywords="staff software engineer, TypeScript, React, Node.js, C#, Python, AWS, Docker, Kubernetes, SOAR, cybersecurity">
+      keywords={`${data.title.toLowerCase()}, TypeScript, React, Next.js, Node.js, C#, Python, AWS, Azure, GCP, Docker, Kubernetes, Terraform, SOAR, cybersecurity`}>
       <Page size="A4" style={styles.page}>
         {/* Header */}
         <View style={styles.header}>

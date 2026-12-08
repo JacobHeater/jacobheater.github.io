@@ -9,7 +9,6 @@ module.exports = {
     '/': 1.0,
     '/about/resume': 0.9,
     '/blog': 0.8,
-    '/tools': 0.7,
   },
   robotsTxtOptions: {
     policies: [
@@ -27,16 +26,6 @@ module.exports = {
         loc: path,
         changefreq: 'monthly',
         priority: 0.6,
-        lastmod: config.autoLastmod ? new Date().toISOString() : undefined,
-      };
-    }
-
-    // Custom transform for tool pages
-    if (path.startsWith('/tools/')) {
-      return {
-        loc: path,
-        changefreq: 'monthly',
-        priority: 0.5,
         lastmod: config.autoLastmod ? new Date().toISOString() : undefined,
       };
     }

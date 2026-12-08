@@ -1,11 +1,12 @@
 import { Metadata } from 'next';
 import { HtmlTitle } from './components/html-title';
 import Image from 'next/image';
+import { resume } from './about/resume/data/resume/resume';
 
 export const metadata: Metadata = {
   title: 'Jacob Heater - Principal Software Engineer',
   description:
-    'Principal Software Engineer with 12+ years experience in full-stack development, system architecture, and team leadership. Expert in React, Node.js, C#/.NET, Python, AWS, Azure, and Kubernetes.',
+    'Principal Software Engineer with 13+ years of experience in full-stack development, system architecture, and team leadership. Expert in TypeScript, React, Next.js, Node.js, C#/.NET, Python, AWS, Azure, GCP, and Kubernetes.',
   keywords: [
     'Jacob Heater',
     'Principal Software Engineer',
@@ -15,28 +16,30 @@ export const metadata: Metadata = {
     'React',
     'Node.js',
     'TypeScript',
+    'Next.js',
     'C#',
     '.NET',
     'Python',
     'AWS',
     'Azure',
+    'GCP',
     'Kubernetes',
     'Docker',
     'System Design',
-    'Washington DC',
+    'Washington DC Metro Area',
     'Remote Work',
   ],
   openGraph: {
     title: 'Jacob Heater - Principal Software Engineer',
     description:
-      'Principal Software Engineer with 12+ years experience in full-stack development, system architecture, and team leadership.',
+      'Principal Software Engineer with 13+ years of experience in full-stack development, system architecture, and team leadership.',
     type: 'website',
     url: 'https://jacobheater.com/',
     images: [
       {
         url: 'https://jacobheater.com/portrait.jpg',
-        width: 1200,
-        height: 630,
+        width: 1128,
+        height: 1128,
         alt: 'Jacob Heater - Principal Software Engineer',
       },
     ],
@@ -45,7 +48,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Jacob Heater - Principal Software Engineer',
     description:
-      'Principal Software Engineer with 12+ years experience in full-stack development, system architecture, and team leadership.',
+      'Principal Software Engineer with 13+ years of experience in full-stack development, system architecture, and team leadership.',
     images: ['https://jacobheater.com/portrait.jpg'],
   },
   alternates: {
@@ -82,7 +85,7 @@ export default function Home() {
           I&apos;m a highly skilled, full stack software engineering leader with
           extensive experience in systems design, software architecture, and
           team leadership. With over a decade of industry experience across
-          cybersecurity, legal tech, and government sectors, I bring technical
+          cybersecurity, healthcare, legal tech, and government sectors, I bring technical
           expertise and leadership skills to every project.
         </p>
 
@@ -110,8 +113,8 @@ export default function Home() {
         <p>
           My career path has taken me from software development to software
           development consulting; freelance development to senior engineering
-          and management positions at companies like Expel, Swimlane, and
-          Cofense. Throughout this journey, I&apos;ve maintained a commitment to
+          and management positions at companies like CVS Health, Expel,
+          Swimlane, and Cofense. Throughout this journey, I&apos;ve maintained a commitment to
           clean code, effective team leadership, and continuous learning.
         </p>
 
@@ -130,7 +133,7 @@ export default function Home() {
           , and actively contribute to the developer community. You can find my
           work on{' '}
           <a
-            href="https://github.com/jacobheater/"
+            href={resume.github}
             target="_blank"
             rel="noopener noreferrer"
             className="text-[var(--cyan-400)] hover:text-[var(--cyan-300)]">
@@ -166,8 +169,8 @@ export default function Home() {
         <h2 className="text-2xl font-bold mt-8 mb-4">Education & Work Style</h2>
         <p>
           I hold a degree from George Mason University where I graduated Cum
-          Laude. I currently work remotely and am based in the Washington DC
-          Metro Area.
+          Laude. I work remotely and am based in the Washington DC Metro
+          Area.
         </p>
 
         <p className="italic mt-8">

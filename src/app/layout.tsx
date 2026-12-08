@@ -1,3 +1,4 @@
+import type { Metadata } from 'next';
 import { Geist, Geist_Mono } from 'next/font/google';
 import './globals.css';
 import './fonts.css';
@@ -13,17 +14,22 @@ const geistMono = Geist_Mono({
   subsets: ['latin'],
 });
 
-export const metadata = {
+export const metadata: Metadata = {
+  metadataBase: new URL('https://jacobheater.com'),
+  title: {
+    default: 'Jacob Heater - Principal Software Engineer',
+    template: '%s',
+  },
   description:
-    "Jacob Heater's personal website, resume, blog, and portfolio. Principal Software Engineer based in the D.C. Metro Area. Explore blog entries on technology, theology, apologetics, rational faith, and more.",
+    "Jacob Heater's personal website, resume, blog, and portfolio. Principal Software Engineer based in the Washington DC Metro Area. Explore blog entries on technology, theology, apologetics, rational faith, and more.",
   keywords:
-    'Jacob Heater, software engineer, engineering manager, Principal Software Engineer, resume, blog, portfolio, JavaScript, TypeScript, React, Next.js, D.C. Metro, open source, technology, leadership, theology, apologetics, rational theology, revelation, reorganization, faith, Christianity, cloud, DevOps, AWS, Azure, Docker, Kubernetes, CI/CD, Agile, Scrum, Kanban, management, servant leadership, system-restore, npm, StackOverflow, HackerRank, LinkedIn',
+    'Jacob Heater, software engineer, engineering manager, Principal Software Engineer, resume, blog, portfolio, JavaScript, TypeScript, React, Next.js, Node.js, C#, .NET, Python, Washington DC Metro Area, open source, technology, leadership, theology, apologetics, rational theology, revelation, reorganization, faith, Christianity, cloud, DevOps, AWS, Azure, GCP, Docker, Kubernetes, Terraform, CI/CD, Agile, Scrum, management, servant leadership, system-restore, npm, StackOverflow, HackerRank, LinkedIn',
   authors: [{ name: 'Jacob Heater' }],
   robots: 'index, follow',
   openGraph: {
     title: 'Jacob Heater - Principal Software Engineer',
     description:
-      "Jacob Heater's personal website, resume, blog, and portfolio. Principal Software Engineer based in the D.C. Metro Area. Explore blog entries on technology, theology, apologetics, rational faith, and more.",
+      "Jacob Heater's personal website, resume, blog, and portfolio. Principal Software Engineer based in the Washington DC Metro Area. Explore blog entries on technology, theology, apologetics, rational faith, and more.",
     type: 'website',
     url: 'https://jacobheater.com/',
     images: [
@@ -36,7 +42,7 @@ export const metadata = {
     card: 'summary_large_image',
     title: 'Jacob Heater - Principal Software Engineer',
     description:
-      "Jacob Heater's personal website, resume, blog, and portfolio. Principal Software Engineer based in the D.C. Metro Area. Explore blog entries on technology, theology, apologetics, rational faith, and more.",
+      "Jacob Heater's personal website, resume, blog, and portfolio. Principal Software Engineer based in the Washington DC Metro Area. Explore blog entries on technology, theology, apologetics, rational faith, and more.",
     images: ['https://jacobheater.com/portrait.jpg'],
   },
 };

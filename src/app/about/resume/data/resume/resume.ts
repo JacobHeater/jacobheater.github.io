@@ -10,13 +10,13 @@ export const resume: IResume = {
   linkedIn: 'https://www.linkedin.com/in/jacobheater',
   website: 'https://jacobheater.com',
   github: 'https://github.com/jacobheater',
-  professionalSummary: 'Principal Software Engineer with 13+ years of experience delivering full-stack production software using TypeScript, JavaScript, C#, Python, React, Next.js, Angular, and Node.js on AWS, GCP, and Azure. Over 8 years of hands-on Node.js experience and 7+ years building production React applications across enterprise SaaS platforms. Proven track record of building scalable REST APIs, microservices, and multitenant web applications for enterprise customers; designing shared SDKs and reusable frameworks; and containerizing services with Docker, Kubernetes, and Terraform. Prior experience as Senior Engineering Manager at Expel, managing 7 direct reports, partnering with PM and PO to run the full Agile SDLC, and building internal velocity and team health tooling to drive data-informed planning. Experienced with relational and NoSQL databases including PostgreSQL, SQL Server, MongoDB, and Redis — with 10+ years of schema design and data contract work spanning all of these — and message brokers including RabbitMQ.',
+  professionalSummary: 'Principal Software Engineer with 13+ years of experience delivering full-stack production software using TypeScript, JavaScript, C#, Python, React, Next.js, Angular, and Node.js on AWS, GCP, and Azure. Over 8 years of hands-on Node.js experience and a track record of building production React and Next.js applications across enterprise SaaS platforms. Proven track record of building scalable REST APIs, microservices, and multitenant web applications for enterprise customers; designing shared SDKs and reusable frameworks; and containerizing services with Docker, Kubernetes, and Terraform. Prior engineering leadership experience as Senior Engineering Manager at Expel and Engineering Manager at Swimlane, managing up to 7 direct reports, partnering with PM and PO to run the full Agile SDLC, and building internal velocity and team health tooling to drive data-informed planning. Experienced with relational and NoSQL databases including PostgreSQL, SQL Server, MongoDB, and Redis — with 10+ years of schema design and data contract work spanning all of these — and message brokers including RabbitMQ.',
   professionalSummaryBullets: [
     'Principal Software Engineer with 13+ years building full-stack production software across TypeScript, JavaScript, C#, and Python on AWS, GCP, and Azure.',
-    '8+ years of hands-on Node.js experience and 7+ years delivering production React/Next.js applications for enterprise SaaS platforms.',
+    '8+ years of hands-on Node.js experience delivering production services, plus production React/Next.js applications for enterprise SaaS platforms.',
     'Designed and implemented scalable REST APIs, microservices, and multitenant web applications; created shared SDKs and reusable frameworks.',
     'Containerized and operated services using Docker, Kubernetes, and Terraform; built CI/CD pipelines and infrastructure automation.',
-    'Former Senior Engineering Manager at Expel — managed 7 direct reports and partnered with PM/PO to run the Agile SDLC and internal engineering tooling.',
+    'Former Senior Engineering Manager at Expel and Engineering Manager at Swimlane — managed up to 7 direct reports and partnered with PM/PO to run the Agile SDLC and internal engineering tooling.',
     'Experienced with relational and NoSQL databases (PostgreSQL, SQL Server, MongoDB, Redis) with 10+ years of schema design and data-contract work; worked with message brokers such as RabbitMQ.',
   ],
   skills: [
@@ -65,7 +65,7 @@ export const resume: IResume = {
         'Engineered a dual-language rules engine with parity enforced by a shared test harness executing the same test cases against both TypeScript and Python implementations.',
         'Designed and built SOAR components, alert enrichment tools, and analyst automations in Node.js and Python — including CrowdStrike-specific automations that reduced MTTD by 50% and MTTR by 20% for that alert class.',
         'Spearheaded the design of a shared Python SDK consumed across Python projects and Databricks, built on abstract base classes with standardized request/response models and CRUD interfaces.',
-        'Using Python SDK pattern, built a custom Chronicle SDK that was used in a Databricks notebook for an HR usecase that saved analysts 10 hours per week of manual work.',
+        'Using the Python SDK pattern, built a custom Chronicle SDK used in a Databricks notebook for an HR use case, saving analysts 10 hours per week of manual work.',
         'Stood up a scrum team from scratch — establishing full scrum practices, predictable velocity, and metrics-based capacity planning; the team never missed a commitment.',
       ],
       technicalSkills: [
@@ -157,7 +157,7 @@ export const resume: IResume = {
       ],
     },
     {
-      company: 'COFENSE',
+      company: 'Cofense',
       title: 'Software Engineer II',
       startDate: new Date(2017, 7),
       endDate: new Date(2019, 5),

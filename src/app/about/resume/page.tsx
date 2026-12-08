@@ -30,23 +30,24 @@ const structuredData = {
   jobTitle: resume.title,
   description: resume.professionalSummary,
   url: resume.website,
-  sameAs: [resume.linkedIn, resume.github, resume.website],
+  image: `${resume.website}/portrait.jpg`,
+  sameAs: [resume.linkedIn, resume.github],
   address: {
     '@type': 'PostalAddress',
-    addressRegion: 'Washington DC Metro Area',
+    addressRegion: resume.location,
     addressCountry: 'US',
   },
-  knowsAbout: [
-    'TypeScript', 'JavaScript', 'C#', '.NET', 'Python', 'Java', 'SQL',
-    'React', 'Next.js', 'Angular', 'Node.js', 'Express',
-    'REST APIs', 'Microservices', 'SignalR',
-    'Docker', 'Kubernetes', 'Terraform', 'CI/CD', 'AWS', 'Azure', 'GCP',
-    'MongoDB', 'SQL Server', 'Entity Framework', 'Databricks',
-    'SOAR', 'SOC Automation', 'Swimlane', 'Phishing Analysis',
-    'Agile', 'Scrum', 'Jira', 'Git',
-    'Unit Testing', 'Integration Testing', 'End-to-End Testing',
-    'Software Architecture', 'System Design',
-  ],
+  alumniOf: resume.education.map((edu) => ({
+    '@type': 'CollegeOrUniversity',
+    name: edu.school,
+  })),
+  knowsAbout: Array.from(
+    new Set([
+      ...resume.skills.flatMap((s) => s.items),
+      'Software Architecture',
+      'System Design',
+    ])
+  ),
 };
 
 export default function ResumePage() {
@@ -142,11 +143,7 @@ function ResumePageContent() {
         className="min-h-screen pt-6 pb-8 max-w-4xl mx-auto px-4 sm:px-6 text-[var(--foreground)]"
         itemScope
         itemType="https://schema.org/Person">
-        <HtmlTitle title={`Jacob Heater | ${resume.title} - Resume`} />
-        <meta
-          name="description"
-          content="Staff Software Engineer with 13+ years experience in TypeScript, React, Node.js, C#/.NET, Python, AWS, Azure, GCP, Docker, Kubernetes, and Terraform. Expert in full-stack development, microservices, CI/CD, cybersecurity platforms, and SOAR."
-        />
+        <HtmlTitle title={`Resume - ${resume.fullName}`} />
 
         <header className="mb-6 print:mb-4 pb-4">
           <h1
@@ -238,6 +235,9 @@ function ResumePageContent() {
                     itemProp="credentialCategory">
                     {edu.degree}
                   </h3>
+                  {edu.fieldOfStudy && (
+                    <p className="text-sm text-[var(--gray-800)]">{edu.fieldOfStudy}</p>
+                  )}
                   <p className="text-sm text-[var(--gray-700)]">{edu.school}</p>
                   {edu.honors && (
                     <p className="text-xs font-medium text-[var(--gray-800)]">
