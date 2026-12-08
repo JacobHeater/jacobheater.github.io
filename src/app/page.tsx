@@ -85,7 +85,7 @@ export default function Home() {
           I&apos;m a highly skilled, full stack software engineering leader with
           extensive experience in systems design, software architecture, and
           team leadership. With over a decade of industry experience across
-          cybersecurity, healthcare, legal tech, and government sectors, I bring technical
+          cybersecurity, healthcare, geospatial, legal tech, and government sectors, I bring technical
           expertise and leadership skills to every project.
         </p>
 
@@ -113,8 +113,8 @@ export default function Home() {
         <p>
           My career path has taken me from software development to software
           development consulting; freelance development to senior engineering
-          and management positions at companies like CVS Health, Expel,
-          Swimlane, and Cofense. Throughout this journey, I&apos;ve maintained a commitment to
+          and management positions at companies like GeoMarvel, CVS Health,
+          Expel, Swimlane, and Cofense. Throughout this journey, I&apos;ve maintained a commitment to
           clean code, effective team leadership, and continuous learning.
         </p>
 
@@ -169,8 +169,8 @@ export default function Home() {
         <h2 className="text-2xl font-bold mt-8 mb-4">Education & Work Style</h2>
         <p>
           I hold a degree from George Mason University where I graduated Cum
-          Laude. I work remotely and am based in the Washington DC Metro
-          Area.
+          Laude. I currently work remotely and am based in the Washington DC
+          Metro Area.
         </p>
 
         <p className="italic mt-8">
