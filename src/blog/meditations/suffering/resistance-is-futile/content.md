@@ -42,7 +42,7 @@ _obese_. Yet we look in the mirror and call it "overweight." Obesity is
 seriously dangerous to your health, and padding it with comfy language does us
 far more harm than good.
 
-Weight is just one example; there are plenty. If we're honest, we talk to
+Obesity is just one example; there are plenty. If we're honest, we talk to
 ourselves in that padded way because we don't want to do the work. Change is
 hard! But since when was hard work bad? I bet you work hard at your 9-to-5,
 because if you don't, you'll lose your job. When was the last time you gave your
