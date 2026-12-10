@@ -24,29 +24,29 @@
 
 **If you restart the dev server, you're doing it wrong!** Hot reloading handles all code updates automatically.
 
-## 🚨 CRITICAL WARNING: DO NOT RUN NPM RUN BUILD 🚨
+## 🚨 CRITICAL WARNING: DO NOT RUN pnpm run BUILD 🚨
 
-**DO NOT RUN `npm run build` WHEN MAKING CHANGES BECAUSE IT IS SLOW AND UNNECESSARY WITH HOT RELOADING!**
+**DO NOT RUN `pnpm run build` WHEN MAKING CHANGES BECAUSE IT IS SLOW AND UNNECESSARY WITH HOT RELOADING!**
 
-## 🚨 CRITICAL WARNING: DO NOT RUN NPM RUN BUILD 🚨
+## 🚨 CRITICAL WARNING: DO NOT RUN pnpm run BUILD 🚨
 
-**DO NOT RUN `npm run build` WHEN MAKING CHANGES BECAUSE IT IS SLOW AND UNNECESSARY WITH HOT RELOADING!**
+**DO NOT RUN `pnpm run build` WHEN MAKING CHANGES BECAUSE IT IS SLOW AND UNNECESSARY WITH HOT RELOADING!**
 
-## 🚨 CRITICAL WARNING: DO NOT RUN NPM RUN BUILD 🚨
+## 🚨 CRITICAL WARNING: DO NOT RUN pnpm run BUILD 🚨
 
-**DO NOT RUN `npm run build` WHEN MAKING CHANGES BECAUSE IT IS SLOW AND UNNECESSARY WITH HOT RELOADING!**
+**DO NOT RUN `pnpm run build` WHEN MAKING CHANGES BECAUSE IT IS SLOW AND UNNECESSARY WITH HOT RELOADING!**
 
-## 🚨 CRITICAL WARNING: DO NOT RUN NPM RUN BUILD 🚨
+## 🚨 CRITICAL WARNING: DO NOT RUN pnpm run BUILD 🚨
 
-**DO NOT RUN `npm run build` WHEN MAKING CHANGES BECAUSE IT IS SLOW AND UNNECESSARY WITH HOT RELOADING!**
+**DO NOT RUN `pnpm run build` WHEN MAKING CHANGES BECAUSE IT IS SLOW AND UNNECESSARY WITH HOT RELOADING!**
 
-## 🚨 CRITICAL WARNING: DO NOT RUN NPM RUN BUILD 🚨
+## 🚨 CRITICAL WARNING: DO NOT RUN pnpm run BUILD 🚨
 
-**DO NOT RUN `npm run build` WHEN MAKING CHANGES BECAUSE IT IS SLOW AND UNNECESSARY WITH HOT RELOADING!**
+**DO NOT RUN `pnpm run build` WHEN MAKING CHANGES BECAUSE IT IS SLOW AND UNNECESSARY WITH HOT RELOADING!**
 
-## 🚨 CRITICAL WARNING: DO NOT RUN NPM RUN BUILD 🚨
+## 🚨 CRITICAL WARNING: DO NOT RUN pnpm run BUILD 🚨
 
-**DO NOT RUN `npm run build` WHEN MAKING CHANGES BECAUSE IT IS SLOW AND UNNECESSARY WITH HOT RELOADING!**
+**DO NOT RUN `pnpm run build` WHEN MAKING CHANGES BECAUSE IT IS SLOW AND UNNECESSARY WITH HOT RELOADING!**
 
 ---
 
@@ -70,13 +70,13 @@ This repository hosts a Next.js application using the App Router, TypeScript, an
 ### ⚠️  CRITICAL: Development Server Management
 - **🚫 NEVER RESTART**: The dev server has HOT RELOADING - code changes apply instantly
 - **🚫 NEVER KILL**: The dev server process - let it run continuously
-- **✅ ONE TIME ONLY**: Run `npm run dev` once at the start of development session
+- **✅ ONE TIME ONLY**: Run `pnpm run dev` once at the start of development session
 - **✅ TRUST HOT RELOAD**: All file changes are automatically reflected
 
-- **Local Development**: Run `npm run dev` (starts on http://localhost:3000 with hot reloading enabled - no server restart needed for code changes)
-- **Build**: `npm run build` (produces optimized production build)
-- **Start Production**: `npm run start` (serves built app)
-- **Linting**: `npm run lint` (ESLint with Next.js config)
+- **Local Development**: Run `pnpm run dev` (starts on http://localhost:3000 with hot reloading enabled - no server restart needed for code changes)
+- **Build**: `pnpm run build` (produces optimized production build)
+- **Start Production**: `pnpm run start` (serves built app)
+- **Linting**: `pnpm run lint` (ESLint with Next.js config)
 - **No Custom Scripts**: Stick to standard Next.js scripts.
 
 ## Project Conventions

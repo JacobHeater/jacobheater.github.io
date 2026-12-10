@@ -1,4 +1,4 @@
-import { DividerBar } from './divider-bar';
+import { DividerBar } from '@/app/components/divider-bar';
 
 interface HeadingProps {
   text: string;

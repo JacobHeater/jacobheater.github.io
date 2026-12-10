@@ -24,7 +24,7 @@ export function TagSearchClient({ tag }: { tag: string }) {
             No entries found for tag &quot;{params.tag}&quot; 🥴
             <div className="my-10">
               <Link href="/blog" className="group">
-                <span className="text-[var(--accent)] group-hover:underline">
+                <span className="text-primary underline-offset-4 group-hover:underline">
                   Go back to blog home
                 </span>
               </Link>

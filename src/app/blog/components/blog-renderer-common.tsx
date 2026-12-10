@@ -3,8 +3,10 @@ import { MarkdownViewer } from '@/app/components/markdown/markdown-viewer';
 import { BlogEntry } from '../models/blog-entry';
 import { HtmlTitle } from '@/app/components/html-title';
 import Link from 'next/link';
-import { DividerBar } from '@/app/about/resume/components/divider-bar';
+import { DividerBar } from '@/app/components/divider-bar';
 import { ChevronLeft } from '@mui/icons-material';
+import { Badge } from '@/app/components/badge';
+import { buttonClasses } from '@/app/components/button';
 
 interface BlogRendererCommonProps {
   blog: BlogEntry;
@@ -17,12 +19,7 @@ interface BlogRendererCommonProps {
   content: string;
 }
 
-// Outlined button matching src/app/components/button.tsx: hovers to
-// --secondary with white text. Text color is on the inner span (see blog-link).
-const seriesButtonClass =
-  'group items-center px-2 py-1 text-sm border border-[var(--primary)] font-medium rounded shadow-sm bg-transparent hover:bg-[var(--secondary)] transition-colors duration-200';
-const seriesButtonTextClass =
-  'text-[var(--foreground)] group-hover:text-white transition-colors duration-200';
+const seriesButtonClass = buttonClasses({ variant: 'secondary', size: 'sm' });
 
 /**
  * Renders a blog article (title, meta, description, markdown body) as a single
@@ -59,25 +56,25 @@ export function BlogRendererCommon({
         )}
         {backArrow && (
           <div className="not-prose py-8 flex items-center">
-            <Link href="/blog" className="group flex items-center gap-1">
-              <ChevronLeft className="w-5 h-5" />
-              <span className="group-hover:underline">Back</span>
+            <Link
+              href="/blog"
+              className="group -ml-1 flex items-center gap-0.5 text-sm font-medium text-muted hover:text-foreground transition-colors duration-150">
+              <ChevronLeft fontSize="small" />
+              <span>Back</span>
             </Link>
           </div>
         )}
-        <div className="not-prose text-4xl font-bold mb-4 flex flex-row items-center text-[var(--foreground)]">
+        <div className="not-prose text-4xl font-bold tracking-tight mb-4 flex flex-row items-center text-foreground">
           {blog.title}
           {isSeries && (
             <>
-              <span className="ml-6 px-2 py-1 text-sm bg-[var(--primary)] text-[var(--background)] rounded cursor-default select-none">
-                Series
-              </span>
+              <Badge className="ml-4 shrink-0 tracking-normal">Series</Badge>
               {seriesButtonVisible && (
                 <Link
                   prefetch={true}
                   href={`/blog/series/${blogPath}`}
-                  className={`hidden md:inline-flex ml-4 ${seriesButtonClass}`}>
-                  <span className={seriesButtonTextClass}>Read the Series</span>
+                  className={`!hidden md:!inline-flex ml-3 tracking-normal ${seriesButtonClass}`}>
+                  Read the Series
                 </Link>
               )}
             </>
@@ -88,15 +85,15 @@ export function BlogRendererCommon({
             <Link
               prefetch={true}
               href={`/blog/series/${blogPath}`}
-              className={`inline-flex ${seriesButtonClass}`}>
-              <span className={seriesButtonTextClass}>Read the Series</span>
+              className={seriesButtonClass}>
+              Read the Series
             </Link>
           </div>
         )}
-        <div className="not-prose mb-4 flex flex-col gap-2 sm:flex-row sm:items-center">
+        <div className="not-prose mb-6 flex flex-col gap-1 text-sm text-muted tabular-nums sm:flex-row sm:items-center sm:gap-4">
           <div>
-            <span className="font-bold">Published on:&nbsp;</span>
-            <span className="text-[var(--accent)]">
+            <span>Published&nbsp;</span>
+            <span className="text-foreground">
               <FormattedDate
                 year={blog.publicationDate.year}
                 month={blog.publicationDate.month}
@@ -106,8 +103,8 @@ export function BlogRendererCommon({
           </div>
           {blog.lastUpdatedDate && (
             <div>
-              <span className="font-bold">Updated on:&nbsp;</span>
-              <span className="text-[var(--accent)]">
+              <span>Updated&nbsp;</span>
+              <span className="text-foreground">
                 <FormattedDate
                   year={blog.lastUpdatedDate.year}
                   month={blog.lastUpdatedDate.month}
@@ -118,7 +115,9 @@ export function BlogRendererCommon({
           )}
         </div>
         {blog.description && (
-          <p className="not-prose mb-8 italic">{blog.description}</p>
+          <p className="not-prose mb-8 text-lg leading-relaxed text-muted">
+            {blog.description}
+          </p>
         )}
         <div>
           <MarkdownViewer>{content}</MarkdownViewer>

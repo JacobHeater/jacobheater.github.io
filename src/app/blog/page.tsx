@@ -42,20 +42,20 @@ export default function Blog() {
   return (
     <div className="flex flex-col">
       <HtmlTitle title="Blog - Jacob Heater" />
-      <div className="text-4xl font-bold py-5">My Blog</div>
+      <h1 className="text-4xl font-bold tracking-tight py-5">My Blog</h1>
       <div className="my-8">
         <p className="text-lg">
           Welcome to my blog! Here you&apos;ll find a range of topics from
           technology to theology, to culinary adventures and coffee, and
           everything in between. Thank you for reading!
         </p>
-        <p className="pt-4 italic">
+        <p className="pt-4 text-sm text-muted">
           The thoughts and opinions expressed here are my own and do not
           necessarily reflect those of my employer or any affiliated
           organizations.
         </p>
       </div>
-      <div className="text-2xl font-bold">Blog Entries</div>
+      <h2 className="text-2xl font-semibold tracking-tight">Blog Entries</h2>
       <div className="mt-4 md:w-[60vw]">
         {blogEntryErd.getRootEntries().map((root) => (
           <RenderTree key={root.id} entry={root} level={0} />

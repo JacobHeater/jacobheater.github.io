@@ -5,7 +5,7 @@ import rehypeKatex from 'rehype-katex';
 import rehypeRaw from 'rehype-raw';
 import 'katex/dist/katex.min.css';
 import Image from 'next/image';
-import { DividerBar } from '@/app/about/resume/components/divider-bar';
+import { DividerBar } from '@/app/components/divider-bar';
 import { Tooltip } from '@/app/components/tooltip/tooltip';
 
 interface CodeBlockProps {
@@ -19,7 +19,7 @@ interface CodeBlockProps {
  */
 function CodeBlock({ children }: CodeBlockProps) {
   return (
-    <pre className="p-4 overflow-x-auto rounded bg-[var(--code-bg)] text-[var(--code-fg)]">
+    <pre className="p-4 overflow-x-auto rounded-lg border border-border bg-[var(--code-bg)] text-[var(--code-fg)]">
       {children}
     </pre>
   );
@@ -43,7 +43,7 @@ export function MarkdownViewer({ children }: { children: React.ReactNode }) {
           ),
           table: ({ ...props }) => (
             <table
-              className="table-auto border-collapse border border-[var(--gray-600)] w-full"
+              className="table-auto border-collapse border border-border w-full"
               {...props}
             />
           ),
@@ -59,12 +59,12 @@ export function MarkdownViewer({ children }: { children: React.ReactNode }) {
           ),
           th: ({ ...props }) => (
             <th
-              className="border px-4 py-2 bg-[var(--gray-300)] border-[var(--gray-500)]"
+              className="border px-4 py-2 text-left font-semibold bg-surface border-border"
               {...props}
             />
           ),
           td: ({ ...props }) => (
-            <td className="border px-4 py-2 border-[var(--gray-500)]" {...props} />
+            <td className="border px-4 py-2 border-border" {...props} />
           ),
           blockquote: ({ ...props }) => <blockquote className="ml-4" {...props} />,
           // Headings, lists, and links use prose spacing; colors/sizes come

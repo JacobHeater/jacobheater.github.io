@@ -6,7 +6,6 @@ import DialogTitle from '@mui/material/DialogTitle';
 import DialogContent from '@mui/material/DialogContent';
 import DialogActions from '@mui/material/DialogActions';
 import Switch from '@mui/material/Switch';
-import { Button as MUIButton } from '@mui/material';
 import CheckIcon from '@mui/icons-material/Check';
 import CloseIcon from '@mui/icons-material/Close';
 import ThemeContext from '@/app/theme-context';
@@ -15,6 +14,7 @@ import { HtmlTitle } from '@/app/components/html-title';
 import { resume } from './data/resume/resume';
 import { IExperienceEntry } from './models/resume';
 import { Button } from '@/app/components/button';
+import { switchSx } from '@/app/components/switch-styles';
 import {
   formatDate,
   RESUME_LABELS,
@@ -267,7 +267,7 @@ function ResumePageContent() {
         </Button>
       </div>
 
-      <div className="text-center italic mt-6 mb-8">
+      <div className="text-center text-sm text-muted mt-6 mb-8">
           This resume was built with Next.js and styled with Tailwind
       </div>
 
@@ -276,34 +276,34 @@ function ResumePageContent() {
         onClose={() => setExportModalOpen(false)}
         fullWidth
         maxWidth="sm"
-        PaperProps={{ className: `!bg-[var(--background)] !text-[var(--foreground)] w-[95vw] sm:w-auto !rounded-2xl !border !border-[var(--border,#e5e7eb)] dark:!border-[var(--border,#374151)] !shadow-xl` }}
+        PaperProps={{ className: `!bg-[var(--background)] !text-[var(--foreground)] !bg-none w-[95vw] sm:w-auto !rounded-xl !border !border-border !shadow-2xl` }}
         BackdropProps={{ className: 'backdrop-blur-sm' }}
       >
-        <DialogTitle className="!font-bold !text-2xl !pb-2">Export Options</DialogTitle>
+        <DialogTitle className="!font-semibold !text-xl !tracking-tight !pb-1">Export Options</DialogTitle>
         <DialogContent className="!pt-4">
           <div className="flex flex-col gap-3 w-full">
-            <div className="flex items-center justify-between p-3 rounded-lg border border-[var(--border,#e5e7eb)] dark:border-[var(--border,#374151)] bg-[var(--background)] hover:bg-[var(--secondary)] transition-colors">
+            <div className="flex items-center justify-between gap-4 p-3 rounded-lg border border-border hover:bg-surface transition-colors duration-150">
               <div className="flex flex-col">
                 <span className="font-semibold text-sm">Beautified PDF</span>
                 <span className="text-xs text-[var(--muted)]">Apply a modern, stylized design</span>
               </div>
-              <Switch checked={optBeautified} onChange={(e) => setOptBeautified(e.target.checked)} color="primary" />
+              <Switch checked={optBeautified} onChange={(e) => setOptBeautified(e.target.checked)} sx={switchSx} />
             </div>
             
-            <div className="flex items-center justify-between p-3 rounded-lg border border-[var(--border,#e5e7eb)] dark:border-[var(--border,#374151)] bg-[var(--background)] hover:bg-[var(--secondary)] transition-colors">
+            <div className="flex items-center justify-between gap-4 p-3 rounded-lg border border-border hover:bg-surface transition-colors duration-150">
               <div className="flex flex-col">
                 <span className="font-semibold text-sm">Show Contract on Roles</span>
                 <span className="text-xs text-[var(--muted)]">Include contract notation on applicable experience</span>
               </div>
-              <Switch checked={optShowContract} onChange={(e) => setOptShowContract(e.target.checked)} color="primary" />
+              <Switch checked={optShowContract} onChange={(e) => setOptShowContract(e.target.checked)} sx={switchSx} />
             </div>
 
-            <div className="flex items-center justify-between p-3 rounded-lg border border-[var(--border,#e5e7eb)] dark:border-[var(--border,#374151)] bg-[var(--background)] hover:bg-[var(--secondary)] transition-colors">
+            <div className="flex items-center justify-between gap-4 p-3 rounded-lg border border-border hover:bg-surface transition-colors duration-150">
               <div className="flex flex-col">
                 <span className="font-semibold text-sm">Show Page Numbers</span>
                 <span className="text-xs text-[var(--muted)]">Add pagination to the footer</span>
               </div>
-              <Switch checked={optPageNumbers} onChange={(e) => setOptPageNumbers(e.target.checked)} color="primary" />
+              <Switch checked={optPageNumbers} onChange={(e) => setOptPageNumbers(e.target.checked)} sx={switchSx} />
             </div>
           </div>
         </DialogContent>
@@ -321,28 +321,15 @@ function ResumePageContent() {
             marginLeft: 0,
           }
         }}>
-          <MUIButton
-            onClick={() => setExportModalOpen(false)}
-            sx={{
-              width: '100%',
-              '@media (min-width: 640px)': {
-                width: 'auto',
-              },
-              borderRadius: '8px',
-              paddingY: '8px',
-              paddingX: '16px',
-              fontSize: '0.875rem',
-              fontWeight: '500',
-              color: 'var(--foreground)',
-              border: '1px solid var(--border,#e5e7eb)',
-              '&:hover': {
-                backgroundColor: 'var(--secondary)'
-              }
-            }}
-          >
+          <Button
+            variant="secondary"
+            className="w-full sm:w-auto"
+            onClick={() => setExportModalOpen(false)}>
             Cancel
-          </MUIButton>
-          <MUIButton
+          </Button>
+          <Button
+            className="w-full sm:w-auto"
+            disabled={exporting || exportingBeautified}
             onClick={async () => {
               // Keep modal open to show inline statuses; perform selected action
               if (optBeautified) {
@@ -350,29 +337,15 @@ function ResumePageContent() {
               } else {
                 await exportToPdf(optShowContract, optPageNumbers);
               }
-            }}
-            variant="contained"
-            disabled={exporting || exportingBeautified}
-            sx={{
-              width: '100%',
-              '@media (min-width: 640px)': {
-                width: 'auto',
-              },
-              borderRadius: '8px',
-              paddingY: '8px',
-              paddingX: '24px',
-              fontSize: '0.875rem',
-              fontWeight: '500',
-              backgroundColor: 'var(--primary)',
-              color: 'var(--foreground)',
-              '&:hover': {
-                backgroundColor: 'var(--accent)',
-              }
-            }}
-            endIcon={exportStatus === 'success' ? <CheckIcon sx={{ color: 'limegreen' }} /> : exportStatus === 'error' ? <CloseIcon sx={{ color: '#ff6b6b' }} /> : undefined}
-          >
-            {exporting || exportingBeautified ? 'Generating...' : 'Export'}
-          </MUIButton>
+            }}>
+            {exporting || exportingBeautified ? 'Generating…' : 'Export'}
+            {exportStatus === 'success' && (
+              <CheckIcon fontSize="small" aria-hidden="true" />
+            )}
+            {exportStatus === 'error' && (
+              <CloseIcon fontSize="small" aria-hidden="true" />
+            )}
+          </Button>
         </DialogActions>
 
         {exportStatus !== 'idle' && (

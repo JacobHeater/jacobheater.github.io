@@ -2,6 +2,7 @@ import Link from 'next/link';
 import { FormattedDate } from '@/app/components/formatted-date';
 import { blogEntryErd } from '@/app/blog/models/blog-map';
 import { BlogEntry } from '@/app/blog/models/blog-entry';
+import { Badge } from '@/app/components/badge';
 
 /**
  * Renders a tree of blog entries.
@@ -26,16 +27,14 @@ export function RenderTree({
         <Link
           href={`/blog${entry.path}`}
           className="group flex items-center gap-2 flex-1 min-w-0">
-          <span className="text-lg font-medium break-words md:flex-[0.7] flex-1 min-w-0 text-[var(--primary)] group-hover:underline">
+          <span className="text-lg font-medium break-words md:flex-[0.7] flex-1 min-w-0 text-primary underline-offset-4 group-hover:underline">
             {entry.title}
             {children && children.length > 0 && (
-              <span className="ml-3 px-[6px] py-[3px] bg-[var(--primary)] text-[var(--background)] text-xs rounded select-none">
-                Series
-              </span>
+<Badge className="ml-3">Series</Badge>
             )}
           </span>
         </Link>
-        <span className="flex-shrink-0 ml-4 text-[var(--accent)]">
+        <span className="flex-shrink-0 ml-4 text-sm text-muted tabular-nums">
           <FormattedDate
             year={entry.publicationDate.year}
             month={entry.publicationDate.month}
@@ -60,11 +59,11 @@ export function RenderFlat({ entries }: { entries: BlogEntry[] }) {
             <Link
               href={`/blog${entry.path}`}
               className="group flex items-center gap-2 flex-1 min-w-0">
-              <span className="text-lg font-medium break-words md:flex-[0.7] flex-1 min-w-0 text-[var(--primary)] group-hover:underline">
+              <span className="text-lg font-medium break-words md:flex-[0.7] flex-1 min-w-0 text-primary underline-offset-4 group-hover:underline">
                 {entry.title}
               </span>
             </Link>
-            <span className="flex-shrink-0 ml-4 text-[var(--accent)]">
+            <span className="flex-shrink-0 ml-4 text-sm text-muted tabular-nums">
               <FormattedDate
                 year={entry.publicationDate.year}
                 month={entry.publicationDate.month}

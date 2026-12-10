@@ -7,9 +7,8 @@ import { BlogEntry } from '../models/blog-entry';
  */
 export const BLOG_COLUMN_CLASS = 'mx-auto w-full max-w-[70ch]';
 
-// Note: colors/underline live on an inner <span> because the unlayered global
-// `a { color; text-decoration }` rules in globals.css beat Tailwind utilities
-// applied directly to an <a>.
+// Note: colors/underline live on an inner <span> so they are not overridden by
+// prose link styles when these render inside a .prose container.
 
 export function BlogLink({
   blog,
@@ -20,20 +19,22 @@ export function BlogLink({
 }) {
   return (
     <Link href={`/blog${blog.path}`} className={`group ${className ?? ''}`}>
-      <span className="text-[var(--accent)] group-hover:underline">
+      <span className="text-primary underline-offset-4 group-hover:underline">
         {blog.title}
       </span>
     </Link>
   );
 }
 
-/** A tag rendered as a site-palette pill linking to the tag search page. */
+/** A tag rendered as a quiet outlined pill linking to the tag search page. */
 export function BlogTagLink({ tag }: { tag: string }) {
   return (
     <Link
       href={`/blog/tag/${tag}`}
-      className="not-prose inline-block rounded-full px-3 py-0.5 text-sm bg-[var(--primary)] hover:bg-[var(--secondary)] transition-colors duration-200">
-      <span className="text-[var(--background)]">{tag}</span>
+      className="group not-prose inline-flex items-center rounded-full border border-border px-2.5 py-0.5 hover:border-border-strong hover:bg-surface transition-colors duration-150">
+      <span className="text-xs font-medium text-muted group-hover:text-foreground transition-colors duration-150">
+        {tag}
+      </span>
     </Link>
   );
 }

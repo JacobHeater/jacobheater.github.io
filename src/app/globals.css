@@ -5,63 +5,95 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 /*
- * Expose site variables to Tailwind utilities (bg-background, text-foreground,
- * text-primary, ...). `inline` makes utilities reference the CSS variables
- * directly, so they follow the runtime .dark switch.
+ * Design tokens
+ * -------------
+ * Colors are CSS variables (below) so they follow the runtime .dark switch.
+ * `@theme inline` exposes them as Tailwind utilities: bg-surface, text-muted,
+ * border-border, bg-primary, text-primary-foreground, bg-primary-soft, ...
+ *
+ *   background / surface     page and raised/hover fill
+ *   foreground / muted       body text and secondary text (meta, dates, labels)
+ *   border / border-strong   hairlines and control outlines
+ *   primary                  the one accent: links, primary actions, focus
+ *   secondary                primary's hover shade (lighter in dark, darker in light)
+ *   primary-foreground       text on a primary fill
+ *   primary-soft             tinted fill for badges and selected states
+ *   accent                   quiet brand tint, used sparingly
+ *
+ * Neon highlights: .neon-rule (gradient hairline, glows in dark mode) and
+ * .neon-rule-bottom (same, pinned under a bar). Use for structure, not text.
+ *
+ * Conventions (not tokens, but please keep to them):
+ *   radius   controls rounded-lg, cards/dialogs rounded-xl, pills rounded-full
+ *   motion   duration-150 ease-out, color/background only; no scale or lift
+ *   color    interactive things and neon hairlines are blue; headings and labels are neutral
  */
 @theme inline {
   --color-background: var(--background);
+  --color-surface: var(--surface);
   --color-foreground: var(--foreground);
-  --color-primary: var(--primary);
-  --color-secondary: var(--secondary);
-  --color-accent: var(--accent);
   --color-muted: var(--muted);
   --color-border: var(--border);
+  --color-border-strong: var(--border-strong);
+  --color-primary: var(--primary);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary-soft: var(--primary-soft);
+  --color-accent: var(--accent);
   --font-sans: var(--font-geist-sans), system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
   --font-mono: var(--font-geist-mono), ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace;
 }
 
+/* Neutrals are one family (zinc) in both modes so grays never fight the background. */
 :root {
-  --background: #fff;
-  --foreground: #000000;
-  --primary: #007acc;
-  --secondary: #005f99;
-  --accent: #394e9b;
+  --background: #ffffff;
+  --surface: #f6f6f7;
+  --foreground: #18181b;
+  --muted: #5c5c66;
+  --border: #e4e4e7;
+  --border-strong: #d4d4d8;
+  --primary: #0b6bcb;
+  --secondary: #08539e;
+  --primary-foreground: #ffffff;
+  --primary-soft: color-mix(in srgb, #0b6bcb 10%, transparent);
+  --accent: #46608f;
   --job: #263365;
-  --muted: #4b5563;
-  --border: #e5e7eb;
-  --code-bg: #f3f4f6;
-  --code-fg: #1f2937;
-  --gray-900: #111827;
-  --gray-800: #1e293b;
-  --gray-700: #374151;
-  --gray-600: #4b5563;
-  --gray-500: #6b7280;
-  --gray-300: #d1d5db;
-  --gray-200: #e5e7eb;
-  --gray-100: #f3f4f6;
+  --code-bg: #f4f4f5;
+  --code-fg: #27272a;
+  --gray-900: #18181b;
+  --gray-800: #27272a;
+  --gray-700: #3f3f46;
+  --gray-600: #52525b;
+  --gray-500: #71717a;
+  --gray-300: #d4d4d8;
+  --gray-200: #e4e4e7;
+  --gray-100: #f4f4f5;
 }
 
 /* Note: the gray scale is intentionally inverted in dark mode (high numbers = light) */
 .dark {
-  --background: #121212;
-  --foreground: #ffffff;
+  --background: #111113;
+  --surface: #1a1a1d;
+  --foreground: #ececee;
+  --muted: #a1a1aa;
+  --border: #27272a;
+  --border-strong: #3f3f46;
   --primary: #66ccff;
-  --secondary: #3399cc;
-  --accent: #A7CDE0;
+  --secondary: #99ddff;
+  --primary-foreground: #0a1622;
+  --primary-soft: color-mix(in srgb, #66ccff 14%, transparent);
+  --accent: #a3bdd6;
   --job: #6ea1ff;
-  --muted: #9ca3af;
-  --border: #374151;
-  --code-bg: #1e293b;
-  --code-fg: #e2e8f0;
-  --gray-900: #f8fafc;
-  --gray-800: #f1f5f9;
-  --gray-700: #e2e8f0;
-  --gray-600: #cbd5e1;
-  --gray-500: #94a3b8;
-  --gray-300: #334155;
-  --gray-200: #1e293b;
-  --gray-100: rgba(30, 41, 59, 0.3);
+  --code-bg: #1a1a1d;
+  --code-fg: #e4e4e7;
+  --gray-900: #fafafa;
+  --gray-800: #e4e4e7;
+  --gray-700: #c4c4cc;
+  --gray-600: #a1a1aa;
+  --gray-500: #71717a;
+  --gray-300: #3f3f46;
+  --gray-200: #27272a;
+  --gray-100: rgba(255, 255, 255, 0.03);
 }
 
 /*
@@ -99,9 +131,60 @@
     font-family: inherit;
     cursor: pointer;
   }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--primary);
+    outline-offset: 2px;
+  }
+
+  ::selection {
+    background-color: color-mix(in srgb, var(--primary) 28%, transparent);
+  }
 }
 
 @layer components {
+  /* Neon hairline: bright in the middle, fading to the border color at the ends */
+  .neon-rule {
+    background-image: linear-gradient(
+      to right,
+      transparent,
+      var(--primary) 20%,
+      var(--primary) 80%,
+      transparent
+    );
+  }
+
+  .neon-rule-bottom {
+    position: relative;
+  }
+
+  .neon-rule-bottom::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: -1px;
+    height: 1px;
+    background-image: linear-gradient(
+      to right,
+      transparent,
+      color-mix(in srgb, var(--primary) 70%, transparent) 50%,
+      transparent
+    );
+    pointer-events: none;
+  }
+
+  .dark .neon-rule,
+  .dark .neon-rule-bottom::after {
+    box-shadow: 0 0 8px color-mix(in srgb, var(--primary) 60%, transparent);
+  }
+
   /* Logo font (Whisper, loaded via next/font in layout.tsx) */
   .cursive {
     font-family: var(--font-whisper), cursive;
@@ -150,7 +233,7 @@ body.dark .theme-skeleton-thumb {
 }
 
 .tooltip-content {
-  background-color: #1e293b;
+  background-color: #18181b;
   color: #ffffff;
   padding: 8px 12px;
   border-radius: 6px;
@@ -163,7 +246,7 @@ body.dark .theme-skeleton-thumb {
   z-index: 5;
   pointer-events: none;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
-  border: 1px solid #334155;
+  border: 1px solid #27272a;
 }
 
 /* Arrow for tooltip above the word */
@@ -175,7 +258,7 @@ body.dark .theme-skeleton-thumb {
   transform: translateX(-50%);
   border-width: 8px;
   border-style: solid;
-  border-color: #1e293b transparent transparent transparent;
+  border-color: #18181b transparent transparent transparent;
 }
 
 /* Arrow for tooltip below the word */
@@ -187,23 +270,23 @@ body.dark .theme-skeleton-thumb {
   transform: translateX(-50%);
   border-width: 8px;
   border-style: solid;
-  border-color: transparent transparent #1e293b transparent;
+  border-color: transparent transparent #18181b transparent;
 }
 
 /* Dark mode tooltip colors */
 .dark .tooltip-content {
-  background-color: #f1f5f9;
-  color: #1e293b;
-  border: 1px solid #cbd5e1;
+  background-color: #f4f4f5;
+  color: #18181b;
+  border: 1px solid #d4d4d8;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
 }
 
 .dark .tooltip-content.tooltip-above::after {
-  border-color: #f1f5f9 transparent transparent transparent;
+  border-color: #f4f4f5 transparent transparent transparent;
 }
 
 .dark .tooltip-content.tooltip-below::after {
-  border-color: transparent transparent #f1f5f9 transparent;
+  border-color: transparent transparent #f4f4f5 transparent;
 }
 
 /*
@@ -215,7 +298,7 @@ body.dark .theme-skeleton-thumb {
  */
 .prose {
   --tw-prose-body: var(--foreground);
-  --tw-prose-headings: var(--primary);
+  --tw-prose-headings: var(--foreground);
   --tw-prose-lead: var(--muted);
   --tw-prose-links: var(--primary);
   --tw-prose-bold: var(--foreground);
@@ -223,16 +306,16 @@ body.dark .theme-skeleton-thumb {
   --tw-prose-bullets: var(--muted);
   --tw-prose-hr: var(--border);
   --tw-prose-quotes: var(--foreground);
-  --tw-prose-quote-borders: var(--accent);
+  --tw-prose-quote-borders: var(--primary);
   --tw-prose-captions: var(--muted);
   --tw-prose-kbd: var(--foreground);
   --tw-prose-code: var(--code-fg);
   --tw-prose-pre-code: var(--code-fg);
   --tw-prose-pre-bg: var(--code-bg);
-  --tw-prose-th-borders: var(--gray-500);
+  --tw-prose-th-borders: var(--border-strong);
   --tw-prose-td-borders: var(--border);
   --tw-prose-invert-body: var(--foreground);
-  --tw-prose-invert-headings: var(--primary);
+  --tw-prose-invert-headings: var(--foreground);
   --tw-prose-invert-lead: var(--muted);
   --tw-prose-invert-links: var(--primary);
   --tw-prose-invert-bold: var(--foreground);
@@ -240,13 +323,13 @@ body.dark .theme-skeleton-thumb {
   --tw-prose-invert-bullets: var(--muted);
   --tw-prose-invert-hr: var(--border);
   --tw-prose-invert-quotes: var(--foreground);
-  --tw-prose-invert-quote-borders: var(--accent);
+  --tw-prose-invert-quote-borders: var(--primary);
   --tw-prose-invert-captions: var(--muted);
   --tw-prose-invert-kbd: var(--foreground);
   --tw-prose-invert-code: var(--code-fg);
   --tw-prose-invert-pre-code: var(--code-fg);
   --tw-prose-invert-pre-bg: var(--code-bg);
-  --tw-prose-invert-th-borders: var(--gray-500);
+  --tw-prose-invert-th-borders: var(--border-strong);
   --tw-prose-invert-td-borders: var(--border);
 }
 
@@ -272,7 +355,7 @@ body.dark .theme-skeleton-thumb {
   text-decoration: underline;
 }
 
-/* Headings: all --primary (via --tw-prose-headings) with a consistent size scale */
+/* Headings: neutral (via --tw-prose-headings) with a consistent size scale */
 .markdown-body h1,
 .markdown-body h2,
 .markdown-body h3,

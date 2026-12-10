@@ -1,7 +1,8 @@
 import { Metadata } from 'next';
 import { HtmlTitle } from './components/html-title';
 import Image from 'next/image';
-import Link from 'next/link';
+import ArrowForwardRoundedIcon from '@mui/icons-material/ArrowForwardRounded';
+import { ButtonLink } from './components/button';
 import { resume } from './about/resume/data/resume/resume';
 
 export const metadata: Metadata = {
@@ -62,10 +63,10 @@ export default function Home() {
     <section className="pt-5 pb-12 sm:px-6 lg:px-8 text-[var(--foreground)]">
       <HtmlTitle title="Jacob Heater - Principal Software Engineer" />
       <div className="text-center mb-12">
-        <h1 className="text-4xl font-bold sm:text-5xl sm:tracking-tight lg:text-6xl">
+        <h1 className="text-4xl font-bold tracking-tight sm:text-5xl lg:text-6xl">
           Jacob Heater
         </h1>
-        <p className="mt-3 italic max-w-xl mx-auto text-xl sm:mt-4">
+        <p className="mt-3 max-w-xl mx-auto text-lg text-muted sm:mt-4 sm:text-xl">
           Passionate, Driven, Results-Oriented Principal Software Engineer
         </p>
       </div>
@@ -76,7 +77,7 @@ export default function Home() {
           alt="Jacob Heater - Principal Software Engineer"
           width={300}
           height={300}
-          className="rounded-full w-75 h-auto object-cover shadow-lg"
+          className="rounded-full w-75 h-auto object-cover ring-1 ring-border"
           priority
         />
       </div>
@@ -180,11 +181,13 @@ export default function Home() {
         </p>
 
         <div className="not-prose mt-10 flex justify-center">
-          <Link
-            href="/about/resume"
-            className="inline-flex items-center px-6 py-3 border border-[var(--primary)] text-base font-medium rounded-md shadow-sm text-[var(--foreground)] no-underline bg-transparent hover:bg-[var(--secondary)] hover:text-white transition-colors duration-200">
+          <ButtonLink href="/about/resume">
             View Full Resume
-          </Link>
+            <ArrowForwardRoundedIcon
+              aria-hidden="true"
+              className="!text-[1.125rem] -mr-1 transition-transform duration-150 ease-out group-hover:translate-x-0.5"
+            />
+          </ButtonLink>
         </div>
       </div>
     </section>

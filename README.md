@@ -23,8 +23,8 @@ Personal website, resume, and blog for Jacob Heater.
 ## Development
 
 ```bash
-npm install
-npm run dev
+pnpm install
+pnpm run dev
 ```
 
 Open [localhost:3000](http://localhost:3000). Hot reloading is enabled—no need to restart the server when making changes.
@@ -33,10 +33,10 @@ Open [localhost:3000](http://localhost:3000). Hot reloading is enabled—no need
 
 | Command | Description |
 |---------|-------------|
-| `npm run dev` | Start development server |
-| `npm run build` | Production build |
-| `npm run start` | Serve production build |
-| `npm run lint` | Run ESLint |
+| `pnpm run dev` | Start development server |
+| `pnpm run build` | Production build |
+| `pnpm run start` | Serve production build |
+| `pnpm run lint` | Run ESLint |
 
 ## Project Structure
 

@@ -3,7 +3,7 @@ import { ChevronLeft, ChevronRight } from '@mui/icons-material';
 import { RenderTree } from './blog-tree-renderer';
 import { BlogEntry } from '../models/blog-entry';
 import { blogEntryErd } from '../models/blog-map';
-import { DividerBar } from '@/app/about/resume/components/divider-bar';
+import { DividerBar } from '@/app/components/divider-bar';
 import { BLOG_COLUMN_CLASS, BlogLink, BlogTagLink } from './blog-link';
 import { BlogRendererCommon } from './blog-renderer-common';
 
@@ -32,8 +32,8 @@ export function BlogRenderer({ blog, content }: BlogRendererProps) {
         content={content}
       />
       <div className="my-10 flex items-center">
-        <div className="font-bold">Tags:</div>
-        <div className="pl-4 flex flex-wrap gap-2">
+        <div className="text-sm font-medium text-muted">Tags</div>
+        <div className="pl-3 flex flex-wrap gap-2">
           {blog.tags.map((tag, index) => (
             <BlogTagLink key={index} tag={tag} />
           ))}
@@ -73,7 +73,7 @@ export function BlogRenderer({ blog, content }: BlogRendererProps) {
       )}
       {(previous || next) && (
         <div className="mt-12 pt-8 border-t border-[var(--border)]">
-          <div className="text-sm font-medium text-[var(--muted)] mb-4 uppercase tracking-wide">
+          <div className="text-xs font-medium text-muted mb-4 uppercase tracking-wide">
             Continue Reading
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
@@ -81,9 +81,9 @@ export function BlogRenderer({ blog, content }: BlogRendererProps) {
               <Link
                 prefetch={true}
                 href={`/blog${previous.path}`}
-                className="group relative flex items-center gap-4 p-5 rounded-xl border border-[var(--border)] bg-[var(--background)] hover:bg-[var(--primary)]/10 transition-all duration-200 hover:border-[var(--primary)] hover:-translate-y-0.5 hover:shadow-lg">
-                <div className="flex-shrink-0 w-10 h-10 rounded-full bg-[var(--muted)]/10 flex items-center justify-center">
-                  <ChevronLeft className="w-6 h-6 text-[var(--foreground)] group-hover:text-[var(--primary)] transition-colors" />
+                className="group relative flex items-center gap-4 p-5 rounded-xl border border-border hover:border-border-strong hover:bg-surface transition-colors duration-150">
+                <div className="flex-shrink-0 w-10 h-10 rounded-full bg-surface flex items-center justify-center">
+                  <ChevronLeft className="w-6 h-6 text-muted group-hover:text-foreground transition-colors duration-150" />
                 </div>
                 <div className="min-w-0 flex-1">
                   <div className="text-xs font-medium text-[var(--muted)] mb-1">
@@ -102,9 +102,9 @@ export function BlogRenderer({ blog, content }: BlogRendererProps) {
               <Link
                 prefetch={true}
                 href={`/blog${next.path}`}
-                className="group relative flex items-center gap-4 p-5 rounded-xl border border-[var(--border)] bg-[var(--background)] hover:bg-[var(--primary)]/10 transition-all duration-200 hover:border-[var(--primary)] hover:-translate-y-0.5 hover:shadow-lg md:flex-row-reverse md:text-right">
-                <div className="flex-shrink-0 w-10 h-10 rounded-full bg-[var(--muted)]/10 flex items-center justify-center">
-                  <ChevronRight className="w-6 h-6 text-[var(--foreground)] group-hover:text-[var(--primary)] transition-colors" />
+                className="group relative flex items-center gap-4 p-5 rounded-xl border border-border hover:border-border-strong hover:bg-surface transition-colors duration-150 md:flex-row-reverse md:text-right">
+                <div className="flex-shrink-0 w-10 h-10 rounded-full bg-surface flex items-center justify-center">
+                  <ChevronRight className="w-6 h-6 text-muted group-hover:text-foreground transition-colors duration-150" />
                 </div>
                 <div className="min-w-0 flex-1">
                   <div className="text-xs font-medium text-[var(--muted)] mb-1">
