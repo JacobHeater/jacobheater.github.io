@@ -23,6 +23,7 @@ import {
   sufferingEntry,
   whyWouldINotSufferEntry,
   aBlankSlateEntry,
+  resistanceIsFutileEntry,
 } from './entries/meditations/entries';
 
 interface BlogEntryRelationship {
@@ -147,6 +148,7 @@ blogEntryErd.defineRelationship(meditationsEntry, [sufferingEntry]);
 blogEntryErd.defineRelationship(sufferingEntry, [
   whyWouldINotSufferEntry,
   aBlankSlateEntry,
+  resistanceIsFutileEntry,
 ]);
 
 export const blogFlatMap: Array<BlogEntry> = blogEntryErd.getAllEntries();

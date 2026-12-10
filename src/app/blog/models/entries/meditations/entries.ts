@@ -41,3 +41,13 @@ export const aBlankSlateEntry: BlogEntry = {
   contentPath: '/blog/content/meditations/suffering/a-blank-slate/content.md',
   tags: ['suffering', 'christianity', 'faith', 'forgiveness', 'meditation', 'testimony', 'vulnerability'],
 };
+
+export const resistanceIsFutileEntry: BlogEntry = {
+  id: uuid(),
+  publicationDate: { year: 2026, month: 12, day: 10 },
+  title: 'Resistance Is Futile',
+  path: '/meditations/suffering/resistance-is-futile',
+  description: 'A Christian perspective on choosing suffering over comfort.',
+  contentPath: '/blog/content/meditations/suffering/resistance-is-futile/content.md',
+  tags: ['suffering', 'christianity', 'faith', 'meditation', 'surrender'],
+};
