@@ -8,6 +8,9 @@ export const scienceAndTheologyAsPartnersEntry: BlogEntry = {
     '/blog/content/theology/apologetics/science-and-theology-as-partners/content.md',
   description: 'Harmonizing scientific discovery with theological truth',
   path: '/theology/apologetics/science-and-theology-as-partners',
+  seoTitle: 'Science and Theology as Partners - Are Science and God Compatible?',
+  seoDescription:
+    'Harmonizing scientific discovery with theological truth, and why science and belief in God are not incompatible.',
   tags: [
     'theology',
     'faith',

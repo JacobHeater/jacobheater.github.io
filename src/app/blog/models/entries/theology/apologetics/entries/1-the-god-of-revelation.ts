@@ -7,6 +7,9 @@ export const theGodOfRevelationEntry: BlogEntry = {
   contentPath: '/blog/content/theology/apologetics/the-god-of-revelation/content.md',
   description: 'A rigorous, evidence-based, logical, and empirical defense of the Christian faith',
   path: '/theology/apologetics/the-god-of-revelation',
+  seoTitle: 'The God of Revelation - A Rational Defense of Christian Faith',
+  seoDescription:
+    'Introduction to a twelve-part apologetics series defending belief in the God of the Bible through logic, reason, and empirical observation.',
   tags: [
     'theology',
     'faith',

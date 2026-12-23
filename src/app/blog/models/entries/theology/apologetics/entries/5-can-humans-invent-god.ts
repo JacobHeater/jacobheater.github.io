@@ -8,6 +8,9 @@ export const canHumansInventGodEntry: BlogEntry = {
     '/blog/content/theology/apologetics/can-humans-invent-god/content.md',
   description: 'The empirical and logical impossibility of a manufactured transcendence',
   path: '/theology/apologetics/can-humans-invent-god',
+  seoTitle: 'Can Humans Invent God? The Argument from Transcendence',
+  seoDescription:
+    'Why a transcendent God cannot be a human invention: the empirical and logical impossibility of a manufactured transcendence.',
   tags: [
     'theology',
     'faith',

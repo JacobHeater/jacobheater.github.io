@@ -8,6 +8,9 @@ export const revelationAndReorganizationEntry: BlogEntry = {
     '/blog/content/theology/apologetics/revelation-and-reorganization/content.md',
   description: 'A Framework for Knowledge Acquisition',
   path: '/theology/apologetics/revelation-and-reorganization',
+  seoTitle: 'Revelation and Reorganization - A Framework for Knowledge',
+  seoDescription:
+    'A framework for knowledge acquisition: humans learn by revelation and create by reorganization, and reorganization depends on revelation.',
   tags: [
     'theology',
     'faith',

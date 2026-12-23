@@ -8,6 +8,9 @@ export const theGodWhoWhispersEntry: BlogEntry = {
     '/blog/content/theology/apologetics/the-god-who-whispers/content.md',
   description: 'Examples of spiritual revelation in scripture',
   path: '/theology/apologetics/the-god-who-whispers',
+  seoTitle: 'The God Who Whispers - Spiritual Revelation in Scripture',
+  seoDescription:
+    "Examples of spiritual revelation in scripture: Jacob's ladder, Joseph's dream, Daniel and Nebuchadnezzar, and the still small voice.",
   tags: [
     'theology',
     'faith',

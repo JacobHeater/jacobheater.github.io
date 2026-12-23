@@ -19,15 +19,15 @@ export function BlogSeriesRenderer({
 
   return (
     <div className={BLOG_COLUMN_CLASS}>
-      <div className="text-3xl my-10 text-center font-bold tracking-tight">
+      <h1 className="text-3xl my-10 text-center font-bold tracking-tight">
         You are reading the{' '}
         <span className="text-[var(--accent)]">{blog.title}</span>
         {'  series'}
-      </div>
+      </h1>
       <BlogRendererCommon
         blog={blog}
         blogChildren={blogChildren}
-        autoSetHtmlTitle={false}
+        headingLevel={2}
         content={contents[blog.contentPath]}
       />
       {blogChildren.map((child, index) => (
@@ -37,7 +37,7 @@ export function BlogSeriesRenderer({
             dividerBar={true}
             backArrow={false}
             blog={child}
-            autoSetHtmlTitle={false}
+            headingLevel={2}
             content={contents[child.contentPath]}
           />
           <p className="mt-10 text-center text-xs font-medium uppercase tracking-wide text-muted">

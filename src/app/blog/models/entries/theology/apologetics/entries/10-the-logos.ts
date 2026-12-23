@@ -8,6 +8,9 @@ export const theLogosEntry: BlogEntry = {
     '/blog/content/theology/apologetics/the-logos/content.md',
   description: 'Christ, The Logos, from which all things were made from speaking',
   path: '/theology/apologetics/the-logos',
+  seoTitle: 'Christ, The Logos - The Word of God in John 1',
+  seoDescription:
+    'Christ, the Logos, through whom all things were made: the Word who spoke creation into existence and became flesh.',
   tags: [
     'theology',
     'faith',

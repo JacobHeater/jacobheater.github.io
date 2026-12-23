@@ -8,6 +8,9 @@ export const theLimitsOfHumanCreativityEntry: BlogEntry = {
     '/blog/content/theology/apologetics/the-limits-of-human-creativity/content.md',
   description: 'Why We Can Reorganize but Not Transcend',
   path: '/theology/apologetics/the-limits-of-human-creativity',
+  seoTitle: 'The Limits of Human Creativity - Math, Music, and Art',
+  seoDescription:
+    'Why human creativity can reorganize nature but not transcend it, tested against mathematics, music, and art.',
   tags: [
     'theology',
     'faith',

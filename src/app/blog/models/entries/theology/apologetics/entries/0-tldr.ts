@@ -9,6 +9,9 @@ export const apologeticsTldrEntry: BlogEntry = {
   description:
     'A condensed overview of the apologetics series and its core argument',
   path: '/theology/apologetics/tldr',
+  seoTitle: 'Can Humans Invent God? The Apologetics Series in Brief',
+  seoDescription:
+    'A condensed overview of my twelve-part apologetics series and its core argument: humans cannot invent a transcendent God.',
   tags: [
     'theology',
     'apologetics',
