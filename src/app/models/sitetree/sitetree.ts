@@ -1,7 +1,6 @@
 import HomeIcon from '@mui/icons-material/Home';
 import DescriptionIcon from '@mui/icons-material/Description';
 import ArticleIcon from '@mui/icons-material/Article';
-import HandymanIcon from '@mui/icons-material/Handyman';
 
 interface SitemapEntry {
   url: string;

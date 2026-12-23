@@ -37,6 +37,7 @@ Open [localhost:3000](http://localhost:3000). Hot reloading is enabled—no need
 | `pnpm run build` | Production build |
 | `pnpm run start` | Serve production build |
 | `pnpm run lint` | Run ESLint |
+| `pnpm run check` | Lint and typecheck |
 
 ## Project Structure
 
@@ -48,6 +49,10 @@ src/app/
 ├── blog/                 # Blog system with markdown rendering
 └── components/           # Shared components
 ```
+
+## Working with agents
+
+Instructions for coding agents are in [AGENTS.md](AGENTS.md), and review criteria are in [REVIEW.md](REVIEW.md). Claude Code subagents, skills and hooks are in [.claude/](.claude).
 
 ## License
 
