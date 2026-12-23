@@ -21,7 +21,7 @@ export default function ExportPdfControls() {
   const [exporting, setExporting] = useState(false);
   const [exportModalOpen, setExportModalOpen] = useState(false);
   const [optBeautified, setOptBeautified] = useState(false);
-  const [optShowContract, setOptShowContract] = useState(false);
+  const [optShowContract, setOptShowContract] = useState(true);
   const [optPageNumbers, setOptPageNumbers] = useState(false);
   const [exportStatus, setExportStatus] = useState<'idle' | 'working' | 'success' | 'error'>('idle');
   const [exportMessage, setExportMessage] = useState<string>('');
@@ -47,7 +47,6 @@ export default function ExportPdfControls() {
       setExportStatus('success');
       setExportMessage('PDF downloaded');
     } catch (err) {
-      // eslint-disable-next-line no-console
       console.error('Export failed', err);
       setExportStatus('error');
       setExportMessage('Export failed');
@@ -92,8 +91,8 @@ export default function ExportPdfControls() {
 
             <div className="flex items-center justify-between gap-4 p-3 rounded-lg border border-border hover:bg-surface transition-colors duration-150">
               <div className="flex flex-col">
-                <span className="font-semibold text-sm">Show Contract on Roles</span>
-                <span className="text-xs text-[var(--muted)]">Include contract notation on applicable experience</span>
+                <span className="font-semibold text-sm">Show Contract and Freelance</span>
+                <span className="text-xs text-[var(--muted)]">Label roles that were not permanent</span>
               </div>
               <Switch checked={optShowContract} onChange={(e) => setOptShowContract(e.target.checked)} sx={switchSx} />
             </div>

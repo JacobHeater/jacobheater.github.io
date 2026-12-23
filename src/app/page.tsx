@@ -8,7 +8,7 @@ import { resume } from './about/resume/data/resume/resume';
 export const metadata: Metadata = {
   title: 'Jacob Heater - Principal Software Engineer',
   description:
-    'Principal Software Engineer with 13+ years of experience in full-stack development, system architecture, and team leadership. Expert in TypeScript, React, Next.js, Node.js, C#/.NET, Python, AWS, Azure, GCP, and Kubernetes.',
+    'Principal Software Engineer with 13+ years of experience in full-stack development, system architecture, and team leadership. Expert in TypeScript, React, Next.js, Node.js, C#/.NET, Python, AWS, GCP, and Kubernetes.',
   keywords: [
     'Jacob Heater',
     'Principal Software Engineer',
@@ -23,7 +23,6 @@ export const metadata: Metadata = {
     '.NET',
     'Python',
     'AWS',
-    'Azure',
     'GCP',
     'Kubernetes',
     'Docker',

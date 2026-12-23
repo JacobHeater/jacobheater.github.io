@@ -10,6 +10,7 @@ import { IResume, IExperienceEntry } from '../models/resume';
 import React from 'react';
 import {
   decodePhoneNumber,
+  engagementSuffix,
   formatDate,
   RESUME_LABELS,
 } from '../resume-presentation';
@@ -245,7 +246,7 @@ function FullRoleEntry({ entry, isLast, showContract }: { entry: IExperienceEntr
         <View style={styles.roleHeader} wrap={false}>
           <View style={{ flex: 1 }}>
             <Text style={styles.roleTitle}>{entry.title}{entry.promoted ? ` (${RESUME_LABELS.promoted})` : ''}</Text>
-            <Text style={styles.roleCompany}>{entry.company}{showContract && entry.contract ? ` (${RESUME_LABELS.contract})` : ''}</Text>
+            <Text style={styles.roleCompany}>{entry.company}{showContract ? engagementSuffix(entry) : ''}</Text>
           </View>
           <Text style={styles.roleDate}>
             {formatDate(entry.startDate)} – {formatDate(entry.endDate)}
@@ -258,7 +259,7 @@ function FullRoleEntry({ entry, isLast, showContract }: { entry: IExperienceEntr
               <View style={styles.bulletItem} key={idx} wrap={false}>
                 <Text style={styles.bullet}>•</Text>
                 <Text style={styles.bulletText}>
-                  {typeof point === 'string' ? point : (point as any).text}
+                  {point}
                 </Text>
               </View>
             ))}
@@ -275,7 +276,7 @@ function CondensedRoleEntry({ entry, showContract }: { entry: IExperienceEntry; 
     <View style={styles.condensedEntry} wrap={false}>
       <Text>
         <Text style={styles.condensedTitle}>{entry.title}{entry.promoted ? ` (${RESUME_LABELS.promoted})` : ''}</Text>
-        <Text style={styles.condensedCompany}> — {entry.company}{showContract && entry.contract ? ` (${RESUME_LABELS.contract})` : ''}</Text>
+        <Text style={styles.condensedCompany}> — {entry.company}{showContract ? engagementSuffix(entry) : ''}</Text>
       </Text>
       <Text style={styles.condensedDate}>
         {formatDate(entry.startDate)} – {formatDate(entry.endDate)}
@@ -303,7 +304,7 @@ export default function ResumePdfDocument({
       title={`${data.fullName} - Resume`}
       author={data.fullName}
       subject="Professional Resume"
-      keywords={`${data.title.toLowerCase()}, TypeScript, React, Next.js, Node.js, C#, Python, AWS, Azure, GCP, Docker, Kubernetes, Terraform, SOAR, cybersecurity`}>
+      keywords={`${data.title.toLowerCase()}, TypeScript, React, Next.js, Node.js, C#, Python, AWS, GCP, Docker, Kubernetes, Terraform, SOAR, cybersecurity`}>
       <Page size="A4" style={styles.page}>
         {/* Header */}
         <View style={styles.header}>
