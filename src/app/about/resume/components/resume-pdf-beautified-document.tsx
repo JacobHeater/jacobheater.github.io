@@ -1,7 +1,7 @@
 import React from 'react';
 import { Document, Page, View, Text, StyleSheet } from '@react-pdf/renderer';
 import { IResume, IExperienceEntry } from '../models/resume';
-import { decodePhoneNumber, formatDate, RESUME_LABELS } from '../resume-presentation';
+import { decodePhoneNumber, engagementSuffix, formatDate, RESUME_LABELS } from '../resume-presentation';
 
 const palette = {
   // Muted accent for a more professional appearance
@@ -151,31 +151,41 @@ function ContactLine({ data, includePhone }: { data: IResume; includePhone: bool
   );
 }
 
+function RoleBullet({ text }: { text: string }) {
+  return (
+    <View style={{ flexDirection: 'row', marginBottom: 3 }} wrap={false}>
+      <Text style={{ width: 10, fontSize: 9, color: palette.mid }}>•</Text>
+      <Text style={{ flex: 1, fontSize: 9, color: palette.mid }}>{text}</Text>
+    </View>
+  );
+}
+
 function FullRoleEntry({ entry, isLast, showContract }: { entry: IExperienceEntry; isLast: boolean; showContract: boolean }) {
+  const [firstPoint, ...otherPoints] = entry.keyPoints.slice(0, 4);
+
   return (
     <View style={isLast ? {} : styles.role}>
-      <View style={styles.roleHeader} wrap={false}>
-        <View style={{ flex: 1 }}>
-          <View style={{ flexDirection: 'row', alignItems: 'center' }}>
-            <Text style={styles.roleTitle}>{entry.title}</Text>
-            {entry.promoted && (
-              <View style={styles.promotedBadge}>
-                <Text style={{ color: '#ffffff', fontSize: 8, fontFamily: 'Helvetica-Bold' }}>{RESUME_LABELS.promoted}</Text>
-              </View>
-            )}
+      {/* Keeps the heading on the same page as its first bullet. */}
+      <View wrap={false}>
+        <View style={styles.roleHeader}>
+          <View style={{ flex: 1 }}>
+            <View style={{ flexDirection: 'row', alignItems: 'center' }}>
+              <Text style={styles.roleTitle}>{entry.title}</Text>
+              {entry.promoted && (
+                <View style={styles.promotedBadge}>
+                  <Text style={{ color: '#ffffff', fontSize: 8, fontFamily: 'Helvetica-Bold' }}>{RESUME_LABELS.promoted}</Text>
+                </View>
+              )}
+            </View>
+            <Text style={styles.roleCompany}>{entry.company}{showContract ? engagementSuffix(entry) : ''}</Text>
           </View>
-          <Text style={styles.roleCompany}>{entry.company}{showContract && entry.contract ? ` (${RESUME_LABELS.contract})` : ''}</Text>
+          <Text style={styles.roleDate}>{formatDate(entry.startDate)} – {formatDate(entry.endDate)}</Text>
         </View>
-        <Text style={styles.roleDate}>{formatDate(entry.startDate)} – {formatDate(entry.endDate)}</Text>
+        {firstPoint && <RoleBullet text={firstPoint} />}
       </View>
-      <View>
-        {entry.keyPoints.slice(0, 4).map((p, i) => (
-          <View key={i} style={{ flexDirection: 'row', marginBottom: 3 }}>
-            <Text style={{ width: 10, fontSize: 9, color: palette.mid }}>•</Text>
-            <Text style={{ flex: 1, fontSize: 9, color: palette.mid }}>{typeof p === 'string' ? p : (p as any).text}</Text>
-          </View>
-        ))}
-      </View>
+      {otherPoints.map((point, i) => (
+        <RoleBullet key={i} text={point} />
+      ))}
     </View>
   );
 }
@@ -238,7 +248,7 @@ export default function ResumeBeautifiedPdf({ data, includePhone = false, showCo
                           <Text style={{ color: '#ffffff', fontSize: 8, fontFamily: 'Helvetica-Bold' }}>{RESUME_LABELS.promoted}</Text>
                         </View>
                       )}
-                      <Text style={{ fontSize: 9, color: palette.muted, marginLeft: 6 }}>— {r.company}{showContract && r.contract ? ` (${RESUME_LABELS.contract})` : ''}</Text>
+                      <Text style={{ fontSize: 9, color: palette.muted, marginLeft: 6 }}>— {r.company}{showContract ? engagementSuffix(r) : ''}</Text>
                     </View>
                     <Text style={{ fontSize: 8, color: palette.muted }}>{formatDate(r.startDate)} – {formatDate(r.endDate)}</Text>
                   </View>

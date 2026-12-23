@@ -2,7 +2,7 @@ import { Metadata } from 'next';
 import { resume } from './data/resume/resume';
 
 const title = `Resume - ${resume.fullName}`;
-const description = `${resume.title} with 13+ years of experience in TypeScript, React, Next.js, Node.js, C#/.NET, Python, AWS, Azure, GCP, Docker, Kubernetes, and Terraform. Full-stack development, microservices, CI/CD, cybersecurity platforms, and SOAR.`;
+const description = `${resume.title} with 13+ years of experience in TypeScript, React, Next.js, Node.js, C#/.NET, Python, AWS, GCP, Docker, Kubernetes, and Terraform. Full-stack development, microservices, CI/CD, cybersecurity platforms, and SOAR.`;
 const url = `${resume.website}/about/resume`;
 
 export const metadata: Metadata = {

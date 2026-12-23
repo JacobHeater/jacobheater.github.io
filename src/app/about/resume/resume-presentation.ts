@@ -21,6 +21,15 @@ export function collectUniqueTechnologies(entry: { technicalSkills: { items: str
   return Array.from(new Set(entry.technicalSkills.flatMap(skill => skill.items)));
 }
 
+/** Suffix for roles that were not permanent, such as " (Contract)". */
+export function engagementSuffix(entry: { contract?: boolean; freelance?: boolean }): string {
+  if (entry.contract) {
+    return ` (${RESUME_LABELS.contract})`;
+  }
+
+  return entry.freelance ? ` (${RESUME_LABELS.freelance})` : '';
+}
+
 export function decodePhoneNumber(rawPhoneNumber: string): string {
   const value = rawPhoneNumber.trim();
 

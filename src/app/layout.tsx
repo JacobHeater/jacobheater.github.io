@@ -29,7 +29,7 @@ export const metadata: Metadata = {
   description:
     "Jacob Heater's personal website, resume, blog, and portfolio. Principal Software Engineer based in the Washington DC Metro Area. Explore blog entries on technology, theology, apologetics, rational faith, and more.",
   keywords:
-    'Jacob Heater, software engineer, engineering manager, Principal Software Engineer, resume, blog, portfolio, JavaScript, TypeScript, React, Next.js, Node.js, C#, .NET, Python, Washington DC Metro Area, open source, technology, leadership, theology, apologetics, rational theology, revelation, reorganization, faith, Christianity, cloud, DevOps, AWS, Azure, GCP, Docker, Kubernetes, Terraform, CI/CD, Agile, Scrum, management, servant leadership, system-restore, npm, StackOverflow, HackerRank, LinkedIn',
+    'Jacob Heater, software engineer, engineering manager, Principal Software Engineer, resume, blog, portfolio, JavaScript, TypeScript, React, Next.js, Node.js, C#, .NET, Python, Washington DC Metro Area, open source, technology, leadership, theology, apologetics, rational theology, revelation, reorganization, faith, Christianity, cloud, DevOps, AWS, GCP, Docker, Kubernetes, Terraform, CI/CD, Agile, Scrum, management, servant leadership, system-restore, npm, StackOverflow, HackerRank, LinkedIn',
   authors: [{ name: 'Jacob Heater' }],
   robots: 'index, follow',
   openGraph: {

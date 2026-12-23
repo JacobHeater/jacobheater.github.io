@@ -4,6 +4,7 @@ import { resume } from './data/resume/resume';
 import { IExperienceEntry } from './models/resume';
 import ExportPdfControls from './components/export-pdf-controls';
 import {
+  engagementSuffix,
   formatDate,
   RESUME_LABELS,
 } from './resume-presentation';
@@ -209,7 +210,7 @@ function FullRoleEntry({
               <span className="text-xs font-medium text-[var(--gray-700)] ml-2">{`(${RESUME_LABELS.promoted})`}</span>
             )}
           </h3>
-          <p className="text-sm text-[var(--gray-700)]">{entry.company}</p>
+          <p className="text-sm text-[var(--gray-700)]">{entry.company}{engagementSuffix(entry)}</p>
         </div>
         <time className="text-xs text-[var(--gray-700)] whitespace-nowrap mt-1 sm:mt-0">
           {formatDate(entry.startDate)} – {formatDate(entry.endDate)}
@@ -234,7 +235,7 @@ function CondensedRoleEntry({ entry }: { entry: IExperienceEntry }) {
       itemType="https://schema.org/OrganizationRole">
       <p>
         <span className="font-semibold text-[var(--foreground)]" itemProp="roleName">{entry.title}{entry.promoted && <span className="text-xs font-medium text-[var(--gray-700)] ml-2">{`(${RESUME_LABELS.promoted})`}</span>}</span>
-        <span className="text-[var(--gray-700)]"> — {entry.company}</span>
+        <span className="text-[var(--gray-700)]"> — {entry.company}{engagementSuffix(entry)}</span>
       </p>
       <time className="text-xs text-[var(--gray-700)] whitespace-nowrap">
         {formatDate(entry.startDate)} – {formatDate(entry.endDate)}
