@@ -1,3 +1,4 @@
+import { Metadata } from 'next';
 import { BlogSeriesRenderer } from '../../components/blog-series-renderer';
 import { blogEntryErd } from '../../models/blog-map';
 import fs from 'fs';
@@ -7,10 +8,33 @@ interface BlogSeriesPageProps {
   params: Promise<{ entry: string[] }>;
 }
 
+// Only entries that have children are series; the rest have no series page.
 export function generateStaticParams() {
-  return blogEntryErd.getAllEntries().map((entry) => ({
-    entry: entry.path.split('/').slice(1),
-  }));
+  return blogEntryErd
+    .getAllEntries()
+    .filter((entry) => (blogEntryErd.getChildren(entry)?.length ?? 0) > 0)
+    .map((entry) => ({
+      entry: entry.path.split('/').slice(1),
+    }));
+}
+
+/**
+ * A series page repeats the full text of every entry in the series, so it is
+ * kept out of search results. The entries themselves are what should rank.
+ */
+export async function generateMetadata({
+  params,
+}: BlogSeriesPageProps): Promise<Metadata> {
+  const entry = (await params).entry;
+  const blogEntry = blogEntryErd.getEntryByPath(`/${entry.join('/')}`);
+
+  return {
+    title: blogEntry
+      ? `${blogEntry.title} Series - Jacob Heater`
+      : 'Series Not Found - Jacob Heater',
+    description: blogEntry?.description,
+    robots: { index: false, follow: true },
+  };
 }
 
 export default async function BlogSeriesPage({ params }: BlogSeriesPageProps) {

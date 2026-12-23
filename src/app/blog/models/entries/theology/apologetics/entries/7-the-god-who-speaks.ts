@@ -8,6 +8,9 @@ export const theGodWhoSpeaksEntry: BlogEntry = {
     '/blog/content/theology/apologetics/the-god-who-speaks/content.md',
   description: 'Examples of sensory revelation in scripture',
   path: '/theology/apologetics/the-god-who-speaks',
+  seoTitle: 'The God Who Speaks - Sensory Revelation in Scripture',
+  seoDescription:
+    'Examples of sensory revelation in scripture: God in the garden, the burning bush, the whirlwind, and the voice from heaven.',
   tags: [
     'theology',
     'faith',

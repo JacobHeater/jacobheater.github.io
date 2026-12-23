@@ -8,6 +8,9 @@ export const madeInHisImageEntry: BlogEntry = {
     '/blog/content/theology/apologetics/made-in-his-image/content.md',
   description: 'The unique spiritual nature of humans in creation',
   path: '/theology/apologetics/made-in-his-image',
+  seoTitle: 'Made in His Image - What the Image of God Means',
+  seoDescription:
+    'The unique spiritual nature of humans in creation, the meaning of tselem in Genesis, and why humans can perceive a transcendent God.',
   tags: [
     'theology',
     'faith',

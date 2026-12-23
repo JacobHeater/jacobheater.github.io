@@ -7,6 +7,9 @@ export const howDoWeKnowWhatWeKnowEntry: BlogEntry = {
   contentPath: '/blog/content/theology/apologetics/language-thought-knowledge/content.md',
   description: 'How do we know what we know?',
   path: '/theology/apologetics/language-thought-knowledge',
+  seoTitle: 'Language and Thought as the Foundation of Knowledge',
+  seoDescription:
+    'How do we know what we know? How language forms the basis of thought, and why all vocabulary is grounded in sensory experience.',
   tags: [
     'theology',
     'faith',

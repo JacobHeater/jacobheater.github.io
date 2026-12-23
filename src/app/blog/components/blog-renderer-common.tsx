@@ -1,7 +1,6 @@
 import { FormattedDate } from '@/app/components/formatted-date';
 import { MarkdownViewer } from '@/app/components/markdown/markdown-viewer';
 import { BlogEntry } from '../models/blog-entry';
-import { HtmlTitle } from '@/app/components/html-title';
 import Link from 'next/link';
 import { DividerBar } from '@/app/components/divider-bar';
 import { ChevronLeft } from '@mui/icons-material';
@@ -15,7 +14,8 @@ interface BlogRendererCommonProps {
   backArrow?: boolean;
   dividerBar?: boolean;
   seriesButton?: boolean;
-  autoSetHtmlTitle?: boolean;
+  /** Heading level for the entry title. Use 2 when several entries share a page. */
+  headingLevel?: 1 | 2;
   content: string;
 }
 
@@ -34,16 +34,16 @@ export function BlogRendererCommon({
   className,
   dividerBar = false,
   seriesButton = false,
-  autoSetHtmlTitle = true,
+  headingLevel = 1,
   content,
 }: BlogRendererCommonProps) {
   const blogPath = blog.path.startsWith('/') ? blog.path.slice(1) : blog.path;
   const isSeries = blogChildren && blogChildren.length > 0;
   const seriesButtonVisible = seriesButton && isSeries;
+  const TitleHeading = headingLevel === 1 ? 'h1' : 'h2';
 
   return (
     <>
-      {autoSetHtmlTitle && <HtmlTitle title={`Blog | ${blog.title}`} />}
       <article className={`prose max-w-none break-words ${className ?? ''}`}>
         {dividerBar && (
           <div className="not-prose">
@@ -65,7 +65,7 @@ export function BlogRendererCommon({
           </div>
         )}
         <div className="not-prose text-4xl font-bold tracking-tight mb-4 flex flex-row items-center text-foreground">
-          {blog.title}
+          <TitleHeading>{blog.title}</TitleHeading>
           {isSeries && (
             <>
               <Badge className="ml-4 shrink-0 tracking-normal">Series</Badge>

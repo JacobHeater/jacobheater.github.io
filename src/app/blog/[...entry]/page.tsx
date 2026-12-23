@@ -1,11 +1,90 @@
 import { Metadata } from 'next';
 import { BlogRenderer } from '../components/blog-renderer';
 import { blogEntryErd } from '../models/blog-map';
+import { BlogEntry } from '../models/blog-entry';
+import { SITE_AUTHOR, SITE_URL } from '@/app/site';
 import fs from 'fs';
 import path from 'path';
 
 interface BlogEntryPageProps {
   params: Promise<{ entry: string[] }>;
+}
+
+function toIsoDate(date: { year: number; month: number; day: number }) {
+  return new Date(Date.UTC(date.year, date.month - 1, date.day)).toISOString();
+}
+
+function entryTitle(blogEntry: BlogEntry) {
+  return blogEntry.seoTitle ?? `${blogEntry.title} - ${SITE_AUTHOR}`;
+}
+
+function entryDescription(blogEntry: BlogEntry) {
+  return (
+    blogEntry.seoDescription ??
+    blogEntry.description ??
+    `Read ${blogEntry.title} on ${SITE_AUTHOR}'s blog.`
+  );
+}
+
+/** BlogPosting + BreadcrumbList structured data for search engines. */
+function entryJsonLd(blogEntry: BlogEntry) {
+  const url = `${SITE_URL}/blog${blogEntry.path}`;
+  const ancestors: BlogEntry[] = [];
+  for (
+    let parent = blogEntryErd.getParent(blogEntry);
+    parent;
+    parent = blogEntryErd.getParent(parent)
+  ) {
+    ancestors.unshift(parent);
+  }
+  const breadcrumbs = [
+    { name: 'Blog', item: `${SITE_URL}/blog` },
+    ...ancestors.map((ancestor) => ({
+      name: ancestor.title,
+      item: `${SITE_URL}/blog${ancestor.path}`,
+    })),
+    { name: blogEntry.title, item: url },
+  ];
+  const series = ancestors[ancestors.length - 1];
+
+  return {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'BlogPosting',
+        '@id': `${url}#post`,
+        mainEntityOfPage: url,
+        url,
+        headline: blogEntry.title,
+        description: entryDescription(blogEntry),
+        datePublished: toIsoDate(blogEntry.publicationDate),
+        dateModified: toIsoDate(
+          blogEntry.lastUpdatedDate ?? blogEntry.publicationDate
+        ),
+        inLanguage: 'en',
+        keywords: (blogEntry.keywords ?? blogEntry.tags).join(', '),
+        image: blogEntry.ogImage ?? `${SITE_URL}/portrait.jpg`,
+        author: { '@type': 'Person', name: SITE_AUTHOR, url: SITE_URL },
+        publisher: { '@type': 'Person', name: SITE_AUTHOR, url: SITE_URL },
+        isPartOf: series
+          ? {
+              '@type': 'CreativeWorkSeries',
+              name: series.title,
+              url: `${SITE_URL}/blog${series.path}`,
+            }
+          : undefined,
+      },
+      {
+        '@type': 'BreadcrumbList',
+        itemListElement: breadcrumbs.map((crumb, index) => ({
+          '@type': 'ListItem',
+          position: index + 1,
+          name: crumb.name,
+          item: crumb.item,
+        })),
+      },
+    ],
+  };
 }
 
 export function generateStaticParams() {
@@ -27,44 +106,27 @@ export async function generateMetadata({
     };
   }
 
-  const title = blogEntry.seoTitle ?? `${blogEntry.title} - Jacob Heater`;
-  const description =
-    blogEntry.seoDescription ??
-    blogEntry.description ??
-    `Read ${blogEntry.title} on Jacob Heater's blog.`;
+  const title = entryTitle(blogEntry);
+  const description = entryDescription(blogEntry);
   const keywords =
-    blogEntry.keywords ??
-    blogEntry.tags.concat([
-      'blog',
-      'Jacob Heater',
-      'technology',
-      'software engineering',
-    ]);
-  const url = `https://jacobheater.com/blog${blogEntry.path}`;
+    blogEntry.keywords ?? blogEntry.tags.concat(['blog', SITE_AUTHOR]);
+  const url = `${SITE_URL}/blog${blogEntry.path}`;
 
   return {
     title,
     description,
     keywords,
-    authors: [{ name: 'Jacob Heater' }],
+    authors: [{ name: SITE_AUTHOR }],
     openGraph: {
       title,
       description,
       type: 'article',
       url,
-      publishedTime: new Date(
-        blogEntry.publicationDate.year,
-        blogEntry.publicationDate.month - 1,
-        blogEntry.publicationDate.day
-      ).toISOString(),
+      publishedTime: toIsoDate(blogEntry.publicationDate),
       modifiedTime: blogEntry.lastUpdatedDate
-        ? new Date(
-            blogEntry.lastUpdatedDate.year,
-            blogEntry.lastUpdatedDate.month - 1,
-            blogEntry.lastUpdatedDate.day
-          ).toISOString()
+        ? toIsoDate(blogEntry.lastUpdatedDate)
         : undefined,
-      authors: ['Jacob Heater'],
+      authors: [SITE_AUTHOR],
       tags: blogEntry.tags,
       images: blogEntry.ogImage
         ? [{ url: blogEntry.ogImage, alt: title }]
@@ -102,5 +164,18 @@ export default async function BlogEntryPage({ params }: BlogEntryPageProps) {
   );
   const rawContent = fs.readFileSync(filePath, 'utf-8');
 
-  return <BlogRenderer blog={blogEntry} content={rawContent} />;
+  return (
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(entryJsonLd(blogEntry)).replace(
+            /</g,
+            '\\u003c'
+          ),
+        }}
+      />
+      <BlogRenderer blog={blogEntry} content={rawContent} />
+    </>
+  );
 }
