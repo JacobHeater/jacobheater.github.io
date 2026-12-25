@@ -81,4 +81,6 @@ The writing is Jacob's own voice: blunt, plain and conversational. Fix errors, b
 
 Reviewers are read-only; the main session makes all edits. Commit, push or open a PR only when asked. Commit subjects are short, imperative and capitalized, like "Fix dependency vulnerabilities in katex".
 
+After a PR merges, delete its branch without asking. GitHub deletes the remote one; locally, switch to `main`, pull, run `git fetch --prune`, then `git branch -D <branch>`. Squash merges make `-d` refuse, so first confirm the branch tip matches the merged PR's head commit (`gh pr view <number> --json state,headRefOid`). If it does not match, keep the branch and ask.
+
 Review criteria are in [REVIEW.md](REVIEW.md).
