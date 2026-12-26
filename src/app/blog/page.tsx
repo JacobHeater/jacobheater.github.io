@@ -1,6 +1,7 @@
 import { Metadata } from 'next';
 import { blogEntryErd } from './models/blog-map';
 import { RenderTree } from './components/blog-tree-renderer';
+import { BlogSearch } from './components/blog-search';
 import { HtmlTitle } from '../components/html-title';
 import { DEFAULT_SHARE_IMAGE } from '@/app/site';
 
@@ -60,9 +61,11 @@ export default function Blog() {
       </div>
       <h2 className="text-2xl font-semibold tracking-tight">Blog Entries</h2>
       <div className="mt-4 md:w-[60vw]">
-        {blogEntryErd.getRootEntries().map((root) => (
-          <RenderTree key={root.id} entry={root} level={0} />
-        ))}
+        <BlogSearch>
+          {blogEntryErd.getRootEntries().map((root) => (
+            <RenderTree key={root.id} entry={root} level={0} />
+          ))}
+        </BlogSearch>
       </div>
     </div>
   );
