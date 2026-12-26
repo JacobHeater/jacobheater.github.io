@@ -25,7 +25,8 @@
  *
  * Conventions (not tokens, but please keep to them):
  *   radius   controls rounded-lg, cards/dialogs rounded-xl, pills rounded-full
- *   motion   duration-150 ease-out, color/background only; no scale or lift
+ *   motion   duration-150 ease-out, color/background only; no scale or lift.
+ *            Exception: .collapsible sections animate height over 200ms
  *   color    interactive things and neon hairlines are blue; headings and labels are neutral
  */
 @theme inline {
@@ -222,6 +223,51 @@
 
 body.dark .theme-skeleton-thumb {
   left: 14px;
+}
+
+/*
+ * Animated <details>: <summary> followed by one wrapper <div>. Animating grid
+ * rows avoids needing a fixed height. Browsers without ::details-content just
+ * toggle instantly. Unlayered so the chevron rule beats MUI's own transition.
+ */
+@media (prefers-reduced-motion: no-preference) {
+  .collapsible::details-content {
+    display: grid;
+    grid-template-rows: 0fr;
+    transition:
+      grid-template-rows 200ms ease-out,
+      content-visibility 200ms allow-discrete;
+  }
+
+  .collapsible[open]::details-content {
+    grid-template-rows: 1fr;
+  }
+
+  .collapsible > div {
+    min-width: 0;
+    min-height: 0;
+    overflow: hidden;
+  }
+
+  /*
+   * Clip only while opening, so focus outlines are not cut off afterwards. Not a
+   * transition: those do not run the first time a closed section is rendered.
+   */
+  .collapsible[open] > div {
+    overflow: visible;
+    animation: collapsible-clip 200ms;
+  }
+
+  .collapsible > summary svg {
+    transition: rotate 200ms ease-out;
+  }
+}
+
+@keyframes collapsible-clip {
+  from,
+  to {
+    overflow: hidden;
+  }
 }
 
 /* Definition tooltip styling */
