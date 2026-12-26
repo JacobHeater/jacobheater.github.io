@@ -2,6 +2,7 @@ import { Metadata } from 'next';
 import { blogEntryErd } from './models/blog-map';
 import { RenderTree } from './components/blog-tree-renderer';
 import { HtmlTitle } from '../components/html-title';
+import { DEFAULT_SHARE_IMAGE } from '@/app/site';
 
 export const metadata: Metadata = {
   title: 'Blog - Jacob Heater',
@@ -26,12 +27,14 @@ export const metadata: Metadata = {
       "Explore Jacob Heater's blog covering technology, software engineering, theology, apologetics, rational faith, and more.",
     type: 'website',
     url: 'https://jacobheater.com/blog',
+    images: [DEFAULT_SHARE_IMAGE],
   },
   twitter: {
     card: 'summary',
     title: 'Blog - Jacob Heater',
     description:
       "Explore Jacob Heater's blog covering technology, software engineering, theology, apologetics, rational faith, and more.",
+    images: [DEFAULT_SHARE_IMAGE],
   },
   alternates: {
     canonical: 'https://jacobheater.com/blog',
