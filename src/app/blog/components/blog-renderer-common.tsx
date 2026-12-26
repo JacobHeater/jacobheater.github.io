@@ -6,6 +6,7 @@ import { DividerBar } from '@/app/components/divider-bar';
 import { ChevronLeft } from '@mui/icons-material';
 import { Badge } from '@/app/components/badge';
 import { buttonClasses } from '@/app/components/button';
+import { BlogAudioPlayer } from './blog-audio-player';
 
 interface BlogRendererCommonProps {
   blog: BlogEntry;
@@ -117,6 +118,9 @@ export function BlogRendererCommon({
           <p className="not-prose mb-8 text-lg leading-relaxed text-muted">
             {blog.description}
           </p>
+        )}
+        {blog.audio && (
+          <BlogAudioPlayer audio={blog.audio} title={blog.title} />
         )}
         <div>
           <MarkdownViewer>{content}</MarkdownViewer>
