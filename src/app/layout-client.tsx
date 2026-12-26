@@ -76,83 +76,88 @@ export default function LayoutClient({
           theme,
           setTheme,
         }}>
-        <header className="no-print fixed top-0 left-0 right-0 flex justify-between items-center p-4 bg-background/85 backdrop-blur-md z-10 border-b border-border neon-rule-bottom">
-          <Link
-            href="/"
-            className="text-[var(--primary)] text-2xl md:text-4xl cursive cursor-pointer select-none hover:text-[var(--secondary)] transition-colors duration-150 rounded-sm">
-            Jacob Heater
-          </Link>
-          <nav className="absolute hidden md:block left-1/2 transform -translate-x-1/2">
-            <div className="flex gap-1">
-              {sitetree.map((entry) => (
-                <Link
-                  key={entry.url}
-                  href={entry.url}
-                  aria-current={isActive(entry.url) ? 'page' : undefined}
-                  className={`px-3 py-1.5 rounded-lg text-sm font-medium transition-colors duration-150 ${
-                    isActive(entry.url)
-                      ? 'text-primary bg-primary-soft hover:text-primary'
-                      : 'text-muted hover:text-foreground'
-                  }`}>
-                  {entry.displayText}
-                </Link>
-              ))}
+        {/* mui-fixed: MUI pads this by the scrollbar width while a dialog hides the scrollbar.
+            The inner row keeps the centered nav inside that padding, so nothing shifts. */}
+        <header className="mui-fixed no-print fixed top-0 left-0 right-0 p-4 bg-background/85 backdrop-blur-md z-10 border-b border-border neon-rule-bottom">
+          <div className="relative flex justify-between items-center">
+            <Link
+              href="/"
+              className="text-[var(--primary)] text-2xl md:text-4xl cursive cursor-pointer select-none hover:text-[var(--secondary)] transition-colors duration-150 rounded-sm">
+              Jacob Heater
+            </Link>
+            <nav className="absolute hidden md:block left-1/2 transform -translate-x-1/2">
+              <div className="flex gap-1">
+                {sitetree.map((entry) => (
+                  <Link
+                    key={entry.url}
+                    href={entry.url}
+                    aria-current={isActive(entry.url) ? 'page' : undefined}
+                    className={`px-3 py-1.5 rounded-lg text-sm font-medium transition-colors duration-150 ${
+                      isActive(entry.url)
+                        ? 'text-primary bg-primary-soft hover:text-primary'
+                        : 'text-muted hover:text-foreground'
+                    }`}>
+                    {entry.displayText}
+                  </Link>
+                ))}
+              </div>
+            </nav>
+            <div className="flex md:hidden">
+              <button
+                type="button"
+                aria-label="Open menu"
+                aria-expanded={drawerOpen}
+                onClick={() => setDrawerOpen(true)}
+                className="inline-flex items-center justify-center rounded-lg p-1.5 text-muted hover:text-foreground hover:bg-surface cursor-pointer transition-colors duration-150">
+                <MenuIcon aria-hidden="true" />
+              </button>
             </div>
-          </nav>
-          <div className="flex md:hidden">
-            <button
-              type="button"
-              aria-label="Open menu"
-              aria-expanded={drawerOpen}
-              onClick={() => setDrawerOpen(true)}
-              className="inline-flex items-center justify-center rounded-lg p-1.5 text-muted hover:text-foreground hover:bg-surface cursor-pointer transition-colors duration-150">
-              <MenuIcon aria-hidden="true" />
-            </button>
-          </div>
-          <div className="flex items-center gap-1 text-muted">
-            <Tooltip
-              id="toggle-theme-tooltip"
-              content={`Switch to ${theme === 'light' ? 'dark' : 'light'} mode`}
-              className="no-print invisible md:visible"
-            />
-            <LightModeIcon aria-hidden="true" fontSize="small" />
-            {mounted ? (
-              <Switch
-                data-tooltip-id="toggle-theme-tooltip"
-                size="medium"
-                checked={theme === 'dark'}
-                onChange={toggleTheme}
-                inputProps={{ 'aria-label': 'Toggle dark mode' }}
-                sx={switchSx}
+            <div className="flex items-center gap-1 text-muted">
+              <Tooltip
+                id="toggle-theme-tooltip"
+                content={`Switch to ${theme === 'light' ? 'dark' : 'light'} mode`}
+                className="no-print invisible md:visible"
               />
-            ) : (
-              <span
-                className="inline-flex items-center justify-center"
-                style={{ width: 58, height: 38 }}>
+              <LightModeIcon aria-hidden="true" fontSize="small" />
+              {mounted ? (
+                <Switch
+                  data-tooltip-id="toggle-theme-tooltip"
+                  size="medium"
+                  checked={theme === 'dark'}
+                  onChange={toggleTheme}
+                  inputProps={{ 'aria-label': 'Toggle dark mode' }}
+                  sx={switchSx}
+                />
+              ) : (
                 <span
-                  className="relative rounded-full opacity-40"
-                  style={{
-                    width: 34,
-                    height: 14,
-                    backgroundColor: 'currentColor',
-                  }}>
+                  className="inline-flex items-center justify-center"
+                  style={{ width: 58, height: 38 }}>
                   <span
-                    className="theme-skeleton-thumb absolute rounded-full shadow-md"
+                    className="relative rounded-full opacity-40"
                     style={{
-                      width: 20,
-                      height: 20,
-                      top: -3,
-                      backgroundColor: 'var(--foreground)',
-                      opacity: 0.6,
-                    }}
-                  />
+                      width: 34,
+                      height: 14,
+                      backgroundColor: 'currentColor',
+                    }}>
+                    <span
+                      className="theme-skeleton-thumb absolute rounded-full shadow-md"
+                      style={{
+                        width: 20,
+                        height: 20,
+                        top: -3,
+                        backgroundColor: 'var(--foreground)',
+                        opacity: 0.6,
+                      }}
+                    />
+                  </span>
                 </span>
-              </span>
-            )}
-            <DarkModeIcon aria-hidden="true" fontSize="small" />
+              )}
+              <DarkModeIcon aria-hidden="true" fontSize="small" />
+            </div>
           </div>
         </header>
-        <main className="flex-grow flex-shrink-0 py-10 pt-[72px] print:pt-0 print:py-0 w-[90vw] md:w-[70vw] print:w-[95vw] mx-auto">
+        {/* The one place page width is set. Pages fill it, so content does not shift between them. */}
+        <main className="flex-grow flex-shrink-0 py-10 pt-[72px] print:pt-0 print:py-0 w-[90vw] max-w-3xl print:w-[95vw] print:max-w-none mx-auto">
           {children}
         </main>
         <SwipeableDrawer

@@ -78,7 +78,7 @@ export function MarkdownViewer({ children }: { children: React.ReactNode }) {
               alt={props.alt as string}
               width={500}
               height={500}
-              className="w-[90vw] md:w-[50vw] mx-auto my-4"
+              className="w-full mx-auto my-4"
               priority
               unoptimized
             />

@@ -60,7 +60,7 @@ export default function Blog() {
         </p>
       </div>
       <h2 className="text-2xl font-semibold tracking-tight">Blog Entries</h2>
-      <div className="mt-4 md:w-[60vw]">
+      <div className="mt-4">
         <BlogSearch>
           {blogEntryErd.getRootEntries().map((root) => (
             <RenderTree key={root.id} entry={root} level={0} />

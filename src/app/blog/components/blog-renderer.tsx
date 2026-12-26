@@ -4,7 +4,7 @@ import { RenderTree } from './blog-tree-renderer';
 import { BlogEntry } from '../models/blog-entry';
 import { blogEntryErd } from '../models/blog-map';
 import { DividerBar } from '@/app/components/divider-bar';
-import { BLOG_COLUMN_CLASS, BlogLink, BlogTagLink } from './blog-link';
+import { BlogLink, BlogTagLink } from './blog-link';
 import { BlogRendererCommon } from './blog-renderer-common';
 
 interface BlogRendererProps {
@@ -24,7 +24,7 @@ export function BlogRenderer({ blog, content }: BlogRendererProps) {
     index >= 0 && index < siblings.length - 1 ? siblings[index + 1] : null;
 
   return (
-    <div className={BLOG_COLUMN_CLASS}>
+    <div>
       <BlogRendererCommon
         blog={blog}
         blogChildren={blogChildren || []}

@@ -59,7 +59,7 @@ export const metadata: Metadata = {
 
 export default function Home() {
   return (
-    <section className="pt-5 pb-12 sm:px-6 lg:px-8 text-[var(--foreground)]">
+    <section className="pt-5 pb-12 text-[var(--foreground)]">
       <HtmlTitle title="Jacob Heater - Principal Software Engineer" />
       <div className="text-center mb-12">
         <h1 className="text-4xl font-bold tracking-tight sm:text-5xl lg:text-6xl">
@@ -81,7 +81,7 @@ export default function Home() {
         />
       </div>
 
-      <div className="prose prose-lg mx-auto">
+      <div className="prose prose-lg max-w-none">
         <p className="lead">
           I&apos;m a highly skilled, full stack software engineering leader with
           extensive experience in systems design, software architecture, and

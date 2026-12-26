@@ -2,7 +2,7 @@ import { BlogEntry } from '../models/blog-entry';
 import { BlogRendererCommon } from './blog-renderer-common';
 import { blogEntryErd } from '../models/blog-map';
 import { DividerBar } from '@/app/components/divider-bar';
-import { BLOG_COLUMN_CLASS, BlogTagLink } from './blog-link';
+import { BlogTagLink } from './blog-link';
 
 interface BlogRendererProps {
   blog: BlogEntry;
@@ -18,7 +18,7 @@ export function BlogSeriesRenderer({
   const tags = blogEntryErd.getDistinctTagsForSelfAndDescendants(blog);
 
   return (
-    <div className={BLOG_COLUMN_CLASS}>
+    <div>
       <h1 className="text-3xl my-10 text-center font-bold tracking-tight">
         You are reading the{' '}
         <span className="text-[var(--accent)]">{blog.title}</span>
