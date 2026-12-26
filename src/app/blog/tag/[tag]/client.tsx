@@ -35,7 +35,7 @@ export function TagSearchClient({ tag }: { tag: string }) {
     }
 
     return (
-      <div className="flex flex-col p-4 w-[90vw] md:w-[70vw] l:w-[70vw] mx-auto mt-8">
+      <div className="flex flex-col pt-5">
         <div className="text-2xl font-bold">
           <SearchIcon /> Blog Entries by Tag &quot;{params.tag}&quot;
         </div>

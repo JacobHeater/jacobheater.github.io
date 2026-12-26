@@ -101,6 +101,11 @@
  * (text-*, hover:text-*, no-underline, font-*, ...) can override them.
  */
 @layer base {
+  /* Always show the scrollbar track, so short pages line up with long ones */
+  html {
+    overflow-y: scroll;
+  }
+
   body {
     margin: 0;
     font-family: var(--font-sans);
@@ -294,7 +299,8 @@ body.dark .theme-skeleton-thumb {
  * Unlayered on purpose so the variable mapping wins over the plugin's defaults
  * (which live in @layer utilities). The --tw-prose-* variables point at the
  * site variables, so prose follows light/dark mode without prose-invert.
- * max-width is left at the plugin's 65ch to cap line length for readability.
+ * Page width comes from <main> in layout-client.tsx, so pages pair prose with
+ * max-w-none.
  */
 .prose {
   --tw-prose-body: var(--foreground);

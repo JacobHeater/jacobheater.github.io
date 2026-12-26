@@ -24,8 +24,7 @@ const seriesButtonClass = buttonClasses({ variant: 'secondary', size: 'sm' });
 /**
  * Renders a blog article (title, meta, description, markdown body) as a single
  * `.prose` article. UI chrome inside it is marked `not-prose`. Width is
- * controlled by the caller's column container, so prose's own max-width is
- * disabled here to avoid a double cap.
+ * set by <main> in layout-client.tsx, so prose's own max-width is disabled here.
  */
 export function BlogRendererCommon({
   blog,

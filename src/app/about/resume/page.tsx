@@ -47,7 +47,7 @@ export default function ResumePage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
       />
       <article
-        className="min-h-screen pt-6 pb-8 max-w-4xl mx-auto px-4 sm:px-6 text-[var(--foreground)]"
+        className="min-h-screen pt-5 pb-8 print:px-6 text-[var(--foreground)]"
         itemScope
         itemType="https://schema.org/Person">
         <HtmlTitle title={`Resume - ${resume.fullName}`} />

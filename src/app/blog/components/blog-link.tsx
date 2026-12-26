@@ -1,12 +1,6 @@
 import Link from 'next/link';
 import { BlogEntry } from '../models/blog-entry';
 
-/**
- * Width shared by the article column and the sections around it (tags,
- * series, prev/next) so everything on a blog page lines up.
- */
-export const BLOG_COLUMN_CLASS = 'mx-auto w-full max-w-[70ch]';
-
 // Note: colors/underline live on an inner <span> so they are not overridden by
 // prose link styles when these render inside a .prose container.
 
