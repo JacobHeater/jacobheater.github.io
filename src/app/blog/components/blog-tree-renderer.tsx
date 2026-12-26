@@ -8,7 +8,8 @@ import { Badge } from '@/app/components/badge';
 /**
  * Renders a tree of blog entries. Entries with children are collapsible, using
  * native <details> so collapsed links stay in the prerendered HTML. The top
- * level starts open and deeper levels start collapsed.
+ * level starts open and deeper levels start collapsed. The open/close animation
+ * is .collapsible in globals.css, which needs the single <div> around children.
  * @param entry The current blog entry.
  * @param level The current nesting level.
  * @returns A JSX element representing the tree.
@@ -32,15 +33,17 @@ export function RenderTree({
   }
 
   return (
-    <details open={level === 0} className="[&[open]>summary_svg]:rotate-180">
+    <details open={level === 0} className="collapsible [&[open]>summary_svg]:rotate-180">
       <summary
         className="group/summary pt-2 flex items-center cursor-pointer [&::-webkit-details-marker]:hidden"
         style={indent}>
         <TreeRow entry={entry} isSeries />
       </summary>
-      {children.map((child) => (
-        <RenderTree key={child.id} entry={child} level={level + 1} />
-      ))}
+      <div>
+        {children.map((child) => (
+          <RenderTree key={child.id} entry={child} level={level + 1} />
+        ))}
+      </div>
     </details>
   );
 }
