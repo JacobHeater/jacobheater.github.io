@@ -23,4 +23,8 @@ export const theGodOfRevelationEntry: BlogEntry = {
     'logos',
   ],
   title: 'The God of Revelation',
+  audio: {
+    src: '/blog/theology/apologetics/the-god-of-revelation/audio.mp3',
+    durationSeconds: 343,
+  },
 };
