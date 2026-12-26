@@ -2,7 +2,7 @@ import { Metadata } from 'next';
 import { BlogRenderer } from '../components/blog-renderer';
 import { blogEntryErd } from '../models/blog-map';
 import { BlogEntry } from '../models/blog-entry';
-import { SITE_AUTHOR, SITE_URL } from '@/app/site';
+import { DEFAULT_SHARE_IMAGE, SITE_AUTHOR, SITE_URL } from '@/app/site';
 import fs from 'fs';
 import path from 'path';
 
@@ -63,7 +63,7 @@ function entryJsonLd(blogEntry: BlogEntry) {
         ),
         inLanguage: 'en',
         keywords: (blogEntry.keywords ?? blogEntry.tags).join(', '),
-        image: blogEntry.ogImage ?? `${SITE_URL}/portrait.jpg`,
+        image: blogEntry.ogImage ?? DEFAULT_SHARE_IMAGE.url,
         author: { '@type': 'Person', name: SITE_AUTHOR, url: SITE_URL },
         publisher: { '@type': 'Person', name: SITE_AUTHOR, url: SITE_URL },
         isPartOf: series
@@ -130,13 +130,15 @@ export async function generateMetadata({
       tags: blogEntry.tags,
       images: blogEntry.ogImage
         ? [{ url: blogEntry.ogImage, alt: title }]
-        : undefined,
+        : [DEFAULT_SHARE_IMAGE],
     },
     twitter: {
       card: blogEntry.twitterImage ? 'summary_large_image' : 'summary',
       title,
       description,
-      images: blogEntry.twitterImage ? [blogEntry.twitterImage] : undefined,
+      images: [
+        blogEntry.twitterImage ?? blogEntry.ogImage ?? DEFAULT_SHARE_IMAGE,
+      ],
     },
     alternates: {
       canonical: url,
