@@ -25,4 +25,8 @@ export const theLogosEntry: BlogEntry = {
     'logos',
   ],
   title: 'Christ, The Logos',
+  audio: {
+    src: '/blog/theology/apologetics/the-logos/audio.mp3',
+    durationSeconds: 1122,
+  },
 };
