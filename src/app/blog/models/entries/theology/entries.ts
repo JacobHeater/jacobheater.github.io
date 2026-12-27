@@ -11,6 +11,10 @@ export const theologyEntry: BlogEntry = {
     'Blog entries on Christian theology, including my confession of faith and a series on apologetics.',
   contentPath: '/blog/content/theology/content.md',
   tags: ['theology'],
+  audio: {
+    src: '/blog/theology/audio.mp3',
+    durationSeconds: 51,
+  },
 };
 
 export const confessionEntry: BlogEntry = {
