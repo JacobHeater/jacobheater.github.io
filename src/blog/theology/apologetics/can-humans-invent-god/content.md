@@ -1,73 +1,115 @@
-In the previous post, we tested the limits of human creativity across mathematics, music, and art. We observed that even the most abstract human creations are constrained by the properties and behaviors of nature. Mathematics relies on number systems derived from quantifying objects in the natural world. Music depends on the revealed behaviors of harmonics and <abbr title="A harsh, discordant mixture of sounds; lack of harmony between notes">dissonance</abbr>. Artistic <abbr title="A mythical creature composed of parts from different animals; any imaginary monster made up of incongruous parts">chimeras</abbr>—unicorns, griffins, sphinxes—are <abbr title="Combinations or mixtures of different elements; things composed of diverse parts">amalgamations</abbr> of existing natural entities, not novel creations from nothing.
+If no human invention has ever exceeded the properties and behaviors of the natural order that governs it, this raises a series of questions about the myths that are perpetuated against religion, primarily that humans invented God. Where, then, did the idea of God come from? I want to take the best answers I know of seriously.
 
-We also extended an invitation to <abbr title="To prove (a statement or theory) to be false; to refute">falsify</abbr> these claims. If any human creation can be demonstrated to exceed the properties and behaviors of nature, then humans possess the capacity for transcendence. No such example has emerged.
+## God Is Transcendent or He Is Not
 
-This brings us to the central question of this series: Can humans invent God?
+It is necessary to assert that God is either <abbr title="Existing apart from and not subject to the limitations of the material universe">transcendent</abbr> or he is not. If he is transcendent, then he is outside of nature and not governed by the laws of nature. If he is not transcendent, then he is governed by the laws of nature, and is in principle one more thing to be measured, understood, and eventually leveraged by human minds, in much the same way that water, electricity, and wind are. That, by definition, is not God, for humans who manipulate that version of god have power and dominion over that force. A god who is constrained by the system that he allegedly created is subordinate to it, and whatever that is, it is not what the Bible means by God.
 
-## God Must Be Transcendent or Not
+So the thing whose origin is in dispute is specific. It is the idea of a personal being who exists apart from the natural order, who depends on nothing, and who is the source of everything else. How did we come to know about a God who is transcendent, if he is not transcendent or does not exist?
 
-It is necessary to assert that God is either <abbr title="Existing apart from and not subject to the limitations of the material universe; beyond ordinary experience">transcendent</abbr> or he is not. There is no middle ground.
+If the answer is that we produced the idea from our own resources, then the human mind has originated content that exceeds everything it was ever given, and that would be a kind of transcendence of its own. However, there is no evidence of the mind doing this anywhere else, because, as far as I can tell, humans have never created anything that exceeds the constraints of nature.
 
-If God is transcendent, then he exists outside of nature and is not governed by the laws of nature. He is not measurable by the systems we use to understand the natural world. He cannot be leveraged, manipulated, or reorganized by human minds.
+## The Best Objection: Negation
 
-If God is not transcendent, then he is governed by the laws of nature. He is measurable by <abbr title="Based on observation or experience rather than theory or pure logic; verifiable through experimentation">empirical</abbr> means. He is necessarily able to be leveraged and used by human minds, much in the same way water, electricity, wind, and other materials are.
+The sharpest answer I know of goes like this. We didn't need to meet God in order to think of him. We are finite, mortal, and limited in what we know, so we imagine a being who is infinite, immortal, and all-knowing. David Hume argued this in the eighteenth century, saying that the mind takes the qualities it finds in itself and augments them without limit. Theologians even have a name for describing God by what he is not, the <abbr title="Latin for 'the negative way': describing God by saying what he is not">via negativa</abbr>. On this account God is a list of human limitations with the word "not" placed in front of each.
 
-But this presents a definitional problem. A god that can be measured, manipulated, and leveraged by humans is not God. Humans who manipulate that version of god have power and dominion over that force. By definition, that is not God.
+It's a good objection, and it fits the framework I've built better than I would like. Negation is a reorganization. I said so myself when I talked about infinity. I will even grant that each part of the idea, taken alone, can be traced to something in our experience. We know makers, we know persons, and we know the words "all" and "not." What I dispute is that anyone has shown these parts being assembled into this particular God by people who had not first been told about him. So let me grant the objection as much as I honestly can and see how far it gets.
 
-## If God Is Not Transcendent, He Is Not God
+## What Negation Cannot Do
 
-Of course, we know with great certainty that God is not measurable, nor is he able to be leveraged and reorganized by human minds, because there is no empirical evidence to certify those claims. No human has ever demonstrated the ability to command or manipulate the God of the Bible through natural means.
+Negating human limitations can tell you how God differs from us, but it cannot tell you that there is anyone there to differ. "Not finite" and "not mortal" are comparisons, and a comparison needs a subject before it can say anything about one. If I tell you that someone is not tall, not old, and not from around here, you have learned three ways in which he differs from other people, and you still have no idea who he is.
 
-In addition, if we acknowledge that God is not transcendent and that he is part of the natural order, then he is not God because he is constrained by the system that he allegedly created. A god constrained by his own creation is subordinate to that creation. That is not God.
+Therefore, the ability to articulate what God is not does not establish how humanity originally became aware of who God is. The real question is which came first. Did we arrive at a subject by stacking up negations, or did we already have a subject and reach for negations to describe him?
 
-If God is not real and he is immaterial, then we are back to the claim that God is not only not transcendent, but also that God does not exist.
+The Bible, read here only as a record of how one people spoke about their God, has it the second way. God is first encountered doing things. He speaks, he walks in the Garden, he calls Moses by name and gives his own. The abstract vocabulary of infinity and <abbr title="Not subject to change or alteration">immutability</abbr> shows up much later, in the work of theologians who already believed in him and were trying to speak carefully about someone they could not fully describe.
 
-In either case where God is not transcendent or God is not real, this necessarily begs an important question.
+To be fair, the Greeks are the hard case. Xenophanes mocked the gods of Homer and spoke of one god who was nothing like mortals. Aristotle reasoned his way to an Unmoved Mover, and Plotinus to a One that is beyond all description. I take these seriously, and they show that reason can get further than Zeus. Look at where it stopped, though. Aristotle's Mover did not make the world, which he held had always existed, and it takes no notice of anyone. The One is not a person and does not choose to create. Each of them reached some of the attributes, and none of them reached a personal Creator of everything who is distinct from what he made. To the best of my knowledge, no people ever reasoned their way to that God by negation alone, with nothing to start from. Like any other empirical claim, this is open to revision if someone can show me one.
 
-## How Did We Come to Know About a Transcendent God?
+## The Superhuman Rebuttal
 
-If God does not exist, or if God is not transcendent, then how did we come to know about a God that is transcendent?
+Suppose I grant even more. Suppose that negation and amplification really can produce new beings in the mind, with no prior subject required. What kind of being do they produce?
 
-This is not a <abbr title="Of little value or importance; insignificant">trivial</abbr> question. The concept of a transcendent God—a being that exists apart from and is not subject to the limitations of the material universe—is not a concept that emerges naturally from the observation of nature. Lightning does not suggest a creator of all matter. Thunder does not imply a being outside of space and time. The properties and behaviors of the natural world do not, by themselves, yield the concept of transcendence.
+We know the answer, because humans have been doing it for as long as there have been humans. Take human strength, knowledge, and lifespan and amplify them, and you get Zeus, or Superman for that matter. The amplification of naturally observed human attributes readily explains mythological gods, superheroes, and every extraordinarily powerful being that we have ever dreamed up.
 
-The claim that God is a social construct <abbr title="Assumes beforehand; takes for granted without proof">presupposes</abbr> that humans have the capacity to create transcendent concepts through reorganization. But as we have established in the previous posts, reorganization is absolutely constrained by the properties and behaviors of nature. We can amalgamate existing concepts, rearrange known properties, and create novel composite systems. But we cannot exceed the natural order.
+Now look closely at what we got. Zeus has a father. In the Greek account the gods are born into a world that was already there, and they are subject to forces that they do not control. Superman comes from another planet and gets his powers from a star. Even the most impressive creation stories of the ancient world keep the pattern. Egyptian texts describe a god who creates by speaking, and he rises out of waters that were there before him. These are beings inside an existing reality. They are bigger, stronger, and longer lived than we are, and they remain perfectly intelligible as extensions of categories that we already had.
 
-There is no basis in reality, nor any empirical evidence, to demonstrate where humans have ever reorganized a series of revealed properties or behaviors of nature to create something of higher magnitude than nature itself.
+Ironically, this is strong evidence for the framework. When humans invent gods, we know what the results look like, because the world's mythologies are full of them, and they look like us with the limits turned up.
 
-## If Humans Created God, Humans Would Be Transcendent
+So even granting the complete negation of every human limitation, what justifies the step from a maximally capable agent to the uncaused source of all existence? Turning up the capabilities of a being does not change its relationship to reality itself. Why would extending human attributes produce the Creator of humanity, when everywhere else we look it has produced an extraordinary version of humanity?
 
-For God to be God, he must be necessarily outside the laws of nature. If humans created God, then this means humans are transcendent because humans have created something outside of nature.
+That step is a change of category, and negation and amplification do not explain it. The study of religion has natural explanations for why people see agents behind storms and spirits in the trees, and for why children assume that things were made for a purpose. I have no quarrel with most of them, and they explain Zeus very well. However, a disposition to see agency in things is a long way from the idea of one uncaused Creator of the storm, the trees, and the people.
 
-This is a remarkable claim, and it deserves scrutiny.
+## Maximal Is Not Transcendent
 
-If humans possess the capacity to create transcendent concepts through thought alone, then humans have exceeded the constraints of nature. We would be creators in the <abbr title="Relating to the branch of philosophy dealing with the fundamental nature of reality and existence">metaphysical</abbr> sense. We would have demonstrated the ability to <abbr title="To create or establish something; to bring into being">instantiate</abbr> concepts that exist apart from and are not subject to the limitations of the material universe.
+There is a difference between knowing everything about a system, having authority over everything in it, and being the reason the system exists at all, and those three are routinely conflated.
 
-However, there is clearly no evidence that humans are transcendent. Humans have never created anything that exceeds the constraints of nature. Not a single human invention—concrete or abstract—has ever transcended the properties and behaviors of the natural order. Human inventions do not instantiate matter <abbr title="Latin phrase meaning 'out of nothing'; creation from nothing">ex nihilo</abbr>. They do not instantiate new universes, or subsequent transcendent creations from that matter.
+I write software for a living, so here is how I picture it. An administrator with root access can have complete authority over a system and complete knowledge of everything in it, and none of that makes him the one who wrote it. You could keep increasing his access forever and he would never become its author by that route, because authorship is a different relationship to the system.
 
-If humans could create the concept of a transcendent God, then we should be able to do it again. And again. And again. We should be able to create other transcendent entities by other names for other transcendent purposes. We should be able to create matter and universes by mere thought.
+Maximal capabilities within a system do not establish independence from that system or responsibility for its existence. Yet the God of the Bible is first introduced as the one who made everything, and that is the part that amplification can't reach.
 
-But we cannot. The limitation of language to even conjure up a transcendent entity on the spot, or to create matter ex nihilo, demonstrates the weakness of reorganization as a means to abstract transcendent beings.
+Of course, authorship is something that we experience, and you might say that I have just handed you the missing ancestry. However, every author we have ever met works with material that he did not make, inside a world that he did not make, which is the next problem.
 
-## The Only Remaining Option
+## From Things to Nothing
 
-We are left with a logical conclusion.
+Perhaps we got to a Creator by reasoning backward. Everything that we see was made from something or caused by something, so we followed the chain back to a first maker.
 
-God cannot be a product of human reorganization because we can firmly state that there is no basis in reality, nor any empirical evidence to demonstrate where humans have ever reorganized a series of revealed properties or behaviors of nature to create something of higher magnitude than nature itself.
+However, look at what our experience of making actually is. We only ever observe existing things transforming other existing things. The potter needs clay, and the programmer needs a machine. If you reason backward from that, you get earlier things and still earlier things. You might conclude that the universe is eternal, or that it runs in cycles, or that the chain simply never ends. What you do not get from the experience of making is a maker who needs no material and stands outside the whole chain.
 
-If humans cannot create transcendent concepts, and yet we possess awareness of a transcendent God, then our awareness of God can only be explained one way: God has revealed himself to us.
+That is in fact where the best unaided reasoning of the ancient world ended up. Aristotle concluded that the world had always existed. Plato described a craftsman who shaped material that was already there. The Stoics held that the universe burns down and starts over forever. "Nothing comes from nothing" was treated as common sense. They could say the words "something from nothing," and they said them in order to dismiss the idea as absurd. These were some of the finest minds in history, and when they reasoned backward from things they arrived at more things.
 
-This is not an argument from ignorance. It is an argument from constraint. We have established empirically that human knowledge acquisition operates through two and only two <abbr title="Modes or methods of doing something; particular ways in which something exists or is experienced">modalities</abbr>: revelation and reorganization. We have established that reorganization is constrained by the properties and behaviors of nature. We have tested this constraint against mathematics, music, art, and human invention. No falsifying example has emerged.
+So where did the idea come from of an intelligence that originated the entire natural order without any prior material? It is not what backward reasoning produces. The people who came to affirm it were Jews and Christians, and the reason they gave was Scripture, which is to say that they claimed to have been told.
 
-Until evidence demonstrates that humans are capable of acquiring knowledge via other means, or constructing novel creations by another means, then the claim remains grounded in reality: God is not a reorganization. God can only be a revelation.
+## Why One?
 
-## The Implications
+Grant that we could separately arrive at the ideas of knowing everything, being able to do anything, being everywhere, and having no beginning. Why would those land on the same being?
 
-If God can only be a revelation, then the <abbr title="Persons who disparage or criticize someone or something; critics">detractors</abbr> of faith face a significant problem. The claim that God is a social construct is not merely unsubstantiated—it is contradicted by the constraints of human knowledge acquisition. Humans do not possess the <abbr title="Relating to epistemology, the branch of philosophy concerned with the nature, origin, and limits of human knowledge">epistemological</abbr> machinery to create transcendent concepts through thought alone.
+Knowledge and power are independent categories. Nothing about the concept of unlimited knowledge requires that its owner also have unlimited power, or that he be a person, or that he be the cause of everything. Human religion shows what usually happens instead. The powers get distributed, so that there is a god of war, a god of wisdom, and a god of the sea. Some philosophies went the other way and arrived at an ultimate reality that is impersonal altogether, as the Greeks above did.
 
-This does not prove God's existence through empirical means. God, by definition, is not measurable through empirical instruments. But it does demonstrate that our awareness of God cannot be attributed to human invention. The concept of a transcendent God is not something we could have fabricated from the properties and behaviors of nature.
+Negation supplies no organizing principle that would gather these attributes into a single, personal, uncaused Creator, because each negation is satisfied on its own.
 
-Our awareness of God must be attributed to something outside of human reorganization. And if it is outside of human reorganization, it can only be revelation.
+Under the revelation <abbr title="A proposed explanation that can be tested against the evidence">hypothesis</abbr> this is no puzzle at all. If the subject came first, then the attributes are things that we learned about someone over time, and they belong together because they are his. The Bible's own account has Israel learning them slowly and running after other gods the whole way, so a gradual history is no embarrassment to it. Revelation is the more parsimonious explanation for why a set of infinite qualities that have nothing to do with each other would settle on one entity.
 
-The question that remains is this: If God has revealed himself to us, how has he done so? Has God revealed himself only spiritually, leaving us with an <abbr title="Intended for or understood by only a small group with specialized knowledge; mysterious or obscure">esoteric</abbr> God who does not interact with humans in perceivable ways? Or has God interacted with humans in ways we can perceive—through our senses, through direct communication, through dwelling with his creation?
+## Epistemological Robbery
 
-The Biblical record provides a compelling answer to this question. That is where we will turn next.
+At this point the objector usually sketches a path. He says that first we imagined agents, then powerful agents, then we negated their limits, then we unified them, then we placed the result outside the universe. He concludes that the mind could have gotten there on its own.
+
+Notice what he had in his hands the entire time. He already possesses the concept of the transcendent Creator. He knows exactly where the path is supposed to end, because he inherited the destination from the very theology that he is trying to explain away. Reconstructing a concept in hindsight does not establish that reconstruction is how it was first acquired. Anyone can take a finished product apart and describe how it might have been assembled. That is reverse engineering, and it has never made anybody the inventor.
+
+Then comes the part that I object to the most. Having borrowed the concept, and having told a story about how it could have been built, he turns to the theologian and demands proof that the story is impossible.
+
+I call this <abbr title="My term for using a borrowed theological concept to argue that the concept needed no source">epistemological robbery</abbr>. He appropriates the informational content of an existing theological proposition, reverse engineers a hypothetical construction for it, and then hands the bill to the person he took it from.
+
+To be fair, hindsight is also how I traced the unicorn back to the horse, and nobody calls that robbery. The difference is that we can watch people make unicorns. We have the horse, the horn, and any number of artists combining them without help. For the transcendent Creator we have the finished idea and a story about how it might have been put together, and nobody has shown the assembly happening anywhere that the idea was not already in the room.
+
+## The Challenge
+
+So I will make the challenge that follows naturally. If it were true that humans could abstract God, then why couldn't we abstract another transcendent entity by another name for another transcendent purpose? We could do that again, and again, and again if it were true.
+
+To be fair, I owe you the rules in advance, because a challenge that can't be met by definition is worthless. Use whatever tools you say produced God, including negation and amplification. If they can do what is claimed for them, they can do it twice. What I am asking for is a concept of something that stands outside the natural order and is not a copy of the one in dispute, and there are three results that I would count as copies.
+
+1. God under a new name. The Flying Spaghetti Monster is God's attributes pasted onto pasta, and its author would be the first to tell you so.
+2. A redistribution of his attributes. Splitting the uncaused creator of all things into two of them, or giving the role to a committee, borrows the whole concept and changes the headcount.
+3. Nature with the limits turned up. The programmers running our simulation are engineers in a bigger universe, and a multiverse is more universes.
+
+You might say that I have rigged the game, since I can call anything you propose a derivative, and since there can only be one source of everything. That's a fair worry, so I am not asking for a second Creator. The impersonal absolutes of the philosophers, such as Aristotle's Unmoved Mover or Plotinus's One, count as real attempts, and I have already said how far I think they get. What would change my mind is either of two things. The first is a new category, meaning a concept that is as far from an amplified human or an abstracted principle as the personal Creator from nothing is. A new word is not sufficient, as nonsense words already demonstrated, and neither is a new monster, which is merely the unicorn again. If you manage it using nothing but negation, then I will concede that negation can do more than I have allowed. The second is historical. Show me the assembly taking place in a people who arrived at the personal Creator of all things from their own resources, with no claim of having been told.
+
+I can't think of an example of either. I notice that the people who are most confident that the mind can do this have not produced one either.
+
+## Who Owes What
+
+This brings me to the burden of proof, which has been sitting on the wrong shoulders for a long time.
+
+There is a difference between doubting that God exists and asserting that humans made him up. The first is skepticism. A person is entitled to it, and he owes me nothing for it. The second is a positive claim about history and about the human mind. It says that people who had never been told of a transcendent Creator arrived at one from their own resources, whether all at once or over centuries. A claim like that requires evidence in the same way that any other historical claim does.
+
+The theologian does not inherit an obligation to demonstrate impossibility simply because someone has proposed a mechanism. I don't have to prove that it could never have happened. The person who says that it did happen has to show that it did.
+
+The same standard applies to me. I am making a positive claim too, which is that God made himself known. I owe evidence for that, and the second half of this series is my attempt to provide it. To be clear, the absence of evidence for invention is not proof of revelation, which is why I call revelation the better explanation and not the only possible one. I only ask that both claims be weighed on the same scale.
+
+## Where That Leaves Us
+
+I have not proven that God exists, and I have not proven that it is impossible for a human mind to invent him. As I said in the last post, nobody can map the edges of thought from the inside.
+
+What the invention account still owes is an explanation for four steps. Those are a subject to describe, the move from the greatest being inside reality to the source of reality, creation without material, and the gathering of independent attributes into one personal being. A mixed account, in which experience supplied the parts and human elaboration did the rest, is the negation account again and owes the same four. The claim that we took those steps unaided has been asserted for a very long time and has never been demonstrated.
+
+Revelation accounts for all four with one event, which is that he made himself known. Of course, it asks you to accept that there is a God to do the revealing, and I don't pretend that this is a small thing. However, until evidence emerges that humans are capable of acquiring knowledge by some other means, or of originating a category with no ancestry, it remains the explanation with the fewest unexplained steps, and it is the one that I hold.
+
+There is a reply that I have not yet dealt with, which says that none of this matters because everything has a natural cause. That claim gets the same scrutiny in the next post.

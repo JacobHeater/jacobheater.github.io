@@ -4,6 +4,7 @@ import { uuid } from '@/app/utils/uuid';
 export const theGodWhoSpeaksEntry: BlogEntry = {
   id: uuid(),
   publicationDate: { year: 2026, month: 2, day: 2 },
+  lastUpdatedDate: { year: 2026, month: 12, day: 27 },
   contentPath:
     '/blog/content/theology/apologetics/the-god-who-speaks/content.md',
   description: 'Examples of sensory revelation in scripture',

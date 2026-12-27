@@ -4,6 +4,7 @@ import { uuid } from '@/app/utils/uuid';
 export const theGodWhoWhispersEntry: BlogEntry = {
   id: uuid(),
   publicationDate: { year: 2026, month: 2, day: 2 },
+  lastUpdatedDate: { year: 2026, month: 12, day: 27 },
   contentPath:
     '/blog/content/theology/apologetics/the-god-who-whispers/content.md',
   description: 'Examples of spiritual revelation in scripture',

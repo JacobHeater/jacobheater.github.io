@@ -4,6 +4,7 @@ import { uuid } from '@/app/utils/uuid';
 export const howDoWeKnowWhatWeKnowEntry: BlogEntry = {
   id: uuid(),
   publicationDate: { year: 2026, month: 2, day: 2 },
+  lastUpdatedDate: { year: 2026, month: 12, day: 27 },
   contentPath: '/blog/content/theology/apologetics/language-thought-knowledge/content.md',
   description: 'How do we know what we know?',
   path: '/theology/apologetics/language-thought-knowledge',

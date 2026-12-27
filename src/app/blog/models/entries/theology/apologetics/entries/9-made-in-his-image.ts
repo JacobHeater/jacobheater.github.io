@@ -4,6 +4,7 @@ import { uuid } from '@/app/utils/uuid';
 export const madeInHisImageEntry: BlogEntry = {
   id: uuid(),
   publicationDate: { year: 2026, month: 2, day: 2 },
+  lastUpdatedDate: { year: 2026, month: 12, day: 27 },
   contentPath:
     '/blog/content/theology/apologetics/made-in-his-image/content.md',
   description: 'The unique spiritual nature of humans in creation',

@@ -1,12 +1,26 @@
-This series exists to make a case. Not a case built on emotional appeals or blind faith, but a case grounded in logic, reason, and empirical observation. The goal is to demonstrate that belief in the God of the Bible is not only rational but defensible through the same <abbr title="Relating to the theory of knowledge, especially with regard to its methods, validity, and scope">epistemological</abbr> frameworks that govern how we acquire all knowledge.
+I believe as a first act of this writing that it is imperative that I declare my faith in my Lord and Savior, Jesus Christ. I believe that Jesus was not merely a man, nor merely a rabbi. I believe that Jesus is God <abbr title="Embodied in flesh; in human form">incarnate</abbr>, divinity in the flesh. I believe that Jesus came to die on the cross as the final sacrifice for our sins and that He rose again on the third day, completing the final <abbr title="The reconciliation of God and humanity through the death of Christ">atonement</abbr> for our sins. I believe that Jesus is alive today and that He reigns on the throne as Lord over all. I believe as John wrote in his Gospel that Christ is the Word of God, the Logos. I believe that nothing came into existence except through Him. Finally, I believe that not a single person will stand blameless before the Father except through the proclamation of faith in Christ as their Lord and Savior.
 
-When the word "God" appears throughout this series, it is not a <abbr title="Relating to the belief that God created the universe but does not intervene in it">deistic</abbr> abstraction. It refers specifically to God as he is revealed in the Bible—the God who speaks, who acts, who dwells with his creation. For the purposes of this argument, the word "transcendent" will be defined as _existing apart from and not subject to the limitations of the material universe_. This is a property that belongs distinctly to God.
+I say that first so you know exactly where I stand. I am not a neutral party, and I won't pretend to be one. What I will do is show my work.
 
-This series is not intended as a final analysis or an <abbr title="A final demand or statement of terms, the rejection of which may result in a breakdown of relations">ultimatum</abbr>. It is not offered as definitive proof of God's existence. It is, however, an invitation to think carefully about how we know what we know—and what that means for the question of God.
+## The Goal
 
-## The Myths We'll Address
+The goal of this series is to make the logical, rational, and <abbr title="Based on observation or experience rather than theory or pure logic">empirical</abbr> case for belief in the God of the Bible. When you encounter the word "God" in this series, do not read it as a <abbr title="Relating to the belief that God created the universe but does not intervene in it">deistic</abbr> generalization. The word refers specifically to God as he is known in the Bible, as he has made himself known to us through his revelation. The word <abbr title="Existing apart from and not subject to the limitations of the material universe">"transcendent"</abbr> will mean _existing apart from and not subject to the limitations of the material universe_.
 
-There are several claims commonly leveled against belief in God. This series will address them directly:
+This series is not meant to be a final analysis or an <abbr title="A final demand or statement of terms">ultimatum</abbr>, nor is it meant to serve as definitive proof of God. Of course, it would be easy to say that and then spend twelve posts carrying on as though I had proven him anyway, so let me say what I am actually claiming.
+
+Humanity is aware of a transcendent God. That awareness needs an explanation. One explanation is that we invented him. The other is that he made himself known to us. I am going to argue that the first explanation, popular as it is, has never been substantiated, that it has far more to account for than its proponents let on, and that revelation is the more <abbr title="The simplest explanation with the fewest assumptions">parsimonious</abbr> explanation of the two. Then I am going to invite you to show me where I'm wrong.
+
+This is explicitly not a <abbr title="Asserting opinions as if they were undisputed facts, without adequate grounds">dogmatic</abbr> work relying on blind faith to support its claims. Like any other position that appeals to evidence, the perspectives in this series are open to revision as new or contradicting evidence presents itself.
+
+## What Kind of Claim Is This?
+
+Not every claim in this series is the same kind of claim, and a lot of bad arguments about God, from both sides, come from blurring them together. Some of what follows is empirical observation that anyone can check, such as the observation that every human invention we know of is assembled from properties of nature that were discovered first. Some of it is true by definition, in that a god who is governed by the laws of nature is not transcendent. Some of it is inference to the explanation that best fits the observations, or a judgment about what most likely happened in history, and those can be reasonable without being certain. The rest is theology, which I believe on the testimony of Scripture.
+
+The first half of this series lives mostly in observation and inference. The second half opens the Bible, and I won't pretend that quoting Scripture is the same thing as running an experiment. What I will argue is that the theology fits the evidence far better than its critics suppose.
+
+## The Myths
+
+Some of the myths perpetuated against the belief in God that this series takes on are as follows, although this list is not exhaustive.
 
 1. God is a social construct.
 2. God is a God of the gaps.
@@ -16,40 +30,34 @@ There are several claims commonly leveled against belief in God. This series wil
 6. Due to the plethora of religions, we cannot know precisely who God is.
 7. All natural phenomena have natural causes.
 
-These are not <abbr title="Weak or imaginary arguments set up only to be easily refuted; misrepresentations of another's position">strawmen</abbr>. They are positions held by thoughtful people, and they deserve thoughtful responses. By the end of this series, each of these myths will be addressed with evidence and argumentation—not dismissed with <abbr title="The art of persuasive speaking or writing; language designed to have a persuasive or impressive effect">rhetoric</abbr>.
+I call them myths because they are usually asserted and rarely demonstrated. I'll return to each of them by name in the final post.
 
 ## The Central Question
 
-At the heart of this series is a <abbr title="In a way that gives a misleading impression; appearing simpler than it actually is">deceptively</abbr> simple question: _Can humans invent God?_
+Can humans invent God?
 
-The answer to this question has profound implications. If humans can create the concept of a transcendent God through thought alone, then God may indeed be a social construct—a product of human imagination, fear, or wishful thinking. But if humans cannot create transcendent concepts, then our awareness of God must be explained by other means.
+Everything in the first half of this series is in service of that question. If the human mind can produce the idea of a transcendent Creator from its own resources, then God may well be a social construct. If it cannot, or if nobody can show that it did, then our awareness of him has to be explained some other way.
 
-This series will demonstrate that human knowledge acquisition operates through two and only two <abbr title="Modes or methods of doing something; particular ways in which something exists or is experienced">modalities</abbr>: revelation and reorganization. Revelation is knowledge gained through direct experience with pre-existing realities. Reorganization is the process by which humans leverage revealed properties and behaviors of nature to create new things.
+To get there, I will start somewhere that may seem unrelated, which is language. Language is the basis for thought and for the acquisition of knowledge, and primitive language cannot be developed apart from direct experience. From that foundation I will classify the acquisition of knowledge into two categories, which I call revelation and reorganization. Revelation is how we come to know what was already there, and reorganization is what we do with it afterward.
 
-The critical observation is this: reorganization is constrained. Every human invention, every innovation, every abstraction—no matter how sophisticated—operates within the boundaries of the natural order. No human creation has ever exceeded the properties and behaviors of nature. We do not create matter from nothing. We do not <abbr title="To create or establish something; to bring into being as an actual instance">instantiate</abbr> new universes. We do not transcend.
+The observation that drives the argument is that reorganization depends on revelation. Every invention, every abstraction, and every work of imagination that I have been able to examine can be traced back to something that was first encountered. Ideas have ancestors. So when someone tells me that humanity invented the transcendent Creator of all things, I want to know what he was built from. In asking that, this series breaks the artificial barrier between empirical and theological systems by examining whether the systems that govern the acquisition of knowledge permit humans to create concepts that transcend the reality of the natural order in which we live.
 
-If this is true, then humans cannot create the concept of a transcendent God. We lack the epistemological machinery to do so. And if we cannot create God, then our awareness of him can only be explained one way: God has revealed himself to us.
+## Why the Bible
 
-## What's Coming in This Series
+This series makes no effort to offer a comparative analysis of religions. Where it engages in theological references, the Bible will be the exclusive reference. This choice is intentional for several reasons.
 
-The argument will unfold across twelve posts:
+1. I am a Christian and have professed my faith in Jesus Christ in alignment with John 3:16.
+2. The Bible portrays God as interacting with his creation in a multitude of ways.
+3. The Bible portrays Christ as God incarnate, and demonstrates God's revelation to humanity through Christ in human form.
+4. The Bible substantiates its claims by a variety of means, most notably in the New Testament through a series of eyewitness accounts, and through well-documented interactions with God in both the Old and New Testaments.
+5. The geography and <abbr title="Historical authenticity; the quality of being part of recorded history rather than legend">historicity</abbr> of the Bible are reliable, even if not fully agreed upon by secular institutions.
 
-**Posts 2–5** establish the epistemological framework. We will examine how language forms, how thought operates, and how knowledge is acquired. We will define revelation and reorganization precisely, and we will test the limits of human creativity against the constraints of nature. This section <abbr title="Reaching the highest point or final stage; coming to a climax">culminates</abbr> in the central question: can humans invent God?
+I am not qualified to speak for other religions and I won't try. Where I say that something is distinctive about the Bible, I am saying it to the best of my knowledge.
 
-**Post 6** turns a critical eye toward <abbr title="The philosophical belief that everything arises from natural properties and causes, and supernatural or spiritual explanations are excluded or discounted">naturalism</abbr>. We will examine the circular reasoning embedded in naturalist claims and the limitations of a framework that, by its own definitions, cannot address questions outside its scope.
+## Where This Is Going
 
-**Posts 7–8** explore the Biblical record of God's revelation. We will examine how God has made himself known through sensory means—audible voices, visible phenomena—and through spiritual means—dreams, visions, the still small voice. The Hebrew and Greek texts will be consulted to demonstrate the physicality and intentionality of these interactions.
+Posts 2 through 4 build the framework: how language forms, how knowledge is acquired, and what human creativity can and cannot do with what it has been given. Post 5 asks the central question directly and takes on the strongest objections I know of. Post 6 turns the same scrutiny on <abbr title="The philosophical belief that everything arises from natural properties and causes, and that nothing supernatural exists">naturalism</abbr>, which rarely receives any.
 
-**Posts 9–10** examine the theological implications of revelation. We will explore what it means to be made in the image of God, and we will investigate the concept of the Logos as revealed in John's Gospel—the divine principle of reason and speech through which all things were made.
+Posts 7 and 8 open the Biblical record of God making himself known, first through the senses and then through the spirit. Posts 9 and 10 ask why we can perceive him at all, and what it means that John calls Christ the Logos. Post 11 addresses the supposed conflict between science and theology. Post 12 returns to the myths, and then to the cross, because an argument about God that never arrives at Christ has missed the point of making it.
 
-**Post 11** harmonizes the framework with scientific inquiry. Revelation and reorganization do not oppose naturalism; they explain its explanatory power while accounting for what naturalism cannot address.
-
-**Post 12** draws the threads together. We will revisit each of the seven myths and demonstrate how the framework of revelation and reorganization addresses them. The series concludes not with a demand for belief, but with an invitation to faith grounded in reason.
-
-## A Note on Methodology
-
-This series breaks the artificial barrier between empirical and theological systems. It does so not by abandoning <abbr title="The quality of being extremely thorough and careful; strict precision">rigor</abbr>, but by applying it consistently. The observations presented here are open to revision as new evidence emerges. That is the nature of honest inquiry.
-
-However, until evidence demonstrates that humans can acquire knowledge through means other than revelation and reorganization—or that humans can create constructs that transcend the natural order—the claims in this series remain grounded in observable reality.
-
-The invitation is simple: think carefully, follow the argument, and see where it leads.
+Think carefully, follow the argument, and see where it leads.

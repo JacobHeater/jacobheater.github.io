@@ -1,10 +1,20 @@
-We have now established that God cannot be a product of human reorganization. Humans have never created anything that exceeds the constraints of nature, and therefore humans cannot create the concept of a <abbr title="Existing apart from and not subject to the limitations of the material universe">transcendent</abbr> God. If we possess awareness of God, that awareness can only be explained through revelation.
+Up to this point I have leaned on the Bible very little, and only as a record of how one people spoke about their God. The framework of revelation and reorganization is built on observation, and the argument that the idea of a <abbr title="Existing apart from and not subject to the limitations of the material universe">transcendent</abbr> God is best explained as something revealed to us does not depend on quoting a single verse.
 
-We have also examined the limitations of naturalism—its circular reasoning, its inability to prove negatives, and its self-imposed constraints that prevent it from addressing supernatural conceptualizations. The framework of revelation and reorganization does not oppose naturalism; it explains its explanatory power while accounting for what naturalism cannot address.
+From here on I am going to quote a great many verses, so I should say what I think that accomplishes. I am not using the Bible to prove that God exists. If God made himself known, then we should expect to find a certain kind of record, in which people report encounters that they did not arrange and could not control, and I want to show you that this is the record we have. In the language of an earlier post, these texts are snapshots. They preserve what their authors said they saw and heard.
 
-The question that remains is this: If God has revealed himself to us, how has he done so?
+## Two Possibilities
 
-The Biblical record provides a compelling answer. Throughout Scripture, God is portrayed as a God who speaks—not merely in spiritual or <abbr title="Intended for or understood by only a small group with specialized knowledge; mysterious or obscure">esoteric</abbr> ways, but in ways that engage the physical senses of his creation. This is a distinct characteristic of the Bible as a holy text. God interacts with humans in <abbr title="Able to be heard; perceivable by the sense of hearing">audible</abbr>, visible, and perceivable ways. The Hebrew and Greek texts make this unmistakably clear.
+If God is a revelation, then broadly one of two things is true.
+
+1. God has only revealed himself spiritually, and there is no sensory way to know God. God is an <abbr title="Understood by only a small group with special knowledge; hidden or obscure">esoteric</abbr> God, and only certain people have spiritual evidence for God's existence. There is no way to communicate with God. God does not desire to interact with humans in the reality we live in. God does not interact with humans in any way after the creation of Earth, apart from the limited number of people that he chose.
+
+2. God has interacted with humans in ways we can perceive and in spiritual ways. He has spoken with us directly. Humans historically dwelled with God. Humans are designed to have a relationship with their creator. God can and does involve himself in the affairs of humans after the creation of Earth. God has revealed himself in a multitude of ways to humans to demonstrate that he is God.
+
+If the first is true, it leads to a problem for humans. God is an impersonal God. He doesn't love all people equally. He has never manifested himself in ways that we can understand. He doesn't desire to dwell with us.
+
+If the second is true, this leads to something amazing for humans. God loves us and wants to have a personal relationship with each of us. He wants everyone to know him. He has manifested himself in ways that we can understand, and in ways that are beyond comprehension to show that he is God. He does desire to dwell with us.
+
+Neither case diminishes the revelatory nature of God. But they describe very different Gods, and the difference matters to the framework. When I defined revelation, I defined it as an observer meeting something observable. A God who only ever revealed himself privately, to the inner life of a chosen few, would be much harder to tell apart from a God that those few made up. A deeper look must be conducted to see which of the two the Bible describes.
 
 ## In the Garden with Adam and Eve
 
@@ -14,13 +24,13 @@ _'And the Lord God planted a garden in Eden, in the east, and there he put the m
 
 _Genesis 2:8, 15-17 ESV_
 
-In this passage, God spoke directly with Adam in the Garden. A thorough analysis of the word "saying" shows that this is not merely a spiritual communication. According to Strong's Concordance entry [H559](https://www.studylight.org/lexicons/eng/hebrew/559.html):
+In this passage, God spoke directly with Adam in the Garden. The word translated "saying" is the ordinary Hebrew word for speech. According to Strong's Concordance entry [H559](https://www.studylight.org/lexicons/eng/hebrew/559.html):
 
 **Strong's #559:** _'amar_ (pronounced aw-mar')
 
 _a primitive root; to say (used with great latitude):--answer, appoint, avouch, bid, boast self, call, certify, challenge, charge, + (at the, give) command(-ment), commune, consider, declare, demand, X desire, determine, X expressly, X indeed, X intend, name, X plainly, promise, publish, report, require, say, speak (against, of), X still, X suppose, talk, tell, term, X that is, X think, use (speech), utter, X verily, X yet._
 
-This analysis leads us to conclude that God did, in fact, speak directly with Adam. Adam had a direct experience of God in the Garden. This demonstrates that God revealed himself to man by dwelling with us in the Garden that he created for us. More importantly is the <abbr title="The fact of being deliberate or purposive; the quality of actions being done on purpose">intentionality</abbr> of these decisions in that Adam was not in control of how, when, and where God chose to reveal himself.
+An analysis of the word "saying" shows that this is the same everyday word that is used when one person speaks to another, and the author gives no hint that he meant anything else. Taking the text at its word, God did, in fact, speak directly with Adam. Adam had a direct experience of God in the Garden. In this account God revealed himself to man by dwelling with us in the Garden that he created for us. More important is the <abbr title="The fact of being deliberate or purposive; the quality of actions being done on purpose">intentionality</abbr> of these decisions, in that Adam was not in control of how, when, and where God chose to reveal himself.
 
 ## Physically Hearing God's Presence
 
@@ -44,11 +54,11 @@ The word "walking" is found in [H1980](https://www.studylight.org/lexicons/eng/h
 
 _akin to 3212; a primitive root; to walk (in a great variety of applications, literally and figuratively):--(all) along, apace, behave (self), come, (on) continually, be conversant, depart, + be eased, enter, exercise (self), + follow, forth, forward, get, go (about, abroad, along, away, forward, on, out, up and down), + greater, grow, be wont to haunt, lead, march, X more and more, move (self), needs, on, pass (away), be at the point, quite, run (along), + send, speedily, spread, still, surely, + tale-bearer, + travel(-ler), walk (abroad, on, to and fro, up and down, to places), wander, wax, (way-)faring man, X be weak, whirl._
 
-Based on the analysis of these two words we can clearly see that Adam and Eve perceived God's walking through their audible senses. He was present with them physically in the Garden. This is made known by the intentional word choice that God revealed to the author that God dwelt with humans in the Garden.
+Based on the analysis of these two words we can clearly see that Adam and Eve perceived God's walking through their auditory senses. In this account he was present with them in the Garden, and the word choice makes it plain that God dwelt with humans there.
 
 ## The Burning Bush
 
-God's sensory revelation to humanity did not end in the Garden. Consider the encounter between God and Moses at the burning bush.
+God did not stop speaking after the Garden. Let's look at Moses and the burning bush.
 
 _'And the angel of the Lord appeared to him in a flame of fire out of the midst of a bush. He looked, and behold, the bush was burning, yet it was not consumed. And Moses said, "I will turn aside to see this great sight, why the bush is not burned." When the Lord saw that he turned aside to see, God called to him out of the bush, "Moses, Moses!" And he said, "Here I am."'_
 
@@ -72,11 +82,11 @@ _plural of 433; gods in the ordinary sense; but specifically used (in the plural
 
 _a primitive root (rather identical with 7122 through the idea of accosting a person met); to call out to (i.e. properly, address by name, but used in a wide variety of applications):--bewray (self), that are bidden, call (for, forth, self, upon), cry (unto), (be) famous, guest, invite, mention, (give) name, preach, (make) proclaim(-ation), pronounce, publish, read, renowned, say._
 
-A thorough analysis of these word choices shows that God interacted with Moses through his visual and auditory senses. Moses saw the burning bush phenomenon and heard God call out to him. God audibly called out to Moses.
+An analysis of these word choices shows that God interacted with Moses through his visual and auditory senses. Moses saw the burning bush phenomenon and heard God call out to him. God audibly called out to Moses.
 
 ## God Answers Job from the Whirlwind
 
-The book of Job provides another striking example of God's sensory revelation. After Job's extended dialogue with his friends, God himself speaks—not through a messenger, not through a vision, but directly from the whirlwind.
+In the book of Job, God answers Job directly, out of a storm.
 
 _'Then the Lord answered Job out of the whirlwind and said: "Who is this that darkens counsel by words without knowledge?"'_
 
@@ -96,7 +106,7 @@ _or (feminine) ctarah {seh-aw-raw'}; from 5590; a hurricane:--storm(-y), tempest
 
 "Said" is again [H559](https://www.studylight.org/lexicons/eng/hebrew/559.html) (_'amar_).
 
-A thorough analysis of Job's interaction with God is that God reveals his character to Job in a direct way of communicating with him in the storm. We can know that Job heard God because of his response:
+In Job's interaction with God, God reveals his character to Job in a direct way of communicating with him in the storm. We can know that Job heard God because of his response:
 
 _'Then Job answered the Lord and said:'_
 
@@ -106,7 +116,7 @@ Job "answered" ([H6030](https://www.studylight.org/lexicons/eng/hebrew/6030.html
 
 ## A Voice from Heaven
 
-Throughout Scripture, God's voice is described as audible—perceivable through the physical sense of hearing. Consider these passages:
+Throughout Scripture, God's voice is described as audible, perceivable through the physical sense of hearing. Consider these passages:
 
 _'Then the Lord spoke to you out of the midst of the fire. You heard the sound of words, but saw no form; there was only a voice.'_
 
@@ -128,7 +138,7 @@ _'And falling to the ground, he heard a voice saying to him, "Saul, Saul, why ar
 
 _Acts 9:4-5 ESV_
 
-The relevant Greek and Hebrew terms bear examination. "Spoke" in Deuteronomy 4:12 is [H1696](https://www.studylight.org/lexicons/eng/hebrew/1696.html) (_dabar_), meaning to speak or declare. "Voice" is [H6963](https://www.studylight.org/lexicons/eng/hebrew/6963.html) (_qowl_):
+Let's look at the Greek and Hebrew. "Spoke" in Deuteronomy 4:12 is [H1696](https://www.studylight.org/lexicons/eng/hebrew/1696.html) (_dabar_), meaning to speak or declare. "Voice" is [H6963](https://www.studylight.org/lexicons/eng/hebrew/6963.html) (_qowl_):
 
 **Strong's #6963:** _qowl_ (pronounced kole)
 
@@ -152,16 +162,21 @@ _perhaps from the same as 3735 (through the idea of elevation); the sky; by exte
 
 _a primary verb; to hear (in various senses):--give (in the) audience (of), come (to the ears), (shall) hear(-er, -ken), be noised, be reported, understand._
 
-All these verses share a common denominator of an audible voice. In some passages it is compared <abbr title="In a figurative rather than literal sense; using comparisons to describe something">metaphorically</abbr> to a thundering sound, but the audience is capable of understanding it as words. This indicates that God's voice was audible to our auditory senses.
+All these verses share a common denominator of an audible voice. In some passages it is compared <abbr title="In a figurative rather than literal sense; using comparisons to describe something">metaphorically</abbr> to a thundering sound, but in most of these accounts the audience understands it as words. This indicates that God's voice was audible to our auditory senses.
 
-## The Significance of Sensory Revelation
 
-The consistent testimony of Scripture is that God has revealed himself to humanity in ways that engage our physical senses. He walked in the Garden. His footsteps were audible. His voice thundered from the whirlwind and from heaven. He appeared in fire that did not consume. He spoke directly to patriarchs, prophets, and apostles.
+## Which God Is This?
 
-This is not an esoteric God who hides himself from human perception. This is a God who chooses to make himself known in ways that we can perceive—even if we cannot fully comprehend how it is achieved.
+These passages answer the question I started with. The God of the Bible is the second kind. In the Garden, God dwelt with Adam and Eve, and they heard him walking and heard his voice. His voice came from the whirlwind and from heaven, and he appeared in fire that did not consume.
 
-More importantly, the intentionality of these decisions demonstrates that humans are not in control of how, when, and where God reveals himself. God chooses to reveal himself as he chooses. The revelation comes from him, not from us. We cannot <abbr title="To persuade or force someone to do something by using pressure, threats, or intimidation">coerce</abbr> God to appear. We cannot demand that he speak. He initiates; we respond.
+More importantly, in none of these accounts is the human being in control of how, when, and where God reveals himself. Adam was hiding, Moses was tending sheep, and Saul was on his way to arrest Christians. None of them arranged the encounter, which is how revelation has worked since I first defined it, in the same way that the birdwatcher does not summon the bird.
 
-This is precisely what we would expect if the framework of revelation and reorganization is correct. We cannot create God through reorganization. We can only become aware of God through his revelation. And the Biblical record testifies that God has revealed himself not only spiritually but <abbr title="Through the physical senses; in a way that is perceived by sight, hearing, touch, taste, or smell">sensorially</abbr>—through direct, perceivable interaction with his creation.
+## The Transcendent Nature of God
 
-But sensory revelation is not the only way God has made himself known. Scripture also testifies to dreams, visions, and the still small voice—spiritual modes of revelation that engage something deeper than our physical senses. That is where we will turn next.
+From the way that God interacts with mankind and nature in the Bible, it is plain to see that he has the means to control the attributes and behaviors of nature. A bush burns and is not consumed, and words come out of a storm.
+
+To be clear, power over nature is not transcendence, as I argued two posts ago. Zeus throws lightning, after all. If the Bible only claimed that God commands the natural world, it would be describing a very impressive resident of it. What sets these accounts apart is that the one who speaks from the fire is the same one who, in the first sentence of Genesis, made the heavens and the earth. He commands nature as its author. That claim is what makes him transcendent, and the encounters are what we would expect if the claim were true.
+
+Given that none of our reorganized knowledge exceeds the natural order from which it is derived, it is implausible that humans invented the idea of something that does, and only ever managed it one time. Asserting otherwise with nothing to show for it is wild <abbr title="An opinion formed on incomplete information; a guess">conjecture</abbr>. To the contrary, endless evidence is available for us to observe the material and <abbr title="Existing within the natural world, as opposed to beyond it">immanent</abbr> nature of human creation, which is so obviously bound by the limits of the behaviors and properties from which it is derived.
+
+Sensory revelation is not the only way that God has made himself known. Scripture also testifies to dreams, visions, and a still small voice, and that is where I'll turn next.

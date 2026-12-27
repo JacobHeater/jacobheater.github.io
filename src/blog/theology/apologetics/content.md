@@ -25,7 +25,7 @@ a strictly dogmatic claim.
 You may have heard the statement popularized by Carl Sagan, "Extraordinary
 claims require extraordinary evidence." What this means is that Mr. Sagan
 and others who are subscribers to that philosophy believe that our claim of
-belief in God, or that there is a God is an extraordinary claim. Of course,
+belief in God, or that there is a God, is an extraordinary claim. Of course,
 this position is <abbr title="Founded or based on; dependent upon as a condition or cause">predicated</abbr> on the notion that God is extraordinary, or
 unlike anything else in nature. Indeed, Mr. Sagan, God is extraordinary
 because there is nothing like Him.
@@ -60,15 +60,20 @@ heart of <abbr title="The problem-solving principle that recommends searching fo
 ## The Apologetic
 
 I encourage you to read through the series on apologetics. I will walk you through
-why God as the Creator of all reality is the most parsimonious, or simplest explanation
-why anything exists at all. We'll engage with the arguments and alleged claims that
-theology is extraordinary and debunk that position by demonstrating that there is
-a simple path to proving the existence of God both empirically and logically.
+why God as the Creator of all reality is the most parsimonious, or simplest, explanation
+for why anything exists at all. We'll engage with the arguments and alleged claims that
+theology is extraordinary and challenge that position by demonstrating that there is
+a simple path to defending belief in God both empirically and logically.
 The apologetic will lay out a simple empirical <abbr title="A system of methods used in a particular area of study or activity">methodology</abbr> to demonstrate how
-humans are aware of God, and why God could not be a product of the human mind.
-We'll do this without weaving together a web of stories or <abbr title="Fundamentally different or distinct in kind; not able to be compared">disparate</abbr> facts.
-At the end of this series, you can easily debunk the claim that God's existence
-is an extraordinary claim, and subsequently prove that naturalism is the least
+humans are aware of God, and why the claim that God is a product of the human mind
+has never been substantiated. We'll do this without weaving together a web of stories
+or <abbr title="Fundamentally different or distinct in kind; not able to be compared">disparate</abbr> facts.
+
+To be clear, I am not offering a definitive proof of God, and I would be suspicious
+of anyone who told you they had one. What I am offering is an explanation for how
+we came to know about him, along with an open invitation to produce a better one.
+At the end of this series, you will be able to answer the claim that God's existence
+is an extraordinary claim, and make the case that naturalism is the least
 parsimonious explanation for why anything exists at all.
 
 Thanks for reading!
