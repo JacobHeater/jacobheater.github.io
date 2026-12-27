@@ -75,4 +75,8 @@ export const resistanceIsFutileEntry: BlogEntry = {
   description: 'A Christian perspective on choosing suffering over comfort.',
   contentPath: '/blog/content/meditations/suffering/resistance-is-futile/content.md',
   tags: ['suffering', 'christianity', 'faith', 'meditation', 'surrender'],
+  audio: {
+    src: '/blog/meditations/suffering/resistance-is-futile/audio.mp3',
+    durationSeconds: 459,
+  },
 };
