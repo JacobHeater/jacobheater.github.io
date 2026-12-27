@@ -44,6 +44,10 @@ export const whyWouldINotSufferEntry: BlogEntry = {
   description: 'A Christian perspective on embracing suffering as part of faith.',
   contentPath: '/blog/content/meditations/suffering/why-would-i-not-suffer/content.md',
   tags: ['suffering', 'christianity', 'faith', 'theology', 'meditation'],
+  audio: {
+    src: '/blog/meditations/suffering/why-would-i-not-suffer/audio.mp3',
+    durationSeconds: 581,
+  },
 };
 
 export const aBlankSlateEntry: BlogEntry = {
