@@ -25,4 +25,8 @@ export const canHumansInventGodEntry: BlogEntry = {
     'logos',
   ],
   title: 'Can Humans Invent God?',
+  audio: {
+    src: '/blog/theology/apologetics/can-humans-invent-god/audio.mp3',
+    durationSeconds: 457,
+  },
 };
