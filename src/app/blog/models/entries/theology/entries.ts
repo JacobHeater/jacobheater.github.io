@@ -11,10 +11,6 @@ export const theologyEntry: BlogEntry = {
     'Blog entries on Christian theology, including my confession of faith and a series on apologetics.',
   contentPath: '/blog/content/theology/content.md',
   tags: ['theology'],
-  audio: {
-    src: '/blog/theology/audio.mp3',
-    durationSeconds: 51,
-  },
 };
 
 export const confessionEntry: BlogEntry = {
@@ -28,10 +24,6 @@ export const confessionEntry: BlogEntry = {
   description: 'My confession of faith as a believer in Jesus Christ.',
   contentPath: '/blog/content/theology/believers-confession/content.md',
   tags: ['theology', 'faith', 'truth', 'belief', 'knowledge', 'philosophy'],
-  audio: {
-    src: '/blog/theology/believers-confession/audio.mp3',
-    durationSeconds: 201,
-  },
 };
 
 export const apologeticsEntry: BlogEntry = {
@@ -60,8 +52,4 @@ export const apologeticsEntry: BlogEntry = {
     'knowledge',
     'truth',
   ],
-  audio: {
-    src: '/blog/theology/apologetics/audio.mp3',
-    durationSeconds: 253,
-  },
 };

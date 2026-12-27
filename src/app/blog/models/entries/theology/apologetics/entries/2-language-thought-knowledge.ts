@@ -24,8 +24,4 @@ export const howDoWeKnowWhatWeKnowEntry: BlogEntry = {
     'logos',
   ],
   title: 'Language and Thought as the Foundation of Knowledge',
-  audio: {
-    src: '/blog/theology/apologetics/language-thought-knowledge/audio.mp3',
-    durationSeconds: 445,
-  },
 };

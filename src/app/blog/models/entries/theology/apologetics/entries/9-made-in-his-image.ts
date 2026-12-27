@@ -25,8 +25,4 @@ export const madeInHisImageEntry: BlogEntry = {
     'logos',
   ],
   title: 'Made in His Image',
-  audio: {
-    src: '/blog/theology/apologetics/made-in-his-image/audio.mp3',
-    durationSeconds: 832,
-  },
 };

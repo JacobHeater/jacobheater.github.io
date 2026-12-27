@@ -1,9 +1,3 @@
-export interface BlogAudio {
-  /** Path of the MP3 under `public/`. */
-  src: string;
-  durationSeconds: number;
-}
-
 export interface BlogEntry {
   id: string;
   publicationDate: {
@@ -26,6 +20,4 @@ export interface BlogEntry {
   keywords?: string[];
   ogImage?: string;
   twitterImage?: string;
-  /** A narrated version of the post. */
-  audio?: BlogAudio;
 }
