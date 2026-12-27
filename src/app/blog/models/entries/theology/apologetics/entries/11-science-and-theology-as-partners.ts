@@ -25,4 +25,8 @@ export const scienceAndTheologyAsPartnersEntry: BlogEntry = {
     'logos',
   ],
   title: 'Science and Theology as Partners',
+  audio: {
+    src: '/blog/theology/apologetics/science-and-theology-as-partners/audio.mp3',
+    durationSeconds: 1019,
+  },
 };
