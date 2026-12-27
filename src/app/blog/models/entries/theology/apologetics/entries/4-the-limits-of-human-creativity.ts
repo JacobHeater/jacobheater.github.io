@@ -25,4 +25,8 @@ export const theLimitsOfHumanCreativityEntry: BlogEntry = {
     'logos',
   ],
   title: 'The Limits of Human Creativity',
+  audio: {
+    src: '/blog/theology/apologetics/the-limits-of-human-creativity/audio.mp3',
+    durationSeconds: 536,
+  },
 };
