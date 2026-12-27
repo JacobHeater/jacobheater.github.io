@@ -29,6 +29,10 @@ export const sufferingEntry: BlogEntry = {
   description: 'Explorations on the nature and purpose of suffering.',
   contentPath: '/blog/content/meditations/suffering/content.md',
   tags: ['suffering', 'christianity', 'theology', 'faith'],
+  audio: {
+    src: '/blog/meditations/suffering/audio.mp3',
+    durationSeconds: 71,
+  },
 };
 
 export const whyWouldINotSufferEntry: BlogEntry = {
