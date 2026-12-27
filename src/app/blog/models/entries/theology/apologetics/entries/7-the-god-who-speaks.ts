@@ -25,8 +25,4 @@ export const theGodWhoSpeaksEntry: BlogEntry = {
     'logos',
   ],
   title: 'The God Who Speaks',
-  audio: {
-    src: '/blog/theology/apologetics/the-god-who-speaks/audio.mp3',
-    durationSeconds: 622,
-  },
 };

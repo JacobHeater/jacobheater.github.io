@@ -25,8 +25,4 @@ export const godChoseUsEntry: BlogEntry = {
     'logos',
   ],
   title: 'God Chose Us',
-  audio: {
-    src: '/blog/theology/apologetics/god-chose-us/audio.mp3',
-    durationSeconds: 1536,
-  },
 };

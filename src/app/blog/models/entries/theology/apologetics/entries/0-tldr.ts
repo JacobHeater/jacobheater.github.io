@@ -23,8 +23,4 @@ export const apologeticsTldrEntry: BlogEntry = {
     'summary',
   ],
   title: 'TL;DR',
-  audio: {
-    src: '/blog/theology/apologetics/tldr/audio.mp3',
-    durationSeconds: 628,
-  },
 };

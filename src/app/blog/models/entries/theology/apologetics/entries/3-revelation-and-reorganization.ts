@@ -25,8 +25,4 @@ export const revelationAndReorganizationEntry: BlogEntry = {
     'logos',
   ],
   title: 'Revelation and Reorganization',
-  audio: {
-    src: '/blog/theology/apologetics/revelation-and-reorganization/audio.mp3',
-    durationSeconds: 506,
-  },
 };
