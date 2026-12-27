@@ -25,4 +25,8 @@ export const theGodWhoWhispersEntry: BlogEntry = {
     'logos',
   ],
   title: 'The God Who Whispers',
+  audio: {
+    src: '/blog/theology/apologetics/the-god-who-whispers/audio.mp3',
+    durationSeconds: 951,
+  },
 };
