@@ -35,4 +35,8 @@ export const theProblemWithNaturalismEntry: BlogEntry = {
     'logos',
   ],
   title: 'The Problem with Naturalism',
+  audio: {
+    src: '/blog/theology/apologetics/the-problem-with-naturalism/audio.mp3',
+    durationSeconds: 1064,
+  },
 };
