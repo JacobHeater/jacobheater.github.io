@@ -48,6 +48,10 @@ export const aBlankSlateEntry: BlogEntry = {
     'A meditation on how to integrate pain and suffering through vulnerability, forgiveness, and Christian hope to lead an impactful life through your testimony.',
   contentPath: '/blog/content/meditations/suffering/a-blank-slate/content.md',
   tags: ['suffering', 'christianity', 'faith', 'forgiveness', 'meditation', 'testimony', 'vulnerability'],
+  audio: {
+    src: '/blog/meditations/suffering/a-blank-slate/audio.mp3',
+    durationSeconds: 610,
+  },
 };
 
 export const resistanceIsFutileEntry: BlogEntry = {
