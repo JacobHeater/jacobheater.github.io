@@ -12,6 +12,10 @@ export const meditationsEntry: BlogEntry = {
   description: 'Reflections and life perspectives on various topics.',
   contentPath: '/blog/content/meditations/content.md',
   tags: ['meditation', 'reflection', 'personal-growth'],
+  audio: {
+    src: '/blog/meditations/audio.mp3',
+    durationSeconds: 26,
+  },
 };
 
 export const sufferingEntry: BlogEntry = {
