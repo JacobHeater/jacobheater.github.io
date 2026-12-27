@@ -28,6 +28,10 @@ export const confessionEntry: BlogEntry = {
   description: 'My confession of faith as a believer in Jesus Christ.',
   contentPath: '/blog/content/theology/believers-confession/content.md',
   tags: ['theology', 'faith', 'truth', 'belief', 'knowledge', 'philosophy'],
+  audio: {
+    src: '/blog/theology/believers-confession/audio.mp3',
+    durationSeconds: 201,
+  },
 };
 
 export const apologeticsEntry: BlogEntry = {
