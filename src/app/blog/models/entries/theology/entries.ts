@@ -60,4 +60,8 @@ export const apologeticsEntry: BlogEntry = {
     'knowledge',
     'truth',
   ],
+  audio: {
+    src: '/blog/theology/apologetics/audio.mp3',
+    durationSeconds: 253,
+  },
 };
