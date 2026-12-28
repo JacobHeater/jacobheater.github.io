@@ -134,7 +134,7 @@ Notice what he had in his hands the entire time. He already possesses the concep
 
 Then comes the part that I object to the most. Having borrowed the concept, and having told a story about how it could have been built, he turns to the theologian and demands proof that the story is impossible.
 
-I call this <abbr title="My term for using a borrowed theological concept to argue that the concept needed no source">epistemological robbery</abbr>. He appropriates the informational content of an existing theological proposition, reverse engineers a hypothetical construction for it, and then hands the bill to the person he took it from.
+I call this <abbr title="My term for taking the content of an existing theological claim, reverse engineering a hypothetical way it could have been constructed, and shifting the burden of proof to the person it was taken from">epistemological robbery</abbr>. He appropriates the informational content of an existing theological proposition, reverse engineers a hypothetical construction for it, and then hands the bill to the person he took it from.
 
 To be clear, this does not mean that no such path could ever have been taken. It simply means that a path sketched in hindsight, by someone who already holds the concept, is not evidence that anyone took it. The principle also cuts in my direction. When I read Genesis, I read it with two thousand years of Christian theology in my head, and it would be the same mistake for me to read all of that back into the earliest texts and call it their plain meaning.
 
