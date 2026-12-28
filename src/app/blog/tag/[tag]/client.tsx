@@ -3,7 +3,8 @@
 import { useParams } from 'next/navigation';
 import { blogFlatMap } from '../../models/blog-map';
 import SearchIcon from '@mui/icons-material/Search';
-import Link from 'next/link';
+import { TextLink } from '@/app/components/text-link';
+import { PageTitle } from '@/app/components/typography';
 import { RenderFlat } from '../../components/blog-tree-renderer';
 
 export function TagSearchClient({ tag }: { tag: string }) {
@@ -23,11 +24,7 @@ export function TagSearchClient({ tag }: { tag: string }) {
           <div className="flex flex-col items-center justify-center h-[calc(100vh-200px)] text-2xl text-center">
             No entries found for tag &quot;{params.tag}&quot; 🥴
             <div className="my-10">
-              <Link href="/blog" className="group">
-                <span className="text-primary underline-offset-4 group-hover:underline">
-                  Go back to blog home
-                </span>
-              </Link>
+              <TextLink href="/blog">Go back to blog home</TextLink>
             </div>
           </div>
         </>
@@ -35,10 +32,11 @@ export function TagSearchClient({ tag }: { tag: string }) {
     }
 
     return (
-      <div className="flex flex-col pt-5">
-        <div className="text-2xl font-bold">
-          <SearchIcon /> Blog Entries by Tag &quot;{params.tag}&quot;
-        </div>
+      <div className="flex flex-col">
+        <PageTitle className="flex items-center gap-2 py-5">
+          <SearchIcon aria-hidden="true" fontSize="large" />
+          <span>Blog Entries by Tag &quot;{params.tag}&quot;</span>
+        </PageTitle>
         <RenderFlat entries={matchingEntries} />
       </div>
     );

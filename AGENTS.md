@@ -34,6 +34,7 @@ There is no test suite. Check visual changes in the browser, in both themes.
 - **Static export.** GitHub Pages serves the site. CI adds `output: 'export'` to `next.config.mjs`, so a local build does not catch violations. Keep the config as `.mjs`: the Pages action ignores a `.ts` one. No API routes, server actions, middleware, or request-time `cookies()`/`headers()`. Dynamic routes need `generateStaticParams`.
 - **Keep content prerendered.** `useSearchParams` belongs in a small client component inside `<Suspense>`, as in `export-pdf-controls.tsx`. Otherwise the page text drops out of the HTML.
 - **Colors** come from the CSS variables in `globals.css`. Do not hard-code them; both themes must work.
+- **Design system.** Build UI from the shared components in `src/app/components/`: `Button`, `ButtonLink` and `IconButton` (one look and one size; `quiet` is only for navigation chrome and a dialog's Cancel), `TextLink`, `Badge` and `BadgeLink`, `Card`, and `PageTitle`, `SectionTitle` and `Eyebrow`. Do not restyle a button, link, heading or label by hand. If something is missing, add it there. The list and conventions are at the top of `globals.css`.
 - **Imports** from outside the current feature use `@/` (maps to `src/`).
 - **Formatting:** match the surrounding file. Much of the repo predates Prettier, so do not run `pnpm format` across it or reformat lines you are not changing.
 - **Dependencies:** ask before adding one. Never edit `pnpm-lock.yaml` by hand.

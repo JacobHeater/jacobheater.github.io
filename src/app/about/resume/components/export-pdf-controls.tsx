@@ -8,9 +8,11 @@ import DialogActions from '@mui/material/DialogActions';
 import Switch from '@mui/material/Switch';
 import CheckIcon from '@mui/icons-material/Check';
 import CloseIcon from '@mui/icons-material/Close';
+import PictureAsPdfOutlinedIcon from '@mui/icons-material/PictureAsPdfOutlined';
 import { useSearchParams } from 'next/navigation';
 import { resume } from '../data/resume/resume';
 import { Button } from '@/app/components/button';
+import { Card } from '@/app/components/card';
 import { switchSx } from '@/app/components/switch-styles';
 
 // Uses useSearchParams, so it must be rendered inside a <Suspense> boundary.
@@ -66,6 +68,7 @@ export default function ExportPdfControls() {
             setExportModalOpen(true);
           }}
           disabled={exporting}>
+          <PictureAsPdfOutlinedIcon fontSize="small" aria-hidden="true" />
           Export PDF
         </Button>
       </div>
@@ -75,35 +78,35 @@ export default function ExportPdfControls() {
         onClose={() => setExportModalOpen(false)}
         fullWidth
         maxWidth="sm"
-        PaperProps={{ className: `!bg-[var(--background)] !text-[var(--foreground)] !bg-none w-[95vw] sm:w-auto !rounded-xl !border !border-border !shadow-2xl` }}
+        PaperProps={{ className: `!bg-background !text-foreground !bg-none w-[95vw] sm:w-auto !rounded-xl !border !border-border !shadow-2xl` }}
         BackdropProps={{ className: 'backdrop-blur-sm' }}
       >
         <DialogTitle className="!font-semibold !text-xl !tracking-tight !pb-1">Export Options</DialogTitle>
         <DialogContent className="!pt-4">
           <div className="flex flex-col gap-3 w-full">
-            <div className="flex items-center justify-between gap-4 p-3 rounded-lg border border-border hover:bg-surface transition-colors duration-150">
+            <Card padding="sm" className="flex items-center justify-between gap-4">
               <div className="flex flex-col">
                 <span className="font-semibold text-sm">Beautified PDF</span>
-                <span className="text-xs text-[var(--muted)]">Apply a modern, stylized design</span>
+                <span className="text-xs text-muted">Apply a modern, stylized design</span>
               </div>
               <Switch checked={optBeautified} onChange={(e) => setOptBeautified(e.target.checked)} sx={switchSx} />
-            </div>
+            </Card>
 
-            <div className="flex items-center justify-between gap-4 p-3 rounded-lg border border-border hover:bg-surface transition-colors duration-150">
+            <Card padding="sm" className="flex items-center justify-between gap-4">
               <div className="flex flex-col">
                 <span className="font-semibold text-sm">Show Contract and Freelance</span>
-                <span className="text-xs text-[var(--muted)]">Label roles that were not permanent</span>
+                <span className="text-xs text-muted">Label roles that were not permanent</span>
               </div>
               <Switch checked={optShowContract} onChange={(e) => setOptShowContract(e.target.checked)} sx={switchSx} />
-            </div>
+            </Card>
 
-            <div className="flex items-center justify-between gap-4 p-3 rounded-lg border border-border hover:bg-surface transition-colors duration-150">
+            <Card padding="sm" className="flex items-center justify-between gap-4">
               <div className="flex flex-col">
                 <span className="font-semibold text-sm">Show Page Numbers</span>
-                <span className="text-xs text-[var(--muted)]">Add pagination to the footer</span>
+                <span className="text-xs text-muted">Add pagination to the footer</span>
               </div>
               <Switch checked={optPageNumbers} onChange={(e) => setOptPageNumbers(e.target.checked)} sx={switchSx} />
-            </div>
+            </Card>
           </div>
         </DialogContent>
         <DialogActions sx={{
@@ -121,7 +124,7 @@ export default function ExportPdfControls() {
           }
         }}>
           <Button
-            variant="secondary"
+            variant="quiet"
             className="w-full sm:w-auto"
             onClick={() => setExportModalOpen(false)}>
             Cancel
@@ -142,7 +145,7 @@ export default function ExportPdfControls() {
 
         {exportStatus !== 'idle' && (
           <div className="px-6 pb-6 -mt-2">
-            <p className={`text-sm text-center font-medium ${exportStatus === 'success' ? 'text-green-500 dark:text-green-400' : exportStatus === 'working' ? 'text-amber-500 dark:text-amber-400' : 'text-red-500 dark:text-red-400'}`}>
+            <p className={`text-sm text-center font-medium ${exportStatus === 'success' ? 'text-success' : exportStatus === 'working' ? 'text-muted' : 'text-danger'}`}>
               {exportMessage}
             </p>
           </div>

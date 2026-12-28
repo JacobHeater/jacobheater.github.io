@@ -4,6 +4,7 @@ import { RenderTree } from './components/blog-tree-renderer';
 import { BlogSearch } from './components/blog-search';
 import { HtmlTitle } from '../components/html-title';
 import { DEFAULT_SHARE_IMAGE } from '@/app/site';
+import { PageTitle, SectionTitle } from '@/app/components/typography';
 
 export const metadata: Metadata = {
   title: 'Blog - Jacob Heater',
@@ -46,7 +47,7 @@ export default function Blog() {
   return (
     <div className="flex flex-col">
       <HtmlTitle title="Blog - Jacob Heater" />
-      <h1 className="text-4xl font-bold tracking-tight py-5">My Blog</h1>
+      <PageTitle className="py-5">My Blog</PageTitle>
       <div className="my-8">
         <p className="text-lg">
           Welcome to my blog! Here you&apos;ll find a range of topics from
@@ -59,7 +60,7 @@ export default function Blog() {
           organizations.
         </p>
       </div>
-      <h2 className="text-2xl font-semibold tracking-tight">Blog Entries</h2>
+      <SectionTitle>Blog Entries</SectionTitle>
       <div className="mt-4">
         <BlogSearch>
           {blogEntryErd.getRootEntries().map((root) => (

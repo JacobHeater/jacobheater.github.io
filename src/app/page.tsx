@@ -1,9 +1,10 @@
 import { Metadata } from 'next';
 import { HtmlTitle } from './components/html-title';
 import Image from 'next/image';
-import Link from 'next/link';
 import ArrowForwardRoundedIcon from '@mui/icons-material/ArrowForwardRounded';
 import { ButtonLink } from './components/button';
+import { TextLink } from './components/text-link';
+import { SectionTitle } from './components/typography';
 import { resume } from './about/resume/data/resume/resume';
 
 export const metadata: Metadata = {
@@ -63,7 +64,7 @@ export const metadata: Metadata = {
 
 export default function Home() {
   return (
-    <section className="pt-5 pb-12 text-[var(--foreground)]">
+    <section className="pt-5 pb-12 text-foreground">
       <HtmlTitle title="Jacob Heater - Principal Software Engineer" />
       <div className="text-center mb-12">
         <h1 className="text-4xl font-bold tracking-tight sm:text-5xl lg:text-6xl">
@@ -100,21 +101,17 @@ export default function Home() {
         <p>
           I&apos;m a Christian, and my faith in Jesus Christ is pivotal to who
           I am and how I live. I write about my faith, and{' '}
-          <Link
-            href="/blog/theology/apologetics"
-            className="text-[var(--primary)] hover:text-[var(--secondary)]">
+          <TextLink href="/blog/theology/apologetics">
             my defense of it
-          </Link>
+          </TextLink>
           , on{' '}
-          <Link
-            href="/blog"
-            className="text-[var(--primary)] hover:text-[var(--secondary)]">
+          <TextLink href="/blog">
             my blog
-          </Link>
+          </TextLink>
           . I invite you to read it.
         </p>
 
-        <h2 className="text-2xl font-bold mt-8 mb-4">Technical Expertise</h2>
+        <SectionTitle className="mt-8 mb-4">Technical Expertise</SectionTitle>
         <p>
           My technical foundation spans multiple domains with particular
           strength in
@@ -134,7 +131,7 @@ export default function Home() {
           development.
         </p>
 
-        <h2 className="text-2xl font-bold mt-8 mb-4">Professional Journey</h2>
+        <SectionTitle className="mt-8 mb-4">Professional Journey</SectionTitle>
         <p>
           My career path has taken me from software development to software
           development consulting; freelance development to senior engineering
@@ -143,55 +140,35 @@ export default function Home() {
           clean code, effective team leadership, and continuous learning.
         </p>
 
-        <h2 className="text-2xl font-bold mt-8 mb-4">
+        <SectionTitle className="mt-8 mb-4">
           Open Source & Community
-        </h2>
+        </SectionTitle>
         <p>
           I maintain several open-source projects including npm packages like{' '}
-          <a
-            href="https://www.npmjs.com/package/system-restore"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-[var(--primary)] hover:text-[var(--secondary)]">
+          <TextLink href="https://www.npmjs.com/package/system-restore">
             system-restore
-          </a>
+          </TextLink>
           , and actively contribute to the developer community. You can find my
           work on{' '}
-          <a
-            href={resume.github}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-[var(--primary)] hover:text-[var(--secondary)]">
+          <TextLink href={resume.github}>
             GitHub
-          </a>{' '}
+          </TextLink>{' '}
           and{' '}
-          <a
-            href="https://gitlab.com/JacobHeater"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-[var(--primary)] hover:text-[var(--secondary)]">
+          <TextLink href="https://gitlab.com/JacobHeater">
             GitLab
-          </a>
+          </TextLink>
           , or connect with me on platforms like{' '}
-          <a
-            href="http://stackoverflow.com/users/2023218/jacob-heater"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-[var(--primary)] hover:text-[var(--secondary)]">
+          <TextLink href="http://stackoverflow.com/users/2023218/jacob-heater">
             StackOverflow
-          </a>{' '}
+          </TextLink>{' '}
           and{' '}
-          <a
-            href="https://www.hackerrank.com/jacobheater"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-[var(--primary)] hover:text-[var(--secondary)]">
+          <TextLink href="https://www.hackerrank.com/jacobheater">
             HackerRank
-          </a>
+          </TextLink>
           .
         </p>
 
-        <h2 className="text-2xl font-bold mt-8 mb-4">Education & Work Style</h2>
+        <SectionTitle className="mt-8 mb-4">Education & Work Style</SectionTitle>
         <p>
           I hold a degree from George Mason University where I graduated Cum
           Laude. I currently work remotely and am based in the Washington DC

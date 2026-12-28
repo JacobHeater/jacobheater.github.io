@@ -1,9 +1,9 @@
-import Link from 'next/link';
 import { ExpandMore } from '@mui/icons-material';
 import { FormattedDate } from '@/app/components/formatted-date';
 import { blogEntryErd } from '@/app/blog/models/blog-map';
 import { BlogEntry } from '@/app/blog/models/blog-entry';
 import { Badge } from '@/app/components/badge';
+import { TextLink } from '@/app/components/text-link';
 
 /**
  * Renders a tree of blog entries. Entries with children are collapsible, using
@@ -58,11 +58,7 @@ function TreeRow({
   return (
     <>
       <span className="flex-1 min-w-0 text-lg font-medium break-words">
-        <Link href={`/blog${entry.path}`} className="group">
-          <span className="text-primary underline-offset-4 group-hover:underline">
-            {entry.title}
-          </span>
-        </Link>
+        <TextLink href={`/blog${entry.path}`}>{entry.title}</TextLink>
         {isSeries && (
           <span className="ml-3 inline-flex items-center gap-1 align-middle">
             <Badge>Series</Badge>
@@ -87,13 +83,9 @@ export function RenderFlat({ entries }: { entries: BlogEntry[] }) {
       {entries.map((entry) => (
         <div key={entry.id}>
           <div className="pt-2 flex items-center" /* no paddingLeft for flat */>
-            <Link
-              href={`/blog${entry.path}`}
-              className="group flex items-center gap-2 flex-1 min-w-0">
-              <span className="text-lg font-medium break-words md:flex-[0.7] flex-1 min-w-0 text-primary underline-offset-4 group-hover:underline">
-                {entry.title}
-              </span>
-            </Link>
+            <span className="flex-1 min-w-0 text-lg font-medium break-words">
+              <TextLink href={`/blog${entry.path}`}>{entry.title}</TextLink>
+            </span>
             <span className="flex-shrink-0 ml-4 text-sm text-muted tabular-nums">
               <FormattedDate
                 year={entry.publicationDate.year}

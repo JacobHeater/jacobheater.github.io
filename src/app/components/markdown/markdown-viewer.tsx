@@ -49,13 +49,13 @@ export function MarkdownViewer({ children }: { children: React.ReactNode }) {
           ),
           abbr: ({ title, children: abbrChildren }) => (
             <Tooltip text={title || ''} autoCloseDelay={false}>
-              <span className="border-b border-dotted border-[var(--accent)] cursor-help">
+              <span className="border-b border-dotted border-accent cursor-help">
                 {abbrChildren}
               </span>
             </Tooltip>
           ),
           tr: ({ ...props }) => (
-            <tr className="even:bg-[var(--gray-100)]" {...props} />
+            <tr className="even:bg-surface" {...props} />
           ),
           th: ({ ...props }) => (
             <th

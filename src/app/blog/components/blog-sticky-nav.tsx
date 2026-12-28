@@ -4,6 +4,8 @@ import { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import ChevronLeft from '@mui/icons-material/ChevronLeft';
 import ChevronRight from '@mui/icons-material/ChevronRight';
+import { ButtonLink, buttonClasses } from '@/app/components/button';
+import { Eyebrow } from '@/app/components/typography';
 
 export interface StickyNavLink {
   /** A route, or `#id` for an entry further down the same page. */
@@ -32,8 +34,7 @@ interface BlogStickyNavProps {
 }
 
 const BAR_HEIGHT = 48;
-const iconButtonClass =
-  'inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-lg text-muted hover:bg-surface hover:text-foreground transition-colors duration-150';
+const iconButtonClass = buttonClasses({ variant: 'quiet', iconOnly: true });
 
 function StepLink({
   link,
@@ -46,7 +47,9 @@ function StepLink({
   if (!link) {
     // Keeps the other arrow in the same place at either end of a series.
     return (
-      <span aria-hidden="true" className={`${iconButtonClass} opacity-30`}>
+      <span
+        aria-hidden="true"
+        className={`${iconButtonClass} pointer-events-none opacity-30`}>
         <Icon fontSize="small" />
       </span>
     );
@@ -161,18 +164,19 @@ export function BlogStickyNav({
         aria-label="Reading position"
         style={{ height: BAR_HEIGHT }}
         className="mx-auto flex w-[90vw] max-w-3xl items-center gap-2">
-        <Link
+        <ButtonLink
           href="/blog"
+          variant="quiet"
           aria-label="Back to the blog"
-          className="-ml-1.5 inline-flex h-8 shrink-0 items-center gap-0.5 rounded-lg pl-1 pr-2 text-sm font-medium text-muted hover:bg-surface hover:text-foreground transition-colors duration-150">
+          className="-ml-1.5 !gap-0.5 pl-1 pr-2">
           <ChevronLeft fontSize="small" aria-hidden="true" />
           <span className="hidden sm:inline">Blog</span>
-        </Link>
+        </ButtonLink>
         <div className="min-w-0 flex-1 border-l border-border pl-3">
           {shownContext && (
-            <div className="truncate text-[0.6875rem] font-medium uppercase leading-tight tracking-wide text-muted">
+            <Eyebrow size="sm" className="truncate">
               {shownContext}
-            </div>
+            </Eyebrow>
           )}
           <div className="truncate text-sm font-semibold leading-tight text-foreground">
             {shownTitle}

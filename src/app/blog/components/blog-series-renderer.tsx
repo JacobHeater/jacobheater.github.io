@@ -6,6 +6,7 @@ import { BlogTagLink } from './blog-link';
 import { BlogPdfExport } from './blog-pdf-export';
 import { toBlogPdfEntry } from '../models/blog-pdf';
 import { BlogStickyNav } from './blog-sticky-nav';
+import { Eyebrow, PageTitle } from '@/app/components/typography';
 
 /** `id` of an entry's article on the series page, for the sticky bar. */
 function sectionId(entry: BlogEntry) {
@@ -37,11 +38,11 @@ export function BlogSeriesRenderer({
   return (
     <div>
       <BlogStickyNav title={blog.title} sections={sections} />
-      <h1 className="text-3xl my-10 text-center font-bold tracking-tight">
+      <PageTitle className="my-10 text-center">
         You are reading the{' '}
-        <span className="text-[var(--accent)]">{blog.title}</span>
+        <span className="text-accent">{blog.title}</span>
         {'  series'}
-      </h1>
+      </PageTitle>
       <div className="-mt-4 mb-10 flex justify-center">
         <BlogPdfExport entries={pdfEntries} series />
       </div>
@@ -63,9 +64,9 @@ export function BlogSeriesRenderer({
             headingLevel={2}
             content={contents[child.contentPath]}
           />
-          <p className="mt-10 text-center text-xs font-medium uppercase tracking-wide text-muted">
+          <Eyebrow as="p" className="mt-10 text-center">
             End of entry {index + 1} of {blogChildren.length}
-          </p>
+          </Eyebrow>
         </div>
       ))}
       <div className="mt-20">

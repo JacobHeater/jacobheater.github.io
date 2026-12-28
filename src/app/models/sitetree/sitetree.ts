@@ -1,6 +1,6 @@
-import HomeIcon from '@mui/icons-material/Home';
-import DescriptionIcon from '@mui/icons-material/Description';
-import ArticleIcon from '@mui/icons-material/Article';
+import HomeIcon from '@mui/icons-material/HomeOutlined';
+import WorkIcon from '@mui/icons-material/WorkOutline';
+import BookIcon from '@mui/icons-material/AutoStoriesOutlined';
 
 interface SitemapEntry {
   url: string;
@@ -17,11 +17,11 @@ export const sitetree: Array<SitemapEntry> = [
   {
     url: '/about/resume',
     displayText: 'Resume',
-    icon: DescriptionIcon,
+    icon: WorkIcon,
   },
   {
     url: '/blog',
     displayText: 'Blog',
-    icon: ArticleIcon,
+    icon: BookIcon,
   },
 ];

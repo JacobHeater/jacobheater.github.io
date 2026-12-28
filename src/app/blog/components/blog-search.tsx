@@ -1,7 +1,6 @@
 'use client';
 
 import { ReactNode, Suspense, useEffect, useMemo, useRef, useState } from 'react';
-import Link from 'next/link';
 import { useSearchParams } from 'next/navigation';
 import SearchIcon from '@mui/icons-material/Search';
 import {
@@ -10,6 +9,7 @@ import {
   searchDocuments,
   searchTerms,
 } from '../models/search';
+import { TextLink } from '@/app/components/text-link';
 
 /**
  * Search box for the blog page. Shows `children` (the full list of entries)
@@ -121,7 +121,7 @@ export function BlogSearch({ children }: { children: ReactNode }) {
           // Finish the URL update before a click elsewhere starts a navigation.
           onBlur={() => updateUrl(query)}
           onChange={(event) => handleChange(event.target.value)}
-          className="w-full rounded-lg border border-border-strong bg-background py-2 pl-11 pr-3 text-base text-foreground placeholder:text-muted"
+          className="h-10 w-full rounded-lg border border-border-strong bg-background pl-11 pr-3 text-base text-foreground placeholder:text-muted"
         />
       </div>
       <p role="status" className={searching ? 'mt-4 text-sm text-muted' : ''}>
@@ -131,13 +131,11 @@ export function BlogSearch({ children }: { children: ReactNode }) {
         <ul>
           {results.map(({ document, snippet }) => (
             <li key={document.path} className="pt-4">
-              <Link
+              <TextLink
                 href={`/blog${document.path}`}
-                className="group text-lg font-medium break-words">
-                <span className="text-primary underline-offset-4 group-hover:underline">
-                  <Highlight text={document.title} terms={terms} />
-                </span>
-              </Link>
+                className="text-lg font-medium break-words">
+                <Highlight text={document.title} terms={terms} />
+              </TextLink>
               <p className="mt-1 text-sm text-muted break-words">
                 <Highlight text={snippet} terms={terms} />
               </p>
