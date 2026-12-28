@@ -4,19 +4,21 @@ To be fair, a dream about God is still a dream, and I am not offering dreams as 
 
 ## The Necessity of Spirit
 
-If God is <abbr title="Existing apart from and not subject to the limitations of the material universe">transcendent</abbr>, then there is a plane of existence that resides outside of the natural realm. The dimension that God exists in is immeasurable through empirical means. This necessarily places God explicitly outside of the <abbr title="Existing within the natural world, as opposed to beyond it">immanent</abbr> reality that we live in, this natural universe where we are clearly constrained by the limits that govern it. We hold no power over it. Yes, we can wield it, but we cannot usurp it.
+Three words need to be kept apart here. <abbr title="Existing apart from and not subject to the limitations of the material universe">Transcendence</abbr> means that God exists independently of the material universe and of the limits that govern it. <abbr title="Being present and active within the natural world">Immanence</abbr> means that he can be present and active within what he made. Revelation is his intentional disclosure of himself to a human mind.
+
+The relationship between God and us is not symmetrical. We are clearly constrained by the limits that govern this natural universe. Yes, we can wield it, but we cannot usurp it, and we cannot compel, reproduce, or initiate access to a transcendent God at will. None of that binds him. The limits on our access to God are not limits on his access to us. If it helps, picture a figure drawn on a page and the person who drew it. The figure cannot get off the page, and the artist can put his hand on it whenever he likes. That is only an analogy, and I am making no claim about the physics or the geometry of where God is. The point is that the recipient does not have to rise above nature in order to receive something from a source who is above it.
 
 Therefore, it follows that a God like that is not limited to the physical realm to communicate with us, and the Bible documents both physical and spiritual communication.
 
 ## Two Kinds of Revelation
 
-Revelation, as I defined it before, is knowledge that is acquired by direct experience of something that exists independently of our awareness of it. Being that God is transcendent, God reveals himself to us both spiritually and physically.
+Revelation, as I defined it before, is knowledge that is acquired by direct experience of something that exists independently of our awareness of it. God reveals himself to us both spiritually and physically.
 
-Therefore, we must classify revelation into two categories, material revelation and spiritual revelation. Being that God is transcendent and we are not, we cannot <abbr title="To force someone to do something">coerce</abbr> God to reveal himself in either way. God chooses to reveal himself to us as he chooses.
+Therefore, we must classify revelation into two categories, material revelation and spiritual revelation. Being that God is transcendent and we are not, we cannot <abbr title="To force someone to do something">coerce</abbr> God to reveal himself in either way. God reveals himself to us as he chooses.
 
-To be clear, this is where the word takes on its theological sense. In the first half of the series, revelation meant an observer meeting something in time and space. Spiritual revelation keeps what matters in that definition, which is that the knower receives something that he did not produce, and drops the requirement that it arrive through the senses. A skeptic is free to say that this is where I leave what can be checked, and he would be right, which is why I do not offer it as evidence.
+To be clear, this is where the word takes on its theological sense. In the first half of the series, revelation meant an observer meeting something in time and space. Spiritual revelation keeps what matters in that definition, which is that the knower receives something that he did not produce, and drops the requirement that it arrive through the eyes or the ears. It does not ask anything unfamiliar of the recipient. Everyone dreams, and the mind takes in what is in a dream and makes sense of it in the same way that it does with anything else. What these accounts claim to be out of the ordinary is the source of the content. A skeptic is free to say that this is where I leave what can be checked, and he would be right, which is why I do not offer it as evidence.
 
-Revelation and reorganization keep their positions as the two systems through which we gather knowledge. However, revelation is subdivided into two categories. The framework is not diminished by the clarification. It needs the nuance in order to do justice to the transcendent nature of God.
+Theologians call God's direct disclosure of himself special revelation, as distinct from what can be gathered about him from the created world in general, and both of the categories here belong to it. Revelation and reorganization keep their positions as the two systems through which we gather knowledge. However, revelation is subdivided into two categories. The framework is not diminished by the clarification. It needs the nuance in order to do justice to the transcendent nature of God.
 
 ## Jacob's Ladder
 
@@ -108,7 +110,7 @@ _John 12:28-29 ESV_
 
 Everyone present heard something. Some heard thunder and others heard speech, which is the distinction that I drew earlier between an experience and the interpretation of it. Of course, the skeptic will side with the people who heard thunder, and the passage cannot settle that for him.
 
-On the Bible's own account, the fact that some people in the audience could perceive the voice as a voice and some could not suggests that spiritual awareness is present in some and not in others.
+On the Bible's own account, the fact that some people in the audience could perceive the voice as a voice and some could not suggests that people can share an experience and differ in their awareness of what it is.
 
 ## The Dualistic Nature of Humans
 

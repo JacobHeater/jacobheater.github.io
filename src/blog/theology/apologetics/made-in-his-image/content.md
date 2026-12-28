@@ -42,7 +42,9 @@ The naturalist has an account of this, and I mentioned it earlier. Humans are qu
 
 To be clear, it isn't true that every culture has known the transcendent God, although it is often said on my side of this debate. What nearly every culture has had is gods of some kind, and most of them are the amplified kind who live inside the world, with parents and rivals and appetites. The widespread human reach toward the divine is no surprise if we were built with a receiver. It is also no surprise that we so often fill in the content ourselves, with gods who look suspiciously like us.
 
-The specific idea of one personal Creator who stands outside of everything he made is much rarer, and the people who carried it into history said that they had not come up with it. Of course, other religions say the same of theirs, as I acknowledged earlier. My point is what this people said about where their knowledge of this particular God came from.
+Christian theology has its own account of why the world's religions resemble each other in some respects and differ so much in others. If humanity's first encounter with God was real, as Genesis says that it was, then some knowledge of him was available to everyone descended from those people, and it could be handed down, reorganized, reinterpreted, and distorted as they moved further away from him. Paul describes something like this in the first chapter of Romans. It would account for the similarities and for the differences. To be clear, this is a theological hypothesis. I cannot establish it from history, the scholars who tried to demonstrate an original monotheism did not persuade their field, and I am not offering it as evidence.
+
+The specific idea of one personal Creator who stands outside of everything he made is much rarer than gods of that kind, and the people who carried it into history said that they had not come up with it. Of course, other religions say the same of theirs, as I acknowledged earlier. My point is what this people said about where their knowledge of this particular God came from.
 
 ## The Dualistic Nature of Humanity
 
@@ -66,7 +68,7 @@ That he allowed us to record his word for future generations is an act of <abbr 
 
 ## What Is Distinctive About the Bible
 
-I said in the first post that this series makes no attempt at comparing religions, and I'm not going to start now. Genesis is also Jewish scripture before it is Christian scripture, so I can hardly claim the image of God as a Christian invention.
+I said in the first post that this series makes no attempt at a full comparison of religions, and beyond the few questions that I asked of other traditions earlier, I'm not going to start now. Genesis is also Jewish scripture before it is Christian scripture, so I can hardly claim the image of God as a Christian invention.
 
 To the best of my knowledge, the combination that follows is distinctive to the Bible. It describes one transcendent Creator. It says that he made human beings in his own likeness so that they could know him. It records him making himself known to them through both the senses and the spirit over many generations. Then it says that he took on flesh and lived among them. Other texts speak of gods and of souls. I am not aware of another that holds all of those together.
 

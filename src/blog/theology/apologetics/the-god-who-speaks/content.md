@@ -10,7 +10,7 @@ If God is a revelation, then broadly one of two things is true.
 
 2. God has interacted with humans in ways we can perceive and in spiritual ways. He has spoken with us directly. Humans historically dwelled with God. Humans are designed to have a relationship with their creator. God can and does involve himself in the affairs of humans after the creation of Earth. God has revealed himself in a multitude of ways to humans to demonstrate that he is God.
 
-If the first is true, it leads to a problem for humans. God is an impersonal God. He doesn't love all people equally. He has never manifested himself in ways that we can understand. He doesn't desire to dwell with us.
+If the first is true, it leads to a problem for humans. God is distant from nearly all of us. He has never manifested himself in ways that we can understand, and there is little reason to think that he desires to dwell with us.
 
 If the second is true, this leads to something amazing for humans. God loves us and wants to have a personal relationship with each of us. He wants everyone to know him. He has manifested himself in ways that we can understand, and in ways that are beyond comprehension to show that he is God. He does desire to dwell with us.
 
@@ -36,7 +36,7 @@ An analysis of the word "saying" shows that this is the same everyday word that 
 
 After Adam and Eve had sinned by eating the fruit that they were commanded not to eat, we can see that Adam and Eve were physically aware of God's presence.
 
-_'And they heard the sound of the Lord God walking in the garden in the cool of the day. The man and his wife hid themselves from the presence of the Lord God among the trees of the garden.'_
+_'And they heard the sound of the Lord God walking in the garden in the cool of the day, and the man and his wife hid themselves from the presence of the Lord God among the trees of the garden.'_
 
 _Genesis 3:8 ESV_
 
@@ -54,7 +54,7 @@ The word "walking" is found in [H1980](https://www.studylight.org/lexicons/eng/h
 
 _akin to 3212; a primitive root; to walk (in a great variety of applications, literally and figuratively):--(all) along, apace, behave (self), come, (on) continually, be conversant, depart, + be eased, enter, exercise (self), + follow, forth, forward, get, go (about, abroad, along, away, forward, on, out, up and down), + greater, grow, be wont to haunt, lead, march, X more and more, move (self), needs, on, pass (away), be at the point, quite, run (along), + send, speedily, spread, still, surely, + tale-bearer, + travel(-ler), walk (abroad, on, to and fro, up and down, to places), wander, wax, (way-)faring man, X be weak, whirl._
 
-Based on the analysis of these two words we can clearly see that Adam and Eve perceived God's walking through their auditory senses. In this account he was present with them in the Garden, and the word choice makes it plain that God dwelt with humans there.
+Based on the analysis of these two words we can clearly see that Adam and Eve perceived God's presence through their auditory senses. The natural reading is that they heard him moving through the Garden. The passage goes no further than that. It does not describe a body, and it does not tell us what form he took. Some Christian theologians have read encounters like this one as appearances of Christ before his incarnation. I leave that open as a possibility, but the text itself does not say it. What it does say is that he was present with them in the Garden in a way that they could hear.
 
 ## The Burning Bush
 
@@ -166,7 +166,7 @@ All these verses share a common denominator of an audible voice. In some passage
 
 ## He Says Who He Is
 
-There is something in these accounts that matters more than the fact that people heard a sound. Two posts ago I described a community that watches lightning kill a wicked man and concludes that a god did it. Those people are observers attributing agency to a phenomenon. They supply the agent, and the storm itself tells them nothing. I argued that an inference of that kind reaches only as far as the storm does, and that it says nothing about who made the world that the storm happens in.
+There is something in these accounts that matters more than the fact that people heard a sound. Two posts ago I described a community that watches lightning kill a wicked man and concludes that a god did it. I argued that an inference of that kind reaches only as far as the storm does, and that it says nothing about who made the world that the storm happens in.
 
 The Biblical accounts describe a different kind of event. In them someone addresses a person and tells him things. Go back to the bush. Once he has Moses' attention, the speaker identifies himself.
 
@@ -216,6 +216,6 @@ From the way that God interacts with mankind and nature in the Bible, it is plai
 
 To be clear, power over nature is not transcendence, as I argued two posts ago. Zeus throws lightning, after all. If the Bible only claimed that God commands the natural world, it would be describing a very impressive resident of it. What sets these accounts apart is that the one who speaks from the fire is the same one who, in the first sentence of Genesis, made the heavens and the earth. He commands nature as its author. That claim is what makes him transcendent, and the encounters are what we would expect if the claim were true.
 
-Given that none of our reorganized knowledge exceeds the natural order from which it is derived, it is implausible that humans invented the idea of something that does, and only ever managed it one time. Asserting otherwise with nothing to show for it is wild <abbr title="An opinion formed on incomplete information; a guess">conjecture</abbr>. To the contrary, endless evidence is available for us to observe the material and <abbr title="Existing within the natural world, as opposed to beyond it">immanent</abbr> nature of human creation, which is so obviously bound by the limits of the behaviors and properties from which it is derived.
+Given that ideas have ancestors, and that the invention account still owes the three steps that I laid out two posts ago, nobody has shown that humans produced the idea of the author of the natural order from their own resources. Asserting otherwise with nothing to show for it is <abbr title="An opinion formed on incomplete information; a guess">conjecture</abbr>. These accounts, by contrast, say where the information came from.
 
 Sensory revelation is not the only way that God has made himself known. Scripture also testifies to dreams, visions, and a still small voice, and that is where I'll turn next.

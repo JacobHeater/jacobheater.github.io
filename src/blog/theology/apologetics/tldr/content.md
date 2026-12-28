@@ -32,7 +32,7 @@ The stronger reply is that people see agents behind events. A wicked man is stru
 
 1. **Scope.** The storm shows a power that I cannot resist and an authority over storms. It shows nothing about unlimited power or authority over everything, because failing to see an agent's limits tells me nothing about whether he has any. The gods that everyone agrees were invented look like Zeus and Superman, who are extraordinary residents of a world that was there before them.
 2. **Convergence.** Even granting, for the sake of argument, that we could reach unlimited knowledge and unlimited power by negation, nothing about negation requires them to belong to one personal being. If the subject came first, their unity needs no explanation.
-3. **Authorship.** Even granting both, storms happen inside a world that already exists. Universes do not appear when lightning strikes. At what point does jurisdiction over reality become authorship of reality?
+3. **Authorship.** Even granting both, storms happen inside a world that already exists. Universes do not appear when lightning strikes. Calling him "the maker of everything" does not close the gap, because every making that we know is a rearranging, and "everything" only widens the scope. At what point does jurisdiction over reality become authorship of reality?
 
 Each of these survives my conceding the one before it. To be clear, I am granting those steps for the sake of argument, and I am not saying that anyone has shown them to have happened.
 
@@ -44,13 +44,13 @@ So I also ask for a demonstration. If the human mind can produce a concept like 
 
 ## Who Owes What
 
-Doubting that God exists is skepticism, and nobody owes me a defense of it. Asserting that humans invented God is a positive claim about history and about the mind. It requires evidence like any other such claim, and that evidence has never been supplied. I am making a positive claim as well, which commits me to there being a God, and the second half of the series is my evidence for it. I ask only that the two be weighed on the same scale, by what each explains, what each can show, and what each asks you to assume.
+Doubting that God exists is skepticism, and nobody owes me a defense of it. Asserting that humans invented God is a positive claim about history and about the mind. It requires evidence like any other such claim, and the evidence that would show it has not been supplied. I am making a positive claim as well, which commits me to there being a God, and the second half of the series is my evidence for it. I ask only that the two be weighed on the same scale, by what each explains, what each can show, and what each asks you to assume.
 
 ## The Problem with Naturalism
 
 The naturalist will say that all of this is beside the point, because everything has a natural cause. Of course, a method that only looks for natural explanations will only ever find natural explanations, as it ought to by definition, so is it any wonder that they see what they want to see? We are residents of the system whose origin is in question. We can learn a great deal about it from the inside, but we cannot establish from the inside that there is nothing outside.
 
-Carl Sagan popularized the saying that extraordinary claims require extraordinary evidence. Indeed, Mr. Sagan, and the standard applies to everyone. The claim that minds which have only ever recombined their experience produced, one time, the idea of a Creator who stands outside of all experience is an extraordinary claim.
+Carl Sagan popularized the saying that extraordinary claims require extraordinary evidence. Indeed, Mr. Sagan, and the standard applies to everyone. The claim that minds which have only ever recombined their experience produced the idea of a Creator who stands outside of all experience is an extraordinary claim.
 
 ## How God Made Himself Known
 

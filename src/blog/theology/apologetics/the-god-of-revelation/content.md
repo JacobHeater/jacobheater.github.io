@@ -46,13 +46,13 @@ The observation that drives the argument is that reorganization depends on revel
 
 ## Why the Bible
 
-This series makes no effort to offer a comparative analysis of religions. Where it engages in theological references, the Bible will be the exclusive reference. This choice is intentional for several reasons.
+This series makes no effort to offer a full comparative analysis of religions. Where it touches on other traditions, it does so briefly and to the best of my knowledge, and where it engages in theological references, the Bible will be the reference. This choice is intentional for several reasons.
 
 1. I am a Christian and have professed my faith in Jesus Christ in alignment with John 3:16.
 2. The Bible portrays God as interacting with his creation in a multitude of ways.
 3. The Bible portrays Christ as God incarnate, and demonstrates God's revelation to humanity through Christ in human form.
-4. The Bible substantiates its claims by a variety of means, most notably in the New Testament through a series of eyewitness accounts, and through well-documented interactions with God in both the Old and New Testaments.
-5. The geography and <abbr title="Historical authenticity; the quality of being part of recorded history rather than legend">historicity</abbr> of the Bible are reliable, even if not fully agreed upon by secular institutions.
+4. The Bible supports its claims with testimony, most notably in the New Testament through accounts that present themselves as coming from eyewitnesses, and through recorded interactions with God in both the Old and New Testaments.
+5. I hold the geography and <abbr title="Historical authenticity; the quality of being part of recorded history rather than legend">historicity</abbr> of the Bible to be reliable, even if that is not fully agreed upon by secular institutions.
 
 I am not qualified to speak for other religions and I won't try. Where I say that something is distinctive about the Bible, I am saying it to the best of my knowledge.
 

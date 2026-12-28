@@ -40,9 +40,9 @@ As I argued there, the thinking that we do when we plan and invent is internal s
 
 In the Genesis account, God creates by speaking.
 
-_'And God said, "Let there be light," and there was light. And God said, "Let there be an expanse in the midst of the waters, and let it separate the waters from the waters." And God said, "Let the waters under the heavens be gathered together into one place, and let the dry land appear." And it was so. And God said, "Let the earth sprout vegetation, plants yielding seed, and fruit trees bearing fruit in which is their seed, each according to its kind, on the earth." And it was so. And God said, "Let there be lights in the expanse of the heavens to separate the day from the night. And let them be for signs and for seasons, and for days and years." And God said, "Let the waters swarm with swarms of living creatures, and let birds fly above the earth across the expanse of the heavens." And God said, "Let the earth bring forth living creatures according to their kinds—livestock and creeping things and beasts of the earth according to their kinds." And it was so. Then God said, "Let us make man in our image, after our likeness. And let them have dominion over the fish of the sea and over the birds of the heavens and over the livestock and over all the earth and over every creeping thing that creeps on the earth."'_
+_'And God said, "Let there be light," and there was light. And God said, "Let there be an expanse in the midst of the waters, and let it separate the waters from the waters." And God said, "Let the waters under the heavens be gathered together into one place, and let the dry land appear." And it was so. And God said, "Let the earth sprout vegetation, plants yielding seed, and fruit trees bearing fruit in which is their seed, each according to its kind, on the earth." And it was so. And God said, "Let there be lights in the expanse of the heavens to separate the day from the night. And let them be for signs and for seasons, and for days and years, and let them be lights in the expanse of the heavens to give light upon the earth." And it was so. And God said, "Let the waters swarm with swarms of living creatures, and let birds fly above the earth across the expanse of the heavens." And God said, "Let the earth bring forth living creatures according to their kinds—livestock and creeping things and beasts of the earth according to their kinds." And it was so. Then God said, "Let us make man in our image, after our likeness. And let them have dominion over the fish of the sea and over the birds of the heavens and over the livestock and over all the earth and over every creeping thing that creeps on the earth."'_
 
-_Genesis 1:3, 6, 9, 11, 14, 20, 24, 26 ESV_
+_Genesis 1:3, 6, 9, 11, 14-15, 20, 24, 26 ESV_
 
 God said, and it was so. The condition of the earth before he speaks is described this way.
 
@@ -62,7 +62,13 @@ _from an unused root meaning to lie waste; a desolation (of surface), i.e. deser
 
 _from an unused root (meaning to be empty); a vacuity, i.e. (superficially) an undistinguishable ruin:--emptiness, void._
 
-God speaks things into existence from apparent nothingness. I say "apparent" because I don't want to lean on this one verse harder than it can bear. It mentions a deep and waters, and readers have long discussed what state of things it describes. The sentence before it is plainer, since in the beginning God created the heavens and the earth. John is plainer still. "Without him was not any thing made that was made." Whatever there is, he is the reason for it. To be fair, the technical doctrine of creation <abbr title="Latin for 'out of nothing'">ex nihilo</abbr>, which says that matter itself had a beginning, was not spelled out until Christian writers of the second century, and some earlier writers were content to speak of God shaping formless matter. What is already here is the claim underneath the doctrine, that nothing exists which he did not make, and as I argued earlier, that is the idea which reasoning backward from the potter and his clay never seems to produce.
+God speaks, and things come to be. Before he speaks, the earth is a waste and an emptiness. The verse also mentions a deep and waters, and it does not say where they came from or whether they had a beginning, so I am not going to make it answer a question that it does not raise.
+
+The Christian claim that God is the author of everything that exists rests on the testimony of Scripture taken together. The verse before it, Genesis 1:1, says that in the beginning God created the heavens and the earth. John says that "without him was not any thing made that was made." Paul says that by him all things were created, visible and invisible (Colossians 1:16), and the letter to the Hebrews says that what is seen was not made out of things that are visible (Hebrews 11:3). That he made all things is stated outright. That this includes the raw material itself is a conclusion drawn from the whole, and I think that it is a sound one.
+
+The same goes for the technical doctrine of creation <abbr title="Latin for 'out of nothing'">ex nihilo</abbr>, which says that matter itself had a beginning. As I said earlier, it was not spelled out in those terms until Christian writers of the second century, and some earlier writers were content to speak of God shaping formless matter. The wording is late. The claim underneath it, that nothing exists which he did not make, is already in these texts, and as I argued earlier, it is the idea which reasoning backward from the potter and his clay never seems to produce.
+
+I owe the same standard to the Egyptian accounts that I mentioned earlier. Waters at the beginning cannot by themselves tell us what a creator is or is not limited by, in their texts or in mine. What separates the accounts is everything else that they say about him.
 
 ## Speaking Things into Existence from Something
 
@@ -110,7 +116,7 @@ Humans are capable of understanding, reasoning about, and rationalizing the worl
 
 A question emerges that has no immediate answer. Why should the universe be understandable at all, and why by us? Is our ability to comprehend it a product of the Logos as revealed in Christ?
 
-These are questions that this series makes no attempt to answer explicitly. Naturalism treats the fit between our minds and the world as a fact that simply is, and that may satisfy some people. However, if the universe was made through the Logos, through reason and speech, and if we are made in the image of the one who made it, then a universe that can be understood by creatures who think in language is exactly what we should expect to find. The theology leaves room for it to be so and, more than that, expects it.
+These are questions that this series makes no attempt to answer explicitly. Naturalism treats the fit between our minds and the world as a fact that simply is, or as a by-product of what helped our ancestors to survive, and that may satisfy some people. However, if the universe was made through the Logos, through reason and speech, and if we are made in the image of the one who made it, then a universe that can be understood by creatures who think in language is exactly what we should expect to find. The theology leaves room for it to be so and, more than that, expects it.
 
 ## Why Reason Agrees with Revelation
 
@@ -124,7 +130,7 @@ To be fair, this proves nothing by itself. Interestingly, and perhaps ironically
 
 ## Christ's Authority over Nature
 
-The Logos is revealed in a person, and the Gospels record that person doing things that only make sense if he is who John says he is.
+The Logos is revealed in a person, and the Gospels record that person doing things that fit who John says he is.
 
 _'And a great windstorm arose, and the waves were breaking into the boat, so that the boat was already filling. But he was in the stern, asleep on the cushion. And they woke him and said to him, "Teacher, do you not care that we are perishing?" And he awoke and rebuked the wind and said to the sea, "Peace! Be still!" And the wind ceased, and there was a great calm.'_
 
@@ -148,19 +154,27 @@ _from 1909 and 5091; to tax upon, i.e. censure or admonish; by implication, forb
 
 _a primary verb (used only in the definite past tense, the others being borrowed from 2046, 4483, and 5346); to speak or say (by word or writing):--answer, bid, bring word, call, command, grant, say (on), speak, tell. Compare 3004._
 
-In Genesis, God commands nature, matter, and the universe by speaking. In this passage Christ, who is revealed as the Logos in John 1:1, exercises the same control over the attributes and behaviors of nature with his voice. Any of us could only study the storm and exploit one of its properties, whereas he simply tells it to stop. Christ revealed himself as transcendent in human form, in a way that was apparent to a multitude of senses.
+In Genesis, God commands nature, matter, and the universe by speaking. In this passage Christ, who is revealed as the Logos in John 1:1, exercises the same control over the attributes and behaviors of nature with his voice. Any of us could only study the storm and exploit one of its properties, whereas he simply tells it to stop.
+
+To be clear, calming a storm does not by itself make anyone the author of the sea. I argued earlier that power over nature is not authorship of it, and I am not going to exempt my own case from that. The miracle has to be read alongside what the New Testament says about who he is, and Paul says it plainly.
+
+_'For by him all things were created, in heaven and on earth, visible and invisible, whether thrones or dominions or rulers or authorities—all things were created through him and for him. And he is before all things, and in him all things hold together.'_
+
+_Colossians 1:16-17 ESV_
+
+Read together with the opening of John, the claim is that the one who told the storm to stop is the one through whom it was made. The miracles are what we would expect to see if that were true. They are not offered as proof of it by themselves.
 
 ## The Divinity of Christ
 
-Throughout the Gospels, many miracles of Christ are documented which display his authority over the laws of nature. He healed lepers, the lame, and the blind. People were healed at the touch of his garment. He raised the dead, turned water into wine, and demonstrated his power to us in his full divinity. He did this in ways that defied our understanding of nature, and we perceived it with our senses. This evidence, along with the many documented eyewitness accounts that Christ rose from the grave, indicates that Christ was not constrained by the properties and behaviors of nature, a constraint that every other human mind and body is obviously under.
+Throughout the Gospels, many miracles of Christ are documented which display his authority over the laws of nature. He healed lepers, the lame, and the blind. People were healed at the touch of his garment. He raised the dead and turned water into wine. He did this in ways that defied our understanding of nature, and the people who were there perceived it with their senses. This testimony, along with the testimony of those who said that they saw him risen in the body, indicates that Christ was not constrained by the properties and behaviors of nature, a constraint that every other human mind and body is obviously under.
 
 Many wonder how God could be human and God at the same time. It is quite a profound question. Given the limitations of the human mind in constructing transcendent realities, it is only natural that this would defy our understanding. However, the reality of it being so is not predicated on our understanding of it. This is a fundamental property of revelation in this framework. Something that is revealed to us is not made true by our awareness of it. I said earlier that a finite mind which encounters a transcendent subject should expect to come away with an incomplete representation of him, and the incarnation is where that expectation is tested the hardest. We can state it, and I don't believe that anyone has ever fully comprehended it.
 
 Many examples demonstrate that human understanding doesn't dictate the laws of nature. Human understanding only gives names to natural phenomena. Trees, rocks, water, and animals would still exist in the absence of our naming or understanding them. To suggest that our consciousness breathes life into the animal kingdom, or gives mass to rocks and trees, would place humans squarely in the realm of creators of matter. We have ample evidence against that and none for it.
 
-Even if we don't accept the eyewitness and Gospel accounts of Christ's command over nature, the idea of a transcendent God still needs a source, and I have argued that we have not been shown to be it. Even if we don't accept the personhood of Christ, the revelation of God in Genesis as walking in the Garden makes the case that he has taken a form that humans could perceive, and that he can do it any time he wants.
+Even if we don't accept the eyewitness and Gospel accounts of Christ's command over nature, the idea of a transcendent God still needs a source, and I have argued that we have not been shown to be it. Even if we don't accept the personhood of Christ, the account of God in the Garden in Genesis has him making himself perceptible to humans, and nothing suggests that he cannot do so any time he wants.
 
-The improbability of Christ's divinity based on human understanding is not a compelling case against it. Our ability to conceive of his full divinity and full humanity is not necessary for it to be so. If our awareness of the transcendent is not of our own making, then we are in no position to impose our empirical or <abbr title="Relating to the theory of knowledge and how we know things">epistemological</abbr> expectations on it. The claim that humans can reorganize abstract concepts into the idea of a transcendent God remains unsubstantiated. Therefore, Christ's divinity, like the idea of God itself, is best understood as something revealed.
+The improbability of Christ's divinity based on human understanding is not a compelling case against it. Our ability to conceive of his full divinity and full humanity is not necessary for it to be so. If our awareness of the transcendent is not of our own making, then we are in no position to impose our empirical or <abbr title="Relating to the theory of knowledge and how we know things">epistemological</abbr> expectations on it. The claim that humans can reorganize abstract concepts into the idea of a transcendent God remains unsubstantiated. Christ's divinity, like the idea of God itself, is better understood as something revealed than as something that we worked out.
 
 ## The Word Made Flesh
 
@@ -170,7 +184,9 @@ _John 1:14 ESV_
 
 The same Logos through whom all things were made entered his own creation. God had spoken from fire and from storms, and now he dwelt among us in the flesh.
 
-I began this series with language, with the observation that thought and speech are one activity in two forms, and that words are how what is in one mind becomes available to another. John's claim is that God has done the same thing. What he had disclosed in fire, in storm, and through the prophets, he then disclosed in a person that people could see, hear, and touch. I do not know how God could make himself any plainer to creatures like us than by becoming one of us. John says as much a few verses later.
+John is careful about the order. The Word was in the beginning, before anything was made, and at a point in history the Word became flesh. The Son did not begin to exist in Bethlehem. What began there was his life as a man.
+
+I began this series with language, with the observation that thought and speech are one activity in two forms, and that words are how what is in one mind becomes available to another. John's claim is that God has done the same thing. What he had disclosed in fire, in storm, and through the prophets, he then disclosed in a person that people could see, hear, and touch. Theologians speak of God accommodating himself to us, which is to say that he discloses himself in ways that creatures can take in. I do not know how he could accommodate himself to creatures like us any further than by becoming one of us. John says as much a few verses later.
 
 _'No one has ever seen God; God the only Son, who is at the Father's side, he has made him known.'_
 
