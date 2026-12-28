@@ -9,14 +9,24 @@ import {
   searchDocuments,
   searchTerms,
 } from '../models/search';
+import UnfoldLess from '@mui/icons-material/UnfoldLess';
+import UnfoldMore from '@mui/icons-material/UnfoldMore';
+import { IconButton } from '@/app/components/button';
 import { TextLink } from '@/app/components/text-link';
 
 /**
  * Search box for the blog page. Shows `children` (the full list of entries)
  * until something is typed, so the list stays in the prerendered HTML. The
  * index holds the text of every post, so it is only fetched on first use.
+ * `heading` is the section title; Expand all and Collapse all sit beside it.
  */
-export function BlogSearch({ children }: { children: ReactNode }) {
+export function BlogSearch({
+  heading,
+  children,
+}: {
+  heading: ReactNode;
+  children: ReactNode;
+}) {
   const [query, setQuery] = useState('');
   const [documents, setDocuments] = useState<SearchDocument[] | null>(null);
   const [failed, setFailed] = useState(false);
@@ -83,6 +93,16 @@ export function BlogSearch({ children }: { children: ReactNode }) {
     }
   }
 
+  // The series in `children` are native <details> that React does not control,
+  // so Expand all and Collapse all set `open` on the elements directly.
+  const tree = useRef<HTMLDivElement>(null);
+
+  function setAllOpen(open: boolean) {
+    tree.current?.querySelectorAll('details').forEach((details) => {
+      details.open = open;
+    });
+  }
+
   const terms = useMemo(() => searchTerms(query), [query]);
   const results = useMemo(
     () => (documents ? searchDocuments(documents, terms) : []),
@@ -109,7 +129,28 @@ export function BlogSearch({ children }: { children: ReactNode }) {
       <Suspense>
         <UrlQueryListener onChange={handleUrlQuery} />
       </Suspense>
-      <div role="search" className="no-print relative">
+      <div className="flex items-center justify-between gap-4">
+        <div className="min-w-0">{heading}</div>
+        <div className="no-print flex shrink-0 gap-2">
+          <IconButton
+            variant="default"
+            aria-label="Expand all series"
+            title="Expand all"
+            disabled={searching}
+            onClick={() => setAllOpen(true)}>
+            <UnfoldMore fontSize="small" aria-hidden="true" />
+          </IconButton>
+          <IconButton
+            variant="default"
+            aria-label="Collapse all series"
+            title="Collapse all"
+            disabled={searching}
+            onClick={() => setAllOpen(false)}>
+            <UnfoldLess fontSize="small" aria-hidden="true" />
+          </IconButton>
+        </div>
+      </div>
+      <div role="search" className="no-print relative mt-4">
         <SearchIcon className="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-muted" />
         <input
           type="search"
@@ -127,7 +168,7 @@ export function BlogSearch({ children }: { children: ReactNode }) {
       <p role="status" className={searching ? 'mt-4 text-sm text-muted' : ''}>
         {status}
       </p>
-      {searching ? (
+      {searching && (
         <ul>
           {results.map(({ document, snippet }) => (
             <li key={document.path} className="pt-4">
@@ -142,9 +183,11 @@ export function BlogSearch({ children }: { children: ReactNode }) {
             </li>
           ))}
         </ul>
-      ) : (
-        <div className="mt-4">{children}</div>
       )}
+      {/* Hidden, not removed, so the series keep their open state after a search. */}
+      <div ref={tree} hidden={searching} className="mt-4">
+        {children}
+      </div>
     </>
   );
 }
