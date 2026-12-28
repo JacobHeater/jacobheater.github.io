@@ -8,6 +8,7 @@ import { BlogPdfExport } from './blog-pdf-export';
 import { toBlogPdfEntry } from '../models/blog-pdf';
 import { BlogSeriesPager } from './blog-series-pager';
 import { BlogStickyNav } from './blog-sticky-nav';
+import { SectionTitle } from '@/app/components/typography';
 
 interface BlogRendererProps {
   blog: BlogEntry;
@@ -64,9 +65,9 @@ export function BlogRenderer({ blog, content }: BlogRendererProps) {
             }}
           />
           <div className="mt-4">
-            <h2 className="text-2xl font-bold mb-4 mt-10">
+            <SectionTitle className="mb-4 mt-10">
               Entries In This Series
-            </h2>
+            </SectionTitle>
             {blogChildren.map((child) => (
               <RenderTree key={child.id} entry={child} />
             ))}

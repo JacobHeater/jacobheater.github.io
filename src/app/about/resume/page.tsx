@@ -1,5 +1,7 @@
 import { Suspense, type ReactNode } from 'react';
 import { HtmlTitle } from '@/app/components/html-title';
+import { TextLink } from '@/app/components/text-link';
+import { PageTitle } from '@/app/components/typography';
 import { resume } from './data/resume/resume';
 import { IExperienceEntry } from './models/resume';
 import ExportPdfControls from './components/export-pdf-controls';
@@ -47,31 +49,27 @@ export default function ResumePage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
       />
       <article
-        className="min-h-screen pt-5 pb-8 print:px-6 text-[var(--foreground)]"
+        className="min-h-screen pt-5 pb-8 print:px-6 text-foreground"
         itemScope
         itemType="https://schema.org/Person">
         <HtmlTitle title={`Resume - ${resume.fullName}`} />
 
         <header className="mb-6 print:mb-4 pb-4">
-          <h1
-            className="text-3xl sm:text-4xl font-bold tracking-tight text-[var(--foreground)]"
-            itemProp="name">
-            {resume.fullName}
-          </h1>
-          <p className="text-lg font-semibold mt-1 text-[var(--foreground)]">
+          <PageTitle itemProp="name">{resume.fullName}</PageTitle>
+          <p className="text-lg font-semibold mt-1 text-foreground">
             {resume.title}
           </p>
           <p
-            className="text-sm mt-1 text-[var(--gray-700)]"
+            className="text-sm mt-1 text-muted"
             itemProp="address">
             {resume.location}
           </p>
-          <nav className="mt-3 text-sm text-[var(--gray-800)] leading-relaxed" aria-label="Contact information">
+          <nav className="mt-3 text-sm text-foreground leading-relaxed" aria-label="Contact information">
             <p>
-              {RESUME_LABELS.email}: <a href={`mailto:${resume.publicEmailAddress}`} className="underline">{resume.publicEmailAddress}</a> | {RESUME_LABELS.linkedIn}:{' '}
-              <a href={resume.linkedIn} className="underline">linkedin.com/in/jacobheater</a> | {RESUME_LABELS.website}:{' '}
-              <a href={resume.website} className="underline">jacobheater.com</a> | {RESUME_LABELS.github}:{' '}
-              <a href={resume.github} className="underline">github.com/jacobheater</a>
+              {RESUME_LABELS.email}: <TextLink href={`mailto:${resume.publicEmailAddress}`}>{resume.publicEmailAddress}</TextLink> | {RESUME_LABELS.linkedIn}:{' '}
+              <TextLink href={resume.linkedIn}>linkedin.com/in/jacobheater</TextLink> | {RESUME_LABELS.website}:{' '}
+              <TextLink href={resume.website}>jacobheater.com</TextLink> | {RESUME_LABELS.github}:{' '}
+              <TextLink href={resume.github}>github.com/jacobheater</TextLink>
             </p>
           </nav>
         </header>
@@ -79,7 +77,7 @@ export default function ResumePage() {
         <section className="mb-6 print:mb-4" aria-labelledby="summary-heading">
           <SectionHeading id="summary-heading">{RESUME_LABELS.summary}</SectionHeading>
           <p
-            className="text-sm leading-relaxed text-[var(--gray-800)]"
+            className="text-sm leading-relaxed text-foreground"
             itemProp="description">
             {resume.professionalSummary}
           </p>
@@ -87,7 +85,7 @@ export default function ResumePage() {
 
         <section className="mb-6 print:mb-4" aria-labelledby="skills-heading">
           <SectionHeading id="skills-heading">{RESUME_LABELS.technicalSkills}</SectionHeading>
-          <div className="space-y-2 text-sm text-[var(--gray-800)]">
+          <div className="space-y-2 text-sm text-foreground">
             {resume.skills.map((skill, idx) => (
               <p key={idx}>
                 <span className="font-semibold" itemProp="knowsAbout">
@@ -138,21 +136,21 @@ export default function ResumePage() {
                 itemType="https://schema.org/EducationalOccupationalCredential">
                 <div>
                   <h3
-                    className="font-semibold text-[var(--foreground)]"
+                    className="font-semibold text-foreground"
                     itemProp="credentialCategory">
                     {edu.degree}
                   </h3>
                   {edu.fieldOfStudy && (
-                    <p className="text-sm text-[var(--gray-800)]">{edu.fieldOfStudy}</p>
+                    <p className="text-sm text-foreground">{edu.fieldOfStudy}</p>
                   )}
-                  <p className="text-sm text-[var(--gray-700)]">{edu.school}</p>
+                  <p className="text-sm text-muted">{edu.school}</p>
                   {edu.honors && (
-                    <p className="text-xs font-medium text-[var(--gray-800)]">
+                    <p className="text-xs font-medium text-foreground">
                       {edu.honors}
                     </p>
                   )}
                 </div>
-                <span className="text-xs text-[var(--gray-600)] sm:text-right mt-1 sm:mt-0">
+                <span className="text-xs text-muted sm:text-right mt-1 sm:mt-0">
                   {formatDate(edu.startDate)} – {formatDate(edu.endDate)}
                 </span>
               </div>
@@ -183,7 +181,7 @@ function SectionHeading({
   return (
     <h2
       id={id}
-      className="text-lg sm:text-xl font-bold mb-3 pb-1 border-b border-[var(--gray-300)] text-[var(--foreground)] uppercase tracking-normal print:mb-2">
+      className="text-lg sm:text-xl font-bold mb-3 pb-1 border-b border-border-strong text-foreground uppercase tracking-normal print:mb-2">
       {children}
     </h2>
   );
@@ -198,26 +196,26 @@ function FullRoleEntry({
 }) {
   return (
     <article
-      className={isLast ? 'pb-3' : 'pb-3 border-b border-[var(--gray-300)]'}
+      className={isLast ? 'pb-3' : 'pb-3 border-b border-border-strong'}
       itemScope
       itemType="https://schema.org/OrganizationRole">
       <header className="flex flex-col sm:flex-row sm:justify-between sm:items-start gap-1">
         <div>
           <h3
-            className="font-bold text-base text-[var(--foreground)]"
+            className="font-bold text-base text-foreground"
             itemProp="roleName">
             {entry.title}{entry.promoted && (
-              <span className="text-xs font-medium text-[var(--gray-700)] ml-2">{`(${RESUME_LABELS.promoted})`}</span>
+              <span className="text-xs font-medium text-muted ml-2">{`(${RESUME_LABELS.promoted})`}</span>
             )}
           </h3>
-          <p className="text-sm text-[var(--gray-700)]">{entry.company}{engagementSuffix(entry)}</p>
+          <p className="text-sm text-muted">{entry.company}{engagementSuffix(entry)}</p>
         </div>
-        <time className="text-xs text-[var(--gray-700)] whitespace-nowrap mt-1 sm:mt-0">
+        <time className="text-xs text-muted whitespace-nowrap mt-1 sm:mt-0">
           {formatDate(entry.startDate)} – {formatDate(entry.endDate)}
         </time>
       </header>
       {entry.keyPoints.length > 0 && (
-        <ul className="list-disc ml-5 text-sm mt-2 space-y-1 text-[var(--gray-800)] print:mt-1 print:space-y-0.5">
+        <ul className="list-disc ml-5 text-sm mt-2 space-y-1 text-foreground print:mt-1 print:space-y-0.5">
           {entry.keyPoints.map((point, idx) => (
             <li key={idx}>{point}</li>
           ))}
@@ -234,10 +232,10 @@ function CondensedRoleEntry({ entry }: { entry: IExperienceEntry }) {
       itemScope
       itemType="https://schema.org/OrganizationRole">
       <p>
-        <span className="font-semibold text-[var(--foreground)]" itemProp="roleName">{entry.title}{entry.promoted && <span className="text-xs font-medium text-[var(--gray-700)] ml-2">{`(${RESUME_LABELS.promoted})`}</span>}</span>
-        <span className="text-[var(--gray-700)]"> — {entry.company}{engagementSuffix(entry)}</span>
+        <span className="font-semibold text-foreground" itemProp="roleName">{entry.title}{entry.promoted && <span className="text-xs font-medium text-muted ml-2">{`(${RESUME_LABELS.promoted})`}</span>}</span>
+        <span className="text-muted"> — {entry.company}{engagementSuffix(entry)}</span>
       </p>
-      <time className="text-xs text-[var(--gray-700)] whitespace-nowrap">
+      <time className="text-xs text-muted whitespace-nowrap">
         {formatDate(entry.startDate)} – {formatDate(entry.endDate)}
       </time>
     </article>

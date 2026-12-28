@@ -1,46 +1,47 @@
 import React from 'react';
 import Link from 'next/link';
 
-export type ButtonVariant = 'primary' | 'secondary' | 'ghost';
-export type ButtonSize = 'sm' | 'md';
+/*
+ * Buttons. Every button and button-like link on the site comes from here, and
+ * there is one look and one size: a blue-tinted fill with a blue hairline,
+ * which brightens a little on hover, with a faint glow in dark mode.
+ *
+ *   default   every action
+ *   quiet     the same button without fill or border until hovered. Only for
+ *             navigation chrome (back links, icon buttons) and a dialog's Cancel
+ */
+export type ButtonVariant = 'default' | 'quiet';
 
 const base =
-  'group inline-flex items-center justify-center gap-2 rounded-lg font-medium whitespace-nowrap select-none no-underline transition-colors duration-150 ease-out disabled:pointer-events-none disabled:opacity-50';
+  'group inline-flex h-9 shrink-0 items-center justify-center gap-2 rounded-lg border text-sm font-medium whitespace-nowrap select-none no-underline transition-[color,background-color,border-color,box-shadow] duration-150 ease-out disabled:pointer-events-none disabled:opacity-50 aria-disabled:opacity-50';
 
 const variants: Record<ButtonVariant, string> = {
-  primary:
-    'bg-primary text-primary-foreground hover:bg-secondary hover:text-primary-foreground',
-  secondary:
-    'border border-border-strong bg-surface text-foreground hover:bg-border hover:text-foreground',
-  ghost: 'text-muted hover:bg-surface hover:text-foreground',
+  default:
+    'border-primary/40 bg-primary-soft text-primary hover:border-primary/60 hover:bg-primary/15 hover:text-primary dark:hover:shadow-[0_0_6px_color-mix(in_srgb,var(--primary)_15%,transparent)]',
+  quiet:
+    'border-transparent text-muted hover:bg-primary-soft hover:text-primary',
 };
 
-const sizes: Record<ButtonSize, string> = {
-  sm: 'h-8 px-3 text-sm',
-  md: 'h-10 px-5 text-[0.9375rem]',
-};
+interface ButtonStyleProps {
+  variant?: ButtonVariant;
+  /** Square, for a button that holds only an icon. */
+  iconOnly?: boolean;
+}
 
-/** Class string for anything that should look like a button (e.g. a Link). */
+/** Class string for anything that should look like a button (e.g. a plain <a>). */
 export function buttonClasses({
-  variant = 'primary',
-  size = 'md',
+  variant = 'default',
+  iconOnly = false,
   className,
-}: {
-  variant?: ButtonVariant;
-  size?: ButtonSize;
-  className?: string;
-} = {}) {
-  return `${base} ${variants[variant]} ${sizes[size]} ${className ?? ''}`;
+}: ButtonStyleProps & { className?: string } = {}) {
+  return `${base} ${variants[variant]} ${iconOnly ? 'w-9' : 'px-4'} ${className ?? ''}`;
 }
 
-interface ButtonProps extends React.ButtonHTMLAttributes<HTMLButtonElement> {
-  variant?: ButtonVariant;
-  size?: ButtonSize;
-}
+type ButtonProps = React.ButtonHTMLAttributes<HTMLButtonElement> &
+  Omit<ButtonStyleProps, 'iconOnly'>;
 
 export function Button({
   variant,
-  size,
   className,
   type = 'button',
   ...props
@@ -49,23 +50,36 @@ export function Button({
     <button
       type={type}
       {...props}
-      className={buttonClasses({ variant, size, className })}
+      className={buttonClasses({ variant, className })}
     />
   );
 }
 
-interface ButtonLinkProps extends React.ComponentProps<typeof Link> {
-  variant?: ButtonVariant;
-  size?: ButtonSize;
-}
+type ButtonLinkProps = React.ComponentProps<typeof Link> &
+  Omit<ButtonStyleProps, 'iconOnly'>;
 
 export function ButtonLink({
   variant,
-  size,
   className,
   ...props
 }: ButtonLinkProps) {
   return (
-    <Link {...props} className={buttonClasses({ variant, size, className })} />
+    <Link {...props} className={buttonClasses({ variant, className })} />
+  );
+}
+
+/** Icon-only button. It has no text, so `aria-label` is required. */
+export function IconButton({
+  variant = 'quiet',
+  className,
+  type = 'button',
+  ...props
+}: ButtonProps & { 'aria-label': string }) {
+  return (
+    <button
+      type={type}
+      {...props}
+      className={buttonClasses({ variant, iconOnly: true, className })}
+    />
   );
 }

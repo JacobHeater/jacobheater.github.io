@@ -11,6 +11,7 @@ import { sitetree } from '@/app/models/sitetree/sitetree';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { switchSx } from './components/switch-styles';
+import { IconButton } from './components/button';
 import ThemeContext from './theme-context';
 
 const THEME_STORAGE_KEY = 'jacobheater-theme';
@@ -82,7 +83,7 @@ export default function LayoutClient({
           <div className="relative flex justify-between items-center">
             <Link
               href="/"
-              className="text-[var(--primary)] text-2xl md:text-4xl cursive cursor-pointer select-none hover:text-[var(--secondary)] transition-colors duration-150 rounded-sm">
+              className="text-primary text-2xl md:text-4xl cursive cursor-pointer select-none hover:text-secondary transition-colors duration-150 rounded-sm">
               Jacob Heater
             </Link>
             <nav className="absolute hidden md:block left-1/2 transform -translate-x-1/2">
@@ -95,7 +96,7 @@ export default function LayoutClient({
                     className={`px-3 py-1.5 rounded-lg text-sm font-medium transition-colors duration-150 ${
                       isActive(entry.url)
                         ? 'text-primary bg-primary-soft hover:text-primary'
-                        : 'text-muted hover:text-foreground'
+                        : 'text-muted hover:bg-surface hover:text-foreground'
                     }`}>
                     {entry.displayText}
                   </Link>
@@ -103,20 +104,24 @@ export default function LayoutClient({
               </div>
             </nav>
             <div className="flex md:hidden">
-              <button
-                type="button"
+              <IconButton
                 aria-label="Open menu"
                 aria-expanded={drawerOpen}
-                onClick={() => setDrawerOpen(true)}
-                className="inline-flex items-center justify-center rounded-lg p-1.5 text-muted hover:text-foreground hover:bg-surface cursor-pointer transition-colors duration-150">
+                onClick={() => setDrawerOpen(true)}>
                 <MenuIcon aria-hidden="true" />
-              </button>
+              </IconButton>
             </div>
             <div className="flex items-center gap-1 text-muted">
               <Tooltip
                 id="toggle-theme-tooltip"
                 content={`Switch to ${theme === 'light' ? 'dark' : 'light'} mode`}
                 className="no-print invisible md:visible"
+                // Same colors as the definition tooltips (.tooltip-content)
+                opacity={1}
+                style={{
+                  backgroundColor: 'var(--foreground)',
+                  color: 'var(--background)',
+                }}
               />
               <LightModeIcon aria-hidden="true" fontSize="small" />
               {mounted ? (
@@ -171,39 +176,57 @@ export default function LayoutClient({
             },
           }}
           PaperProps={{
-            className: `w-4/5 !bg-[var(--background)] !text-[var(--foreground)] print:m-0 print:p-0 shadow-xl`,
+            className: `w-[85vw] max-w-sm !bg-background !bg-none !text-foreground border-r border-border print:m-0 print:p-0 shadow-xl`,
           }}>
-          <div className="flex justify-between items-center p-5 border-b border-border neon-rule-bottom">
-            <span className="text-sm font-medium text-muted tracking-wide uppercase">
-              Menu
-            </span>
-            <button
-              type="button"
-              aria-label="Close menu"
+          <div className="relative flex justify-between items-center px-6 py-4 border-b border-border neon-rule-bottom">
+            <Link
+              href="/"
               onClick={() => setDrawerOpen(false)}
-              className="inline-flex items-center justify-center rounded-lg p-1.5 text-muted hover:text-foreground hover:bg-surface cursor-pointer transition-colors duration-150">
+              className="text-primary text-3xl cursive select-none hover:text-secondary transition-colors duration-150 rounded-sm">
+              Jacob Heater
+            </Link>
+            <IconButton
+              aria-label="Close menu"
+              onClick={() => setDrawerOpen(false)}>
               <CloseIcon aria-hidden="true" />
-            </button>
+            </IconButton>
           </div>
-          <nav className="p-3 mt-2">
-            {sitetree.map((entry) => (
-              <Link
-                key={entry.url}
-                href={entry.url}
-                aria-current={isActive(entry.url) ? 'page' : undefined}
-                className={`flex items-center p-4 mb-1 rounded-lg transition-colors duration-150 group ${
-                  isActive(entry.url) ? 'bg-primary-soft' : 'hover:bg-surface'
-                }`}
-                onClick={() => setDrawerOpen(false)}>
-                <entry.icon
-                  className={`text-2xl mr-4 transition-colors duration-150 ${
-                    isActive(entry.url) ? 'text-primary' : 'text-muted group-hover:text-primary'
-                  }`}></entry.icon>
-                <span className="text-lg text-foreground font-medium">
+          <nav className="flex flex-col px-6 pt-8">
+            {sitetree.map((entry) => {
+              const active = isActive(entry.url);
+              return (
+                <Link
+                  key={entry.url}
+                  href={entry.url}
+                  aria-current={active ? 'page' : undefined}
+                  className={`group flex items-center gap-3 py-2.5 text-lg font-medium no-underline transition-colors duration-150 ease-out ${
+                    active
+                      ? 'text-primary hover:text-primary'
+                      : 'text-foreground hover:text-primary'
+                  }`}
+                  onClick={() => setDrawerOpen(false)}>
+                  {/* Neon marker beside the current page */}
+                  <span
+                    aria-hidden="true"
+                    className={`h-5 w-0.5 rounded-full transition-colors duration-150 ease-out ${
+                      active
+                        ? 'bg-primary dark:shadow-[0_0_8px_var(--primary)]'
+                        : 'bg-border group-hover:bg-primary/40'
+                    }`}
+                  />
+                  <entry.icon
+                    aria-hidden="true"
+                    fontSize="small"
+                    className={
+                      active
+                        ? ''
+                        : 'text-muted transition-colors duration-150 ease-out group-hover:text-primary'
+                    }
+                  />
                   {entry.displayText}
-                </span>
-              </Link>
-            ))}
+                </Link>
+              );
+            })}
           </nav>
         </SwipeableDrawer>
       </ThemeContext.Provider>

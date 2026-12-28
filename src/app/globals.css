@@ -19,6 +19,7 @@
  *   primary-foreground       text on a primary fill
  *   primary-soft             tinted fill for badges and selected states
  *   accent                   quiet brand tint, used sparingly
+ *   success / danger         status text only (export finished, export failed)
  *
  * Neon highlights: .neon-rule (gradient hairline, glows in dark mode) and
  * .neon-rule-bottom (same, pinned under a bar). Use for structure, not text.
@@ -28,6 +29,15 @@
  *   motion   duration-150 ease-out, color/background only; no scale or lift.
  *            Exception: .collapsible sections animate height over 200ms
  *   color    interactive things and neon hairlines are blue; headings and labels are neutral
+ *
+ * Components (src/app/components): use these before writing classes by hand.
+ *   button.tsx       Button, ButtonLink, IconButton, buttonClasses (one look, one size)
+ *   text-link.tsx    TextLink, and .text-link below
+ *   badge.tsx        Badge (label), BadgeLink (tag)
+ *   card.tsx         Card, cardClasses
+ *   typography.tsx   PageTitle, SectionTitle, Eyebrow
+ *   divider-bar.tsx  DividerBar
+ *   tooltip/         Tooltip (definitions in text)
  */
 @theme inline {
   --color-background: var(--background);
@@ -41,6 +51,8 @@
   --color-primary-foreground: var(--primary-foreground);
   --color-primary-soft: var(--primary-soft);
   --color-accent: var(--accent);
+  --color-success: var(--success);
+  --color-danger: var(--danger);
   --font-sans: var(--font-geist-sans), system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
   --font-mono: var(--font-geist-mono), ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace;
 }
@@ -58,20 +70,12 @@
   --primary-foreground: #ffffff;
   --primary-soft: color-mix(in srgb, #0b6bcb 10%, transparent);
   --accent: #46608f;
-  --job: #263365;
+  --success: #15803d;
+  --danger: #b91c1c;
   --code-bg: #f4f4f5;
   --code-fg: #27272a;
-  --gray-900: #18181b;
-  --gray-800: #27272a;
-  --gray-700: #3f3f46;
-  --gray-600: #52525b;
-  --gray-500: #71717a;
-  --gray-300: #d4d4d8;
-  --gray-200: #e4e4e7;
-  --gray-100: #f4f4f5;
 }
 
-/* Note: the gray scale is intentionally inverted in dark mode (high numbers = light) */
 .dark {
   --background: #111113;
   --surface: #1a1a1d;
@@ -84,17 +88,10 @@
   --primary-foreground: #0a1622;
   --primary-soft: color-mix(in srgb, #66ccff 14%, transparent);
   --accent: #a3bdd6;
-  --job: #6ea1ff;
+  --success: #4ade80;
+  --danger: #f87171;
   --code-bg: #1a1a1d;
   --code-fg: #e4e4e7;
-  --gray-900: #fafafa;
-  --gray-800: #e4e4e7;
-  --gray-700: #c4c4cc;
-  --gray-600: #a1a1aa;
-  --gray-500: #71717a;
-  --gray-300: #3f3f46;
-  --gray-200: #27272a;
-  --gray-100: rgba(255, 255, 255, 0.03);
 }
 
 /*
@@ -194,6 +191,18 @@
     box-shadow: 0 0 8px color-mix(in srgb, var(--primary) 60%, transparent);
   }
 
+  /* Inline text link, see <TextLink>. Layered so utilities can adjust it. */
+  .text-link {
+    color: var(--primary);
+    text-decoration: none;
+    text-underline-offset: 4px;
+  }
+
+  .text-link:hover {
+    color: var(--secondary);
+    text-decoration: underline;
+  }
+
   /* Logo font (Whisper, loaded via next/font in layout.tsx) */
   .cursive {
     font-family: var(--font-whisper), cursive;
@@ -287,8 +296,8 @@ body.dark .theme-skeleton-thumb {
 }
 
 .tooltip-content {
-  background-color: #18181b;
-  color: #ffffff;
+  background-color: var(--foreground);
+  color: var(--background);
   padding: 8px 12px;
   border-radius: 6px;
   font-size: 0.85rem;
@@ -300,7 +309,6 @@ body.dark .theme-skeleton-thumb {
   z-index: 5;
   pointer-events: none;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
-  border: 1px solid #27272a;
 }
 
 /* Arrow for tooltip above the word */
@@ -312,7 +320,7 @@ body.dark .theme-skeleton-thumb {
   transform: translateX(-50%);
   border-width: 8px;
   border-style: solid;
-  border-color: #18181b transparent transparent transparent;
+  border-color: var(--foreground) transparent transparent transparent;
 }
 
 /* Arrow for tooltip below the word */
@@ -324,23 +332,7 @@ body.dark .theme-skeleton-thumb {
   transform: translateX(-50%);
   border-width: 8px;
   border-style: solid;
-  border-color: transparent transparent #18181b transparent;
-}
-
-/* Dark mode tooltip colors */
-.dark .tooltip-content {
-  background-color: #f4f4f5;
-  color: #18181b;
-  border: 1px solid #d4d4d8;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
-}
-
-.dark .tooltip-content.tooltip-above::after {
-  border-color: #f4f4f5 transparent transparent transparent;
-}
-
-.dark .tooltip-content.tooltip-below::after {
-  border-color: transparent transparent #f4f4f5 transparent;
+  border-color: transparent transparent var(--foreground) transparent;
 }
 
 /*
@@ -395,20 +387,25 @@ body.dark .theme-skeleton-thumb {
 }
 
 /*
- * Markdown viewer (blog) element styling. Scoped to .markdown-body so it does
- * not override utility classes used inside other .prose containers.
+ * Links in prose look like .text-link instead of prose's permanent underline.
+ * Unlayered to beat the typography plugin; the :where() leaves `not-prose`
+ * chrome (buttons, tags) alone.
  */
-
-/* Links keep the site's hover style instead of prose's permanent underline */
-.markdown-body a {
+.prose a:not(:where(.not-prose, .not-prose *)) {
   text-decoration: none;
+  text-underline-offset: 4px;
   font-weight: inherit;
 }
 
-.markdown-body a:hover {
+.prose a:not(:where(.not-prose, .not-prose *)):hover {
   color: var(--secondary);
   text-decoration: underline;
 }
+
+/*
+ * Markdown viewer (blog) element styling. Scoped to .markdown-body so it does
+ * not override utility classes used inside other .prose containers.
+ */
 
 /* Headings: neutral (via --tw-prose-headings) with a consistent size scale */
 .markdown-body h1,
@@ -501,22 +498,16 @@ body.dark .theme-skeleton-thumb {
   .prose tr {
     display: block;
     margin-bottom: 1.5em;
-    border: 1px solid var(--gray-300);
+    border: 1px solid var(--border-strong);
     border-radius: 8px;
     padding: 1em;
     background-color: transparent;
-  }
-  .dark .prose tr {
-    border-color: var(--gray-600);
   }
   .prose td {
     display: block;
     padding: 0.75em 0;
     border: none;
-    border-bottom: 1px solid var(--gray-200);
-  }
-  .dark .prose td {
-    border-bottom-color: var(--gray-700);
+    border-bottom: 1px solid var(--border);
   }
   .prose td:last-child {
     border-bottom: none;

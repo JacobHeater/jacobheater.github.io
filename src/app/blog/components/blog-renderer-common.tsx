@@ -1,11 +1,11 @@
 import { FormattedDate } from '@/app/components/formatted-date';
 import { MarkdownViewer } from '@/app/components/markdown/markdown-viewer';
 import { BlogEntry } from '../models/blog-entry';
-import Link from 'next/link';
 import { DividerBar } from '@/app/components/divider-bar';
 import { ChevronLeft } from '@mui/icons-material';
 import { Badge } from '@/app/components/badge';
-import { buttonClasses } from '@/app/components/button';
+import { ButtonLink } from '@/app/components/button';
+import { PageTitle } from '@/app/components/typography';
 
 interface BlogRendererCommonProps {
   /** Anchor for the article, used by the sticky bar on series pages. */
@@ -22,8 +22,6 @@ interface BlogRendererCommonProps {
   actions?: React.ReactNode;
   content: string;
 }
-
-const seriesButtonClass = buttonClasses({ variant: 'secondary', size: 'sm' });
 
 /**
  * Renders a blog article (title, meta, description, markdown body) as a single
@@ -63,38 +61,38 @@ export function BlogRendererCommon({
         )}
         {backArrow && (
           <div className="not-prose py-8 flex items-center">
-            <Link
+            <ButtonLink
               href="/blog"
-              className="group -ml-1 flex items-center gap-0.5 text-sm font-medium text-muted hover:text-foreground transition-colors duration-150">
-              <ChevronLeft fontSize="small" />
-              <span>Back</span>
-            </Link>
+              variant="quiet"
+              className="-ml-1.5 !gap-0.5 pl-1 pr-2">
+              <ChevronLeft fontSize="small" aria-hidden="true" />
+              Back
+            </ButtonLink>
           </div>
         )}
-        <div className="not-prose text-4xl font-bold tracking-tight mb-4 flex flex-row items-center text-foreground">
-          <TitleHeading>{blog.title}</TitleHeading>
+        <div className="not-prose mb-4 flex flex-row items-center">
+          <PageTitle as={TitleHeading}>{blog.title}</PageTitle>
           {isSeries && (
             <>
-              <Badge className="ml-4 shrink-0 tracking-normal">Series</Badge>
+              <Badge className="ml-4 shrink-0">Series</Badge>
               {seriesButtonVisible && (
-                <Link
+                <ButtonLink
                   prefetch={true}
                   href={`/blog/series/${blogPath}`}
-                  className={`!hidden md:!inline-flex ml-3 tracking-normal ${seriesButtonClass}`}>
+                  className="!hidden md:!inline-flex ml-3">
                   Read the Series
-                </Link>
+                </ButtonLink>
               )}
             </>
           )}
         </div>
         {seriesButtonVisible && (
           <div className="not-prose block md:hidden w-full my-8">
-            <Link
+            <ButtonLink
               prefetch={true}
-              href={`/blog/series/${blogPath}`}
-              className={seriesButtonClass}>
+              href={`/blog/series/${blogPath}`}>
               Read the Series
-            </Link>
+            </ButtonLink>
           </div>
         )}
         <div className="not-prose mb-6 flex flex-col gap-1 text-sm text-muted tabular-nums sm:flex-row sm:items-center sm:gap-4">

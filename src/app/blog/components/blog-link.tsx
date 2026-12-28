@@ -1,8 +1,6 @@
-import Link from 'next/link';
+import { BadgeLink } from '@/app/components/badge';
+import { TextLink } from '@/app/components/text-link';
 import { BlogEntry } from '../models/blog-entry';
-
-// Note: colors/underline live on an inner <span> so they are not overridden by
-// prose link styles when these render inside a .prose container.
 
 export function BlogLink({
   blog,
@@ -12,23 +10,13 @@ export function BlogLink({
   className?: string;
 }) {
   return (
-    <Link href={`/blog${blog.path}`} className={`group ${className ?? ''}`}>
-      <span className="text-primary underline-offset-4 group-hover:underline">
-        {blog.title}
-      </span>
-    </Link>
+    <TextLink href={`/blog${blog.path}`} className={className}>
+      {blog.title}
+    </TextLink>
   );
 }
 
-/** A tag rendered as a quiet outlined pill linking to the tag search page. */
+/** A tag, linking to the tag search page. */
 export function BlogTagLink({ tag }: { tag: string }) {
-  return (
-    <Link
-      href={`/blog/tag/${tag}`}
-      className="group not-prose inline-flex items-center rounded-full border border-border px-2.5 py-0.5 hover:border-primary hover:bg-primary-soft transition-colors duration-150">
-      <span className="text-xs font-medium text-muted group-hover:text-primary transition-colors duration-150">
-        {tag}
-      </span>
-    </Link>
-  );
+  return <BadgeLink href={`/blog/tag/${tag}`}>{tag}</BadgeLink>;
 }

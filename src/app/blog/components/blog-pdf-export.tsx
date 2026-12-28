@@ -5,6 +5,7 @@ import CheckIcon from '@mui/icons-material/Check';
 import CloseIcon from '@mui/icons-material/Close';
 import PictureAsPdfOutlinedIcon from '@mui/icons-material/PictureAsPdfOutlined';
 import { Button } from '@/app/components/button';
+import { Card } from '@/app/components/card';
 import { BlogPdfEntry, blogPdfDataUrl, PdfNode } from '../models/blog-pdf';
 
 interface BlogPdfExportProps {
@@ -83,9 +84,7 @@ export function BlogPdfExport({
 
   const button = (
     <Button
-      variant="secondary"
-      size="sm"
-      className={`aria-disabled:opacity-50 ${variant === 'button' ? `no-print ${className ?? ''}` : ''}`}
+      className={variant === 'button' ? `no-print ${className ?? ''}` : undefined}
       aria-disabled={status === 'working'}
       onClick={exportPdf}>
       {status === 'success' ? (
@@ -112,9 +111,10 @@ export function BlogPdfExport({
   }
 
   return (
-    <section
+    <Card
+      as="section"
       aria-label="Export to PDF"
-      className={`no-print flex flex-col gap-3 rounded-xl border border-border p-5 sm:flex-row sm:items-center sm:justify-between ${className ?? ''}`}>
+      className={`no-print flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between ${className ?? ''}`}>
       <div>
         <h2 className="font-semibold text-foreground">Export to PDF</h2>
         <p className="text-sm text-muted">
@@ -124,6 +124,6 @@ export function BlogPdfExport({
         </p>
       </div>
       <div className="shrink-0">{button}</div>
-    </section>
+    </Card>
   );
 }
