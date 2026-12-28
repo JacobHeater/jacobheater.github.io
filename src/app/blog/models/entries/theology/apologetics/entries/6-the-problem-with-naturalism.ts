@@ -8,7 +8,7 @@ export const theProblemWithNaturalismEntry: BlogEntry = {
   contentPath:
     '/blog/content/theology/apologetics/the-problem-with-naturalism/content.md',
   description: 'Why naturalism is not the neutral position',
-  seoTitle: 'The Problem with Naturalism — Christian Apologetics Rebuttal',
+  seoTitle: 'The Problem with Naturalism - Christian Apologetics Rebuttal',
   seoDescription:
     'A Christian apologetics critique of naturalism: the method versus the belief, circular reasoning, and why naturalism is not the neutral default.',
   keywords: [

@@ -24,7 +24,7 @@ What drives direct experience in language formation? It is well established that
 
 When we encounter something for the first time, we are interacting with it through one or more of these sensory <abbr title="Modes or channels through which something is experienced">modalities</abbr>. Our consciousness is the filter for this sensory experience. A thought forms. Perhaps the first thing we experience is wonder, or awe, or maybe something entirely different. At some point in the course of events we attempt to name this <abbr title="A fact or event that is observed to exist or happen">phenomenon</abbr>. A new word is born.
 
-To be clear, I am not claiming that the mind is a blank slate. It may well be that the capacity for language is built into us, and as a Christian I believe that it is. However, being able to form words is not the same thing as having words, and whatever structure we are born with, the content still has to come from somewhere. For a primitive word, that somewhere is an encounter.
+To be clear, I am not claiming that the mind is a blank slate. It may well be that the capacity for language is built into us, and as a Christian I believe that it is. However, being able to form words is not the same thing as having words, and whatever structure we are born with, the content still has to come from somewhere. I will call a word primitive when it names something that we met directly, as "bird" and "sky" do, and was not built out of other words. I am not making a claim about what humanity's earliest languages were like. For a primitive word, that somewhere is an encounter.
 
 ## Naming Comes Before Understanding
 

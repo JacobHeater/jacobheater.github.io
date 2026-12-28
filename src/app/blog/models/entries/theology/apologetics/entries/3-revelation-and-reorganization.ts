@@ -7,7 +7,7 @@ export const revelationAndReorganizationEntry: BlogEntry = {
   lastUpdatedDate: { year: 2026, month: 12, day: 27 },
   contentPath:
     '/blog/content/theology/apologetics/revelation-and-reorganization/content.md',
-  description: 'A Framework for Knowledge Acquisition',
+  description: 'A framework for knowledge acquisition',
   path: '/theology/apologetics/revelation-and-reorganization',
   seoTitle: 'Revelation and Reorganization - A Framework for Knowledge',
   seoDescription:

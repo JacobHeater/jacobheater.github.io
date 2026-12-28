@@ -1,4 +1,4 @@
-One of the myths on my list is that science and belief in God are incompatible. It has been repeated so often that many people treat it as self-evident. It is false, and the framework from the first half of this series demonstrates why.
+The last post ended with the Creator entering the world that he made, the same world that science studies. That makes this a good place to take up one of the myths on my list, which is that science and belief in God are incompatible. It has been repeated so often that many people treat it as self-evident. It is false, and the framework from the first half of this series demonstrates why.
 
 ## Where the Myth Comes From
 

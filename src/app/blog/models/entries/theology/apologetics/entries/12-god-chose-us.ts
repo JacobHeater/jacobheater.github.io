@@ -11,7 +11,7 @@ export const godChoseUsEntry: BlogEntry = {
   path: '/theology/apologetics/god-chose-us',
   seoTitle: 'God Chose Us - The Life, Death, and Resurrection of Christ',
   seoDescription:
-    'The conclusion of the apologetics series: God chose us to receive His revelation, shown in the life, death, and resurrection of Christ.',
+    'The conclusion of the apologetics series: God chose us to receive his revelation, shown in the life, death, and resurrection of Christ.',
   tags: [
     'theology',
     'faith',

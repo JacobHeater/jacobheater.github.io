@@ -32,7 +32,7 @@ export const apologeticsEntry: BlogEntry = {
   lastUpdatedDate: { year: 2026, month: 12, day: 27 },
   title: 'Apologetics',
   description: 'My approach to defending the Christian faith.',
-  seoTitle: 'Christian Apologetics — Defense of Faith with Reason',
+  seoTitle: 'Christian Apologetics - Defense of Faith with Reason',
   seoDescription:
     'A series of Christian apologetics essays defending faith through logic, revelation, and thoughtful critique of naturalism.',
   keywords: [

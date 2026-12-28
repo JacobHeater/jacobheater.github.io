@@ -53,6 +53,9 @@ happened, which is the very thing that the religious get accused of.
 
 ## The Apologetic
 
+If you would like the condensed argument before you commit to twelve posts,
+start with the [TL;DR](/blog/theology/apologetics/tldr). It covers the whole case in a few minutes.
+
 I encourage you to read through the series on apologetics. I will walk you through
 why God making himself known is the more parsimonious explanation
 for how we came to know about him at all. We'll engage with the claim that

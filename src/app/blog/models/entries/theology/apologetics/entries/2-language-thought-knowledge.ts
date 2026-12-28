@@ -10,7 +10,7 @@ export const howDoWeKnowWhatWeKnowEntry: BlogEntry = {
   path: '/theology/apologetics/language-thought-knowledge',
   seoTitle: 'Language and Thought as the Foundation of Knowledge',
   seoDescription:
-    'How do we know what we know? How language forms the basis of thought, and why all vocabulary is grounded in sensory experience.',
+    'How do we know what we know? How language forms the basis of thought, and why our most basic vocabulary is grounded in sensory experience.',
   tags: [
     'theology',
     'faith',
