@@ -1,6 +1,7 @@
 import { Metadata } from 'next';
 import { HtmlTitle } from './components/html-title';
 import Image from 'next/image';
+import Link from 'next/link';
 import ArrowForwardRoundedIcon from '@mui/icons-material/ArrowForwardRounded';
 import { ButtonLink } from './components/button';
 import { resume } from './about/resume/data/resume/resume';
@@ -8,7 +9,7 @@ import { resume } from './about/resume/data/resume/resume';
 export const metadata: Metadata = {
   title: 'Jacob Heater - Principal Software Engineer',
   description:
-    'Principal Software Engineer with 13+ years of experience in full-stack development, system architecture, and team leadership. Expert in TypeScript, React, Next.js, Node.js, C#/.NET, Python, AWS, GCP, and Kubernetes.',
+    'Principal Software Engineer with 13+ years of experience in full-stack development, system architecture, and team leadership. Expert in TypeScript, React, Next.js, Node.js, C#/.NET, Python, AWS, GCP, and Kubernetes. Believer in Jesus Christ who writes on Christian theology and apologetics.',
   keywords: [
     'Jacob Heater',
     'Principal Software Engineer',
@@ -29,6 +30,9 @@ export const metadata: Metadata = {
     'System Design',
     'Washington DC Metro Area',
     'Remote Work',
+    'Christian',
+    'Christian Apologetics',
+    'Theology',
   ],
   openGraph: {
     title: 'Jacob Heater - Principal Software Engineer',
@@ -68,6 +72,9 @@ export default function Home() {
         <p className="mt-3 max-w-xl mx-auto text-lg text-muted sm:mt-4 sm:text-xl">
           Passionate, Driven, Results-Oriented Principal Software Engineer
         </p>
+        <p className="mt-2 text-base text-muted sm:text-lg">
+          Believer in Jesus Christ
+        </p>
       </div>
 
       <div className="flex justify-center items-center mb-12">
@@ -88,6 +95,23 @@ export default function Home() {
           team leadership. With over a decade of industry experience across
           cybersecurity, healthcare, geospatial, legal tech, and government sectors, I bring technical
           expertise and leadership skills to every project.
+        </p>
+
+        <p>
+          I&apos;m a Christian, and my faith in Jesus Christ is pivotal to who
+          I am and how I live. I write about my faith, and{' '}
+          <Link
+            href="/blog/theology/apologetics"
+            className="text-[var(--primary)] hover:text-[var(--secondary)]">
+            my defense of it
+          </Link>
+          , on{' '}
+          <Link
+            href="/blog"
+            className="text-[var(--primary)] hover:text-[var(--secondary)]">
+            my blog
+          </Link>
+          . I invite you to read it.
         </p>
 
         <h2 className="text-2xl font-bold mt-8 mb-4">Technical Expertise</h2>
