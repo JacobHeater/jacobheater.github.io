@@ -1,6 +1,12 @@
 Up to this point I have leaned on the Bible very little, and only as a record of how one people spoke about their God. The framework of revelation and reorganization is built on observation, and the argument that the idea of a <abbr title="Existing apart from and not subject to the limitations of the material universe">transcendent</abbr> God is best explained as something revealed to us does not depend on quoting a single verse.
 
-From here on I am going to quote a great many verses, so I should say what I think that accomplishes. I am not using the Bible to prove that God exists. What a text claims, how that claim should be interpreted, and whether the testimony is reliable are three different questions, and for the most part these posts deal with the first. If God made himself known, then we should expect to find a certain kind of record, in which people report encounters that they did not arrange and could not control, and I want to show you that this is the record we have. In the language of an earlier post, these texts are snapshots. They preserve what their authors said they saw and heard.
+From here on I am going to quote a great many verses, so I should say what I think that accomplishes. I am not using the Bible to prove that God exists. What a text claims, how that claim should be interpreted, and whether the testimony is reliable are three different questions, and for the most part these posts deal with the first. That does not mean that the texts count for nothing as evidence. There are three different things that they contribute, and I don't want them confused with each other.
+
+The first is that they are documents. I said early on that writing is a snapshot of what was in someone's mind, and these are snapshots of what their authors said that they saw and heard. Whatever else is true of them, they are real evidence of what a people claimed to have encountered.
+
+The second is that what they describe fits the way that we come to know anything. If God made himself known, then we should expect to find a certain kind of record, in which someone acts, someone perceives it, and language preserves it, in encounters that the people did not arrange and could not control. I want to show you that this is the record we have. I worked that pattern out from birds and inventions before I quoted a verse, and the fit is part of why I judge revelation to be the better explanation. To be clear, a fit of that kind cannot authenticate the testimony, since an account can describe an ordinary-looking encounter and still be false.
+
+The third is corroboration from outside the texts, and it varies a great deal. For some of the people and events there is a good deal of it, and for others there is little or none. It is strongest where the record ends, with Christ, and I'll come to it there.
 
 ## Two Possibilities
 
@@ -20,7 +26,7 @@ Neither case diminishes the revelatory nature of God. But they describe very dif
 
 The Genesis account establishes from the very beginning that God dwelt with humans and communicated with them directly.
 
-_'And the Lord God planted a garden in Eden, in the east, and there he put the man whom he had formed. The Lord God took the man and put him in the garden of Eden to work it and keep it. And the Lord God commanded the man, saying, "You may surely eat of every tree of the garden, but of the tree of the knowledge of good and evil you shall not eat, for in the day that you eat of it you shall surely die."'_
+_'And the Lord God planted a garden in Eden, in the east, and there he put the man whom he had formed. ... The Lord God took the man and put him in the garden of Eden to work it and keep it. And the Lord God commanded the man, saying, "You may surely eat of every tree of the garden, but of the tree of the knowledge of good and evil you shall not eat, for in the day that you eat of it you shall surely die."'_
 
 _Genesis 2:8, 15-17 ESV_
 
@@ -126,7 +132,7 @@ _'And as the sound of the trumpet grew louder and louder, Moses spoke, and God a
 
 _Exodus 19:19 ESV_
 
-_'And behold, a voice from heaven said, "This is my beloved Son, with whom I am well pleased."'_
+_'... and behold, a voice from heaven said, "This is my beloved Son, with whom I am well pleased."'_
 
 _Matthew 3:17 ESV_
 

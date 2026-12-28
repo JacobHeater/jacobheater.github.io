@@ -60,7 +60,7 @@ I bring it up here because of how well it fits everything else that I have argue
 
 That is why this post has the title it does. We did not discover God through our own ingenuity, and I have spent most of this series arguing that nobody has shown that we could. He chose to create us, to make us in his image, and to make himself known. When our sin put us out of reach of him, he chose to come to us.
 
-_'But God shows his love for us in that while we were still sinners, Christ died for us.'_
+_'... but God shows his love for us in that while we were still sinners, Christ died for us.'_
 
 _Romans 5:8 ESV_
 
@@ -82,6 +82,10 @@ As I argued in the post on the Logos, a God executed as a criminal on behalf of 
 
 On the third day, Jesus rose from the dead. This is the claim on which Christianity depends, and it is a claim about history. The apostles preached that a man who had been crucified under Pontius Pilate was alive, and the Gospels record that they saw him, touched him, and ate with him. Paul lists witnesses in 1 Corinthians 15, including more than five hundred at one time, and says that most of those were still alive when he wrote. By the testimony of the early church, a number of the apostles suffered and died for saying so.
 
+It helps to separate what history can corroborate here from what it cannot. That Jesus lived and was executed under Pontius Pilate is about as well attested as anything about a private person of that period. The Roman historian Tacitus mentions the execution, the Jewish historian Josephus mentions him, and very few historians of any persuasion doubt it. None of that authenticates a miracle. What those sources corroborate is a man, an execution, and a movement that very soon afterward worshiped him. The resurrection itself rests on the testimony of the people who said that they saw him, and you have to weigh that testimony as you would any other. Of course, nobody alive observed any of this, and the same is true of everything else in ancient history. We know the past through documents and inference, and it would be a strange standard that accepted that for Caesar and refused it here.
+
+The Christian case for who he was is cumulative. It is the claims that he made, the works that are reported of him, his crucifixion, and his bodily resurrection taken together, at the end of a record of disclosure that runs from Genesis through the prophets.
+
 The resurrection is not something that this framework can prove. It is, however, consistent with it. If the one who died on the cross is the Logos through whom nature was made, then death, which is nature's most absolute boundary, is his to command.
 
 ## The Love of God
@@ -98,7 +102,7 @@ James writes that even the demons believe that God is one (James 2:19), and it d
 
 The Bible is plain about the response.
 
-_'If you confess with your mouth that Jesus is Lord and believe in your heart that God raised him from the dead, you will be saved.'_
+_'... if you confess with your mouth that Jesus is Lord and believe in your heart that God raised him from the dead, you will be saved.'_
 
 _Romans 10:9 ESV_
 

@@ -54,7 +54,7 @@ This matches the two kinds of revelation in the last two posts. God designed us 
 
 ## Made for Relationship
 
-_'And the Lord God planted a garden in Eden, in the east, and there he put the man whom he had formed. The Lord God took the man and put him in the garden of Eden to work it and keep it.'_
+_'And the Lord God planted a garden in Eden, in the east, and there he put the man whom he had formed. ... The Lord God took the man and put him in the garden of Eden to work it and keep it.'_
 
 _Genesis 2:8, 15 ESV_
 

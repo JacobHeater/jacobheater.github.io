@@ -36,11 +36,11 @@ The Logos matters to the framework of revelation and reorganization because of s
 
 As I argued there, the thinking that we do when we plan and invent is internal speech. And we have the ability to reorganize the natural properties and behaviors of the universe to our advantage, which always begins as a thought. While our reorganization is constrained to the limits of the natural universe, what's important is that God is a God who speaks. We are made in God's image, and that means that our ability to intelligibly create new things from nature is an extension of God's likeness, even though our creations are not transcendent.
 
-## Speaking Things into Existence from Nothing
+## Speaking Things into Existence
 
 In the Genesis account, God creates by speaking.
 
-_'And God said, "Let there be light," and there was light. And God said, "Let there be an expanse in the midst of the waters, and let it separate the waters from the waters." And God said, "Let the waters under the heavens be gathered together into one place, and let the dry land appear." And it was so. And God said, "Let the earth sprout vegetation, plants yielding seed, and fruit trees bearing fruit in which is their seed, each according to its kind, on the earth." And it was so. And God said, "Let there be lights in the expanse of the heavens to separate the day from the night. And let them be for signs and for seasons, and for days and years, and let them be lights in the expanse of the heavens to give light upon the earth." And it was so. And God said, "Let the waters swarm with swarms of living creatures, and let birds fly above the earth across the expanse of the heavens." And God said, "Let the earth bring forth living creatures according to their kinds—livestock and creeping things and beasts of the earth according to their kinds." And it was so. Then God said, "Let us make man in our image, after our likeness. And let them have dominion over the fish of the sea and over the birds of the heavens and over the livestock and over all the earth and over every creeping thing that creeps on the earth."'_
+_'And God said, "Let there be light," and there was light. ... And God said, "Let there be an expanse in the midst of the waters, and let it separate the waters from the waters." ... And God said, "Let the waters under the heavens be gathered together into one place, and let the dry land appear." And it was so. ... And God said, "Let the earth sprout vegetation, plants yielding seed, and fruit trees bearing fruit in which is their seed, each according to its kind, on the earth." And it was so. ... And God said, "Let there be lights in the expanse of the heavens to separate the day from the night. And let them be for signs and for seasons, and for days and years, and let them be lights in the expanse of the heavens to give light upon the earth." And it was so. ... And God said, "Let the waters swarm with swarms of living creatures, and let birds fly above the earth across the expanse of the heavens." ... And God said, "Let the earth bring forth living creatures according to their kinds—livestock and creeping things and beasts of the earth according to their kinds." And it was so. ... Then God said, "Let us make man in our image, after our likeness. And let them have dominion over the fish of the sea and over the birds of the heavens and over the livestock and over all the earth and over every creeping thing that creeps on the earth."'_
 
 _Genesis 1:3, 6, 9, 11, 14-15, 20, 24, 26 ESV_
 
@@ -70,9 +70,9 @@ The same goes for the technical doctrine of creation <abbr title="Latin for 'out
 
 I owe the same standard to the Egyptian accounts that I mentioned earlier. Waters at the beginning cannot by themselves tell us what a creator is or is not limited by, in their texts or in mine. What separates the accounts is everything else that they say about him.
 
-## Speaking Things into Existence from Something
+## Making Things from What Exists
 
-Through the concept of revelation and reorganization, we can see that God's ability to speak something into existence from nothing is unique to our transcendent creator. However, we also see that God grants humans the ability to leverage the properties and behaviors of nature to our advantage.
+Through the concept of revelation and reorganization, we can see that bringing something into existence from nothing, as the Christian doctrine of creation holds that God did, is unique to our transcendent creator. However, we also see that God grants humans the ability to leverage the properties and behaviors of nature to our advantage.
 
 _'And God blessed them. And God said to them, "Be fruitful and multiply and fill the earth and subdue it, and have dominion over the fish of the sea and over the birds of the heavens and over every living thing that moves on the earth."'_
 
@@ -191,6 +191,8 @@ I began this series with language, with the observation that thought and speech 
 _'No one has ever seen God; God the only Son, who is at the Father's side, he has made him known.'_
 
 _John 1:18 ESV_
+
+A comparison is worth making here, with the caution that I am no authority on the text. In the eleventh chapter of the Bhagavad Gita, Arjuna asks to see Krishna's divine form, and Krishna tells him that he cannot see it with his own eyes and gives him divine sight for the purpose. To be fair, most of the Gita is an ordinary conversation between the two of them, and the Bible has extraordinary visions of its own, so I don't want to make too much of the contrast. In that scene, though, the disclosure requires that the recipient be given a capacity that he does not ordinarily have. In the Gospels it goes the other way. The Creator takes on human nature, and he can be seen with ordinary eyes, heard with ordinary ears, and touched. Recognizing who he was is another matter. Plenty of people saw him and did not believe, and the New Testament itself says that this recognition is given by God. The man himself was as available to the senses as any other man.
 
 Earlier I argued that when humans invent gods, we amplify. We take a man and turn him up until he is stronger, wiser, and harder to kill. The <abbr title="God taking on human flesh in the person of Jesus Christ">incarnation</abbr> runs in the opposite direction. The Creator takes on hunger and fatigue, and he ends up on a Roman cross. Paul admitted that this was a stumbling block to Jews and folly to Gentiles (1 Corinthians 1:23). It was not what anyone was hoping for in a god.
 

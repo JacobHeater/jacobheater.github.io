@@ -56,13 +56,15 @@ Carl Sagan popularized the saying that extraordinary claims require extraordinar
 
 If God is a revelation, the next question is how he revealed himself. The Bible records him doing so in ways that people perceived with their senses. He was heard walking in the Garden, and his voice came from the burning bush, from the whirlwind, and from heaven. It also records him speaking through dreams, visions, and a still small voice. In none of these accounts is the human being in control of the encounter.
 
+These accounts are testimony, and I weigh them as testimony. They are documents of what people said that they encountered. What they describe fits the way that we come to know anything. Parts of the story, above all the life and execution of Jesus, are corroborated from outside the Bible. None of that proves a miracle, and the fit alone cannot authenticate the testimony, but together they are the evidence that the revelation account has to offer.
+
 More to the point, he speaks. The people in these accounts do not work out who made the world by watching a storm. They are told, by someone who identifies himself and says that he made it. When God answers Job out of the whirlwind, the storm is only where the conversation takes place, and what Job learns about the foundation of the earth he learns from what is said to him.
 
 The Bible also explains why we can perceive him at all. We are made in his image, built to receive a revelation that we did not manufacture. A finite creature does not have to contain an infinite God in order to receive something true from him, which is also why our words for him always fall short.
 
 ## The Logos
 
-John's Gospel calls Christ the Logos, the Word through whom all things were made. God speaks things into existence from nothing, whereas we, bearing his likeness, speak things into existence from something. Our creativity reflects his and is different in kind, which accounts for the fact that we can rearrange nature endlessly and not once have we exceeded it.
+John's Gospel calls Christ the Logos, the Word through whom all things were made. God speaks and things come to be, and Christian teaching, drawing on the whole of Scripture, is that he made them from nothing, whereas we, bearing his likeness, make things from something. Our creativity reflects his and is different in kind, which accounts for the fact that we can rearrange nature endlessly and not once have we exceeded it.
 
 It would also account for the fact that the universe is intelligible, and that reason and revelation agree. If both come from the same source, they should.
 
