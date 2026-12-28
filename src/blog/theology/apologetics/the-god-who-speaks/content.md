@@ -1,6 +1,6 @@
 Up to this point I have leaned on the Bible very little, and only as a record of how one people spoke about their God. The framework of revelation and reorganization is built on observation, and the argument that the idea of a <abbr title="Existing apart from and not subject to the limitations of the material universe">transcendent</abbr> God is best explained as something revealed to us does not depend on quoting a single verse.
 
-From here on I am going to quote a great many verses, so I should say what I think that accomplishes. I am not using the Bible to prove that God exists. If God made himself known, then we should expect to find a certain kind of record, in which people report encounters that they did not arrange and could not control, and I want to show you that this is the record we have. In the language of an earlier post, these texts are snapshots. They preserve what their authors said they saw and heard.
+From here on I am going to quote a great many verses, so I should say what I think that accomplishes. I am not using the Bible to prove that God exists. What a text claims, how that claim should be interpreted, and whether the testimony is reliable are three different questions, and for the most part these posts deal with the first. If God made himself known, then we should expect to find a certain kind of record, in which people report encounters that they did not arrange and could not control, and I want to show you that this is the record we have. In the language of an earlier post, these texts are snapshots. They preserve what their authors said they saw and heard.
 
 ## Two Possibilities
 
@@ -102,7 +102,7 @@ _a primitive root; properly, to eye or (generally) to heed, i.e. pay attention; 
 
 **Strong's #5591:** _ca'ar_ (pronounced sah'-ar)
 
-_or (feminine) ctarah {seh-aw-raw'}; from 5590; a hurricane:--storm(-y), tempest, whirlwind._
+_or (feminine) ce'arah {seh-aw-raw'}; from 5590; a hurricane:--storm(-y), tempest, whirlwind._
 
 "Said" is again [H559](https://www.studylight.org/lexicons/eng/hebrew/559.html) (_'amar_).
 
@@ -164,6 +164,45 @@ _a primary verb; to hear (in various senses):--give (in the) audience (of), come
 
 All these verses share a common denominator of an audible voice. In some passages it is compared <abbr title="In a figurative rather than literal sense; using comparisons to describe something">metaphorically</abbr> to a thundering sound, but in most of these accounts the audience understands it as words. This indicates that God's voice was audible to our auditory senses.
 
+## He Says Who He Is
+
+There is something in these accounts that matters more than the fact that people heard a sound. Two posts ago I described a community that watches lightning kill a wicked man and concludes that a god did it. Those people are observers attributing agency to a phenomenon. They supply the agent, and the storm itself tells them nothing. I argued that an inference of that kind reaches only as far as the storm does, and that it says nothing about who made the world that the storm happens in.
+
+The Biblical accounts describe a different kind of event. In them someone addresses a person and tells him things. Go back to the bush. Once he has Moses' attention, the speaker identifies himself.
+
+_'And he said, "I am the God of your father, the God of Abraham, the God of Isaac, and the God of Jacob." And Moses hid his face, for he was afraid to look at God.'_
+
+_Exodus 3:6 ESV_
+
+Moses then asks what he should say when the people want to know this God's name.
+
+_'God said to Moses, "I AM WHO I AM." And he said, "Say this to the people of Israel: 'I AM has sent me to you.'"'_
+
+_Exodus 3:14 ESV_
+
+The bush got Moses' attention, and everything that he learned about who was speaking, what he intended, and what he was to be called, he learned from what was said to him.
+
+The same is true of the claim that matters most to my argument, which is authorship. At Sinai, in the commandments that the text presents as spoken by God in the hearing of the whole people, the reason given for the Sabbath is this.
+
+_'For in six days the Lord made the heavens and the earth, the sea, and all that is in them, and rested on the seventh day. Therefore the Lord blessed the Sabbath day and made it holy.'_
+
+_Exodus 20:11 ESV_
+
+Through the prophet Isaiah it is put in the first person.
+
+_'Thus says the Lord, your Redeemer, who formed you from the womb: "I am the Lord, who made all things, who alone stretched out the heavens, who spread out the earth by myself,'_
+
+_Isaiah 44:24 ESV_
+
+The clearest case is one that I have already quoted. When God answers Job out of the whirlwind, this is how he continues.
+
+_'"Where were you when I laid the foundation of the earth? Tell me, if you have understanding.'_
+
+_Job 38:4 ESV_
+
+That is a storm, and it is worth setting it beside the other one. In my thunderstorm, the storm was the entire experience, and the people who watched it supplied everything else. In Job, the storm is only the setting. What Job learns about the foundation of the earth, he learns because someone tells him. Authorship is communicated in these accounts, and nobody extrapolates it from a spectacle.
+
+To be clear, this demonstrates what the Biblical testimony claims, which is that this people's knowledge of God as the maker of everything was told to them. Whether that testimony is reliable is a separate question, and quoting it does not settle it. Historians argue about when these texts were written, and most of them date this part of Isaiah to the exile in Babylon. What I am pointing to is the kind of claim that is being made.
 
 ## Which God Is This?
 

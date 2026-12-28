@@ -4,7 +4,7 @@ At the beginning of this series I listed seven myths that are commonly perpetuat
 
 ### God is a social construct.
 
-A social construct is something that people built. Throughout this series I have asked what God was built from, and I have not received an answer that survives inspection. Everything that humans demonstrably construct, from machines to mathematics to mythological gods, can be traced to revealed properties of the natural world. The transcendent Creator cannot be traced that way by anyone who has tried, and the usual attempts start with the finished concept already in hand. Until evidence emerges that humans are capable of acquiring knowledge by other means, or of constructing novel creations by another means, the claims in this series remain grounded in reality, and revelation remains the better explanation. Anyone who claims that God is a social construct is making a claim that he needs to substantiate.
+A social construct is something that people built. Throughout this series I have asked where the information in the word "God" came from, and I have not received an answer that survives inspection. Everything that humans demonstrably construct, from machines to mathematics to mythological gods, can be traced to revealed properties of the natural world. I granted that people can and do construct gods, and that a storm and a guilty man are enough to get one started. What nobody has shown is the rest, which is how a god of the storm comes by unlimited attributes, how those attributes gather on a single being, and above all how the ruler of some part of the world becomes the author of all of it. The accounts that claim to show it start with the finished concept already in hand. Until evidence emerges that humans are capable of acquiring knowledge by other means, or of constructing novel creations by another means, the claims in this series remain grounded in reality, and revelation remains the better explanation. Anyone who claims that God is a social construct is making a claim that he needs to substantiate.
 
 ### God is a God of the gaps.
 
@@ -16,11 +16,11 @@ Whatever you make of my conclusions, they were reached by observation, classific
 
 ### Belief in God is for the poorly educated and ignorant.
 
-The Bible does advocate for a child-like faith. However, an education that values <abbr title="The view that knowledge comes from sensory experience and observation">empiricism</abbr>, reason, and logic can be harmonized with theology, and I hope that this series is some evidence of that. Empiricism, reason, and logic are the very principles that I have used to argue that humans have a limited capability to create novel things, particularly transcendent things. An honest exploration of the means of knowledge acquisition, coupled with a healthy dose of humility, leads to the conclusion that human knowledge by reorganization is limited to the confines of the natural order. It takes no ignorance to wonder what lies outside of it.
+The Bible does advocate for a child-like faith. However, an education that values <abbr title="The view that knowledge comes from sensory experience and observation">empiricism</abbr>, reason, and logic can be harmonized with theology, and I hope that this series is some evidence of that. Empiricism, reason, and logic are the very principles that I have used to argue that humans have a limited capability to create novel things, particularly transcendent things. An honest exploration of the means of knowledge acquisition, coupled with a healthy dose of humility, leads to the conclusion that human knowledge by reorganization has never been shown to exceed the confines of the natural order. It takes no ignorance to wonder what lies outside of it.
 
 ### Science and belief in God are incompatible.
 
-This series has used the principles of empiricism to argue that the idea of God is not a human construct. In fact, no human reorganization has yet falsified that claim. God being transcendent is not incompatible with a natural order that he created. In fact, through the principles of reorganization we can see that humans are a reflection of the character of God, though we have no means to create new things as a transcendent God does. Science works because nature is consistent and intelligible, and the Logos gives a reason for why it is.
+This series has used the principles of empiricism to argue that the idea of God has not been shown to be a human construct. In fact, nobody has yet produced the reorganization that would show it. God being transcendent is not incompatible with a natural order that he created. In fact, through the principles of reorganization we can see that humans are a reflection of the character of God, though we have no means to create new things as a transcendent God does. Science works because nature is consistent and intelligible, and the Logos gives a reason for why it is.
 
 ### Due to the plethora of religions, we cannot know precisely who God is.
 
@@ -36,9 +36,9 @@ When the evidence isn't there, don't merely trust the process. They'll point to 
 
 ## What the Argument Comes To
 
-Through the framework of revelation and reorganization, I have argued that the idea of God has not been shown to be a human construct, because nobody has demonstrated a means of producing the concept of a transcendent Creator from the properties and behaviors of nature. If humans could produce that concept themselves, we could do it again, and again, and again.
+This series has asked one question. What best explains how humanity acquired enough information to name a transcendent God, whom we admit that we cannot fully comprehend? Through the framework of revelation and reorganization, I have argued that the idea of God has not been shown to be a human construct, because nobody has demonstrated a means of producing the concept of a transcendent Creator from the properties and behaviors of nature. If humans could produce that concept themselves, I would expect us to be able to do it again, and nobody has.
 
-Our awareness of God is best explained by our interaction with him, and the Bible documents him interacting with us in ways that engage both our spirits and our senses. We did not merely assume his existence, or invent him to comfort ourselves in the presence of adversity or death.
+Our awareness of God is best explained by our interaction with him, and the Bible documents him interacting with us in ways that engage both our spirits and our senses. It records him telling us who he is, which is a different thing from our working it out. We did not merely assume his existence, or invent him to comfort ourselves in the presence of adversity or death.
 
 In the final analysis, it is no longer necessary that God be a God of the gaps. After all, the gaps that are now filled with empirical analysis have not dictated where the properties and behaviors of nature came from, only that we have observed them. To find the answer to where the natural order came from, we must humble ourselves to faith in a creator who has made himself known to us time and time again.
 
@@ -76,7 +76,7 @@ _'He himself bore our sins in his body on the tree, that we might die to sin and
 
 _1 Peter 2:24 ESV_
 
-As I said in the post on the Logos, no one who set out to design a religion would have its God executed as a criminal on behalf of the people who rebelled against him.
+As I argued in the post on the Logos, a God executed as a criminal on behalf of the people who rebelled against him does not look like the gods that we know how to make.
 
 ## The Resurrection
 

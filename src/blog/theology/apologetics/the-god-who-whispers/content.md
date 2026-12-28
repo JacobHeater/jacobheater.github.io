@@ -106,12 +106,14 @@ _'Father, glorify your name." Then a voice came from heaven: "I have glorified i
 
 _John 12:28-29 ESV_
 
-Everyone present heard something. Some heard thunder and others heard speech. The fact that some people in the audience could perceive the voice as a voice and some could not suggests that spiritual awareness is present in some and not in others.
+Everyone present heard something. Some heard thunder and others heard speech, which is the distinction that I drew earlier between an experience and the interpretation of it. Of course, the skeptic will side with the people who heard thunder, and the passage cannot settle that for him.
+
+On the Bible's own account, the fact that some people in the audience could perceive the voice as a voice and some could not suggests that spiritual awareness is present in some and not in others.
 
 ## The Dualistic Nature of Humans
 
 In these passages, God communicates with his creation through dreams, visions, and an inner voice, which is distinctly different from the booming voice that audiences are documented as having heard like thunder. This is consistent with the <abbr title="Having two parts or aspects; here, both physical and spiritual">dualistic</abbr> nature of humans and, more importantly, it shows a God who is not limited to the physical realm to communicate with humans, and who ultimately chooses how he communicates with us.
 
-Humans, being made in the image of God, are able to perceive God because God created us in his likeness. This doesn't mean that we are God, but we have a unique connection to our creator in that we bear his likeness. This is a spiritual connection. God chose humans to bear his likeness, and since God is transcendent, we bear the ability to perceive the transcendent. This follows from what I have argued, in that we have not been shown to be able to reorganize natural phenomena into God, and yet we have an awareness of him. God sometimes chooses to reveal himself to us through physical means, and many documented cases exist where he communicates with his creation through spiritual means.
+Humans, being made in the image of God, are able to perceive God because God created us in his likeness. This doesn't mean that we are God, but we have a unique connection to our creator in that we bear his likeness. This is a spiritual connection. God chose humans to bear his likeness, and since God is transcendent, we bear the ability to perceive the transcendent. This fits what I have argued, in that we have not been shown to be able to reorganize natural phenomena into God, and yet we have an awareness of him. God sometimes chooses to reveal himself to us through physical means, and many documented cases exist where he communicates with his creation through spiritual means.
 
-Why we can perceive him at all is a question that I have so far taken for granted, and it is the subject of the next post.
+Why we can perceive him at all is a question that I have only touched on, and it is the subject of the next post.

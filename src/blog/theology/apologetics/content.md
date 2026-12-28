@@ -60,8 +60,8 @@ heart of <abbr title="The problem-solving principle that recommends searching fo
 ## The Apologetic
 
 I encourage you to read through the series on apologetics. I will walk you through
-why God as the Creator of all reality is the most parsimonious, or simplest, explanation
-for why anything exists at all. We'll engage with the arguments and alleged claims that
+why God making himself known is the more parsimonious, or simpler, explanation
+for how we came to know about him at all. We'll engage with the arguments and alleged claims that
 theology is extraordinary and challenge that position by demonstrating that there is
 a simple path to defending belief in God both empirically and logically.
 The apologetic will lay out a simple empirical <abbr title="A system of methods used in a particular area of study or activity">methodology</abbr> to demonstrate how
@@ -73,7 +73,7 @@ To be clear, I am not offering a definitive proof of God, and I would be suspici
 of anyone who told you they had one. What I am offering is an explanation for how
 we came to know about him, along with an open invitation to produce a better one.
 At the end of this series, you will be able to answer the claim that God's existence
-is an extraordinary claim, and make the case that naturalism is the least
-parsimonious explanation for why anything exists at all.
+is an extraordinary claim, and make the case that naturalism has no right
+to be treated as the default.
 
 Thanks for reading!

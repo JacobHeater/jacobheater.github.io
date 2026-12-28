@@ -26,6 +26,21 @@ When we encounter something for the first time, we are interacting with it throu
 
 To be clear, I am not claiming that the mind is a blank slate. It may well be that the capacity for language is built into us, and as a Christian I believe that it is. However, being able to form words is not the same thing as having words, and whatever structure we are born with, the content still has to come from somewhere. For a primitive word, that somewhere is an encounter.
 
+## Naming Comes Before Understanding
+
+Notice what that sequence does not require. It does not require that we understand the thing that we have named. People named the sun long before anyone knew what it was made of or why it burns. They knew enough to recognize it, to point at it, and to talk to each other about it, and that was sufficient for a word. We have been studying it ever since, and we are still not finished.
+
+I want to separate the stages here, because I will lean on them for the rest of this series.
+
+1. **Awareness.** Through experience, we acquire enough information to recognize that something is there.
+2. **Designation.** We give it a name.
+3. **Characterization.** Through further encounters, reflection, and reasoning, we describe its properties and behaviors with increasing sophistication.
+4. **Exhaustive comprehension.** We understand it completely, so that there is nothing left to learn about it.
+
+Each of these can occur without the one after it. Awareness and designation can happen in an afternoon. Characterization can go on for thousands of years. As for the fourth, I am not sure that we have exhaustively comprehended anything at all, and yet nobody concludes from this that the sun is unknown to us. We know it truly without knowing it completely.
+
+It also means that there are two different questions that can be asked about any word. How did we become aware of the thing that it names? And how did we develop the vocabulary that we now use to describe it? Those questions need not have the same answer. The second usually involves a great deal of human ingenuity. The first, for a primitive word, involves an encounter.
+
 ## Language as a Snapshot
 
 It is accurate to claim that there is no fundamental difference between thought and speech except for their manifestation. Both use the same <abbr title="Relating to the mental processes of perception, memory, judgment, and reasoning">cognitive</abbr> mechanisms to achieve their goals. Where thought is not yet abstracted in communicative language, as with infants, other forms of abstraction do the same work, such as pattern matching, a basic sense of quantity, and other coherent methods of abstracting about sensory realities.
@@ -42,4 +57,6 @@ Why start with words? If vocabulary only forms in two ways, and if language and 
 
 It also means that every word has a history. Pick any word you like and you can ask where it came from. Either someone met the thing and named it, or someone assembled the word from words that already existed, and those words have histories of their own. If you follow the chain far enough, you always seem to arrive at an encounter.
 
-That gives us a question to carry through the rest of this series. The word "God," as the Bible uses it, names a being who exists apart from the material universe and who made it. Which kind of word is that? Did we name someone we met, or did we build him out of parts? And if we built him, what were the parts?
+To be clear, I am not talking about spelling or pronunciation. The sounds are incidental. English says "sun" and Spanish says "sol," and we could have used any other arrangement of sounds to designate the same thing. What I am asking about is the information that a word carries, and where that information came from. It is the ancestry of the meaning that matters, and language is the place where we can go and inspect it.
+
+That gives us the question that governs the rest of this series. The word "God," as the Bible uses it, names a being who exists apart from the material universe and who made it. Nobody disputes that the word exists, or that it means something. The believer and the naturalist both use it, and each knows what the other is talking about. What they dispute is where the information came from. Which kind of word is that? Did we name someone we met, or did we build him out of parts? And if we built him, what were the parts?

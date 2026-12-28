@@ -28,6 +28,8 @@ The shared meaning of words in public discourse is accomplished by representing 
 
 Then is it ever useful to say that natural phenomena have natural causes? As a working rule it is. It tells the scientist where to look. But the slogan is routinely used for more than that. It is used as an argument that nothing other than nature exists, and at that point it stops being a harmless tautology and becomes <abbr title="An argument that assumes its own conclusion in one of its premises">circular reasoning</abbr>. The conclusion that there are only natural causes has been assumed in the definition of what counts as a phenomenon. So when naturalists claim that natural phenomena have natural causes, is it any wonder that they see what they want to see?
 
+To be fair, not everything that gets called circular is. Every position starts from assumptions that it cannot prove, mine included. Reasoning from a track record is induction, and a system that refers to itself is not automatically reasoning in a circle. The fallacy occurs when the conclusion is already sitting among the premises, and that is what happens when "there are only natural causes" is drawn from a definition of phenomena that admits only natural causes to begin with.
+
 ## Residents of the System
 
 It is reasonable to say that nature is a system. Its components appear to work together in an ordered fashion. It appears to have rules that are perceivable and predictable. That being said, these observations are made as residents of the system, not as external observers to it.
@@ -40,7 +42,7 @@ Naturalists often refute such metaphysical postulations as unnecessary because t
 
 ## Gödel, by Analogy
 
-Kurt Gödel proved in 1931 that, roughly, a consistent formal system powerful enough to do arithmetic contains true statements that it cannot prove, and cannot prove its own consistency by its own rules. To be clear, that is a result in mathematics. Scientific inquiry is not a formal system of axioms, so the theorems do not apply to it, and they prove nothing about God. It is useful as an <abbr title="A comparison between two things that are alike in some respect">analogy</abbr>. If the most rigorous field we have cannot certify its own foundations from the inside, then a framework that assumes the uniformity of nature and the reliability of our senses has no business declaring that nothing exists outside of it.
+Kurt Gödel proved in 1931 that, roughly, any consistent formal system powerful enough to do arithmetic leaves some statements of arithmetic that it can neither prove nor disprove, and that it cannot prove its own consistency by its own rules. To be clear, that is a result in mathematics. Scientific inquiry is not a formal system of axioms, so the theorems do not apply to it, and they prove nothing about God. It is useful as an <abbr title="A comparison between two things that are alike in some respect">analogy</abbr>. If the most rigorous field we have cannot certify its own foundations from the inside, then a framework that assumes the uniformity of nature and the reliability of our senses has no business declaring that nothing exists outside of it.
 
 ## Explaining Origins from the Inside
 
@@ -48,7 +50,7 @@ When all natural phenomena have natural causes, it's no surprise that nature wil
 
 Being intellectually honest, if the assertion is that nature explains its own origins, then this is inherently not an empirical conclusion, because that would put humans as outside observers to the origins of the universe. Inference and deduction are powerful tools, but that is unequivocally not empirical proof. We can trace the history of the universe back toward its earliest moments with real confidence. What we cannot do from inside it is say why there was anything to begin with, or what the earliest state depended on. Whatever that state was, it had properties, and nothing that we have ever observed instantiates itself. Describing the earliest state of a system is not the same as explaining why there is a system.
 
-Interestingly, naturalists are comfortable with this contradiction of their own terms.
+Interestingly, naturalists are comfortable with this tension in their own terms.
 
 ## Proving a Negative
 
@@ -64,11 +66,13 @@ Some might claim that human ingenuity can create supernatural concepts through p
 
 Naturalism holds that all natural phenomena, including human thought processes, have natural causes. Much of what we know about cognition points the same way. Abstract thinking, imagination, and daydreaming draw from past experiences or external stimuli stored in memory. Even the most fantastical concepts in pure imagination are not devoid of external stimuli.
 
-So the naturalist faces a choice. If the idea of a transcendent Creator was assembled from experience, then he should be able to name the experiences, and the last post explained why I don't think that Zeus and the potter's wheel will get him there. If instead the idea arose with no source in experience at all, then here is a natural phenomenon, a thought, whose content has no natural cause. That is the very thing that naturalism says can't happen. The naturalist may reply that the brain simply generated it, but that is the claim that the mind produces content with no source in experience, which is exactly the claim I asked to see demonstrated in the last post.
+As I said earlier, a thought that arises internally still draws on what was acquired before it, and it has natural causes like any other. My question is about the content. On naturalism's own terms, the information in a thought has a history, and so the naturalist owes the history of this one.
+
+If the idea of a transcendent Creator was assembled from experience, then he should be able to name the experiences and show the assembly, and the last post explained how far I think the storm, Zeus, and the potter's wheel will get him. What he cannot consistently do is say that the brain simply generated it. That is the claim that the mind produces content with no informational source, which is exactly the claim that I asked to see demonstrated, and it violates naturalism's own terms.
 
 The usual reply is that we know how thoughts happen, because we can watch the brain do it. But showing the mechanism by which a thought occurs does not establish the origin of what the thought is about. You can show me exactly which neurons fire when a man thinks about his wife, and you will still not have told me how he met her.
 
-If human thought can conceptualize the supernatural, what then is the external stimulus for such a thought? The conceptualization of a supernatural entity as the cause of all creation is distinct from observing lightning or thunder and attributing it to someone powerful. It is a leap to a higher cause beyond nature itself, and I know of no historical basis for humans reorganizing the properties of nature to ascribe them to a cause higher than nature.
+If human thought can conceptualize the supernatural, where then did the information in that thought come from? As I argued in the last post, the conceptualization of a supernatural entity as the cause of all creation is distinct from observing lightning or thunder and attributing it to someone powerful. It is a leap to a higher cause beyond nature itself, and nobody has shown me the experience that supplies it.
 
 ## The Emergence of the Gaps
 
@@ -86,7 +90,9 @@ Carl Sagan popularized the maxim that extraordinary claims require extraordinary
 
 A claim is extraordinary relative to what you already believe. If you begin by assuming that nature is all there is, then God is as extraordinary as a claim can be. But that assumption is precisely what is in dispute. Used this way, the maxim cannot referee the argument, because it only repeats one side's starting position.
 
-Use it evenhandedly and it becomes more interesting. The claim that everything came from nothing, or from something that needs no explanation, is extraordinary. So is the claim that minds which have only ever recombined their experience managed, on one occasion, to produce an idea with no source in experience. Indeed, Mr. Sagan, I accept the standard, provided that it applies to everyone. To be fair, I also end with something that needs no further explanation, which is God. Neither of us gets to call the other's stopping point extraordinary and our own ordinary.
+Use it evenhandedly and it becomes more interesting. The claim that everything came from nothing, or from something that needs no explanation, is extraordinary. So is the claim that minds which have only ever recombined their experience managed, on one occasion, to produce an idea that nothing in their experience has been shown to supply. Indeed, Mr. Sagan, I accept the standard, provided that it applies to everyone. To be fair, I also end with something that needs no further explanation, which is God. Neither of us gets to call the other's stopping point extraordinary and our own ordinary.
+
+To be clear, which worldview best explains the whole of existence is not the comparison that this series is built on. My argument is the narrower one from the last post, about where one particular piece of information came from. I raise the question of origins here only because naturalism's claim to be the default position depends on it.
 
 ## Where Naturalism Reaches Its Limits
 
@@ -102,7 +108,7 @@ A fair reader will ask whether my own framework does any better, so let me say w
 
 Revelation and reorganization do not describe the driving forces behind knowledge acquisition. They are a description of what we observe. These modes of knowledge acquisition are not dependent on religious terms, but on empirical ones. They are rooted in observation, and anyone can repeat the observations. As far as I can tell, there are no transcendent reorganizations, whether in abstract mathematics, the arts, or other subjects. If the inverse were true, then human abstractions would be transcendent by definition.
 
-The conclusion that God is revealed to us is not based on tautology or circular reasoning. It is based on the observation that ideas have ancestors, and that nobody has produced the ancestry of this one. It is based on the observation that humans have not been shown to conjure up supernatural <abbr title="The forming of ideas or mental images">ideations</abbr> for natural phenomena without some pre-existing notion of the supernatural. It is based on the reasonable principle that the party making a positive claim should be the one to support it.
+The conclusion that God is revealed to us is not based on tautology or circular reasoning. It is based on the observation that ideas have ancestors, and that nobody has produced the ancestry of this one without the idea already in hand. It is based on the observation that humans have not been shown to arrive at a cause higher than nature itself without some pre-existing notion of one. It is based on the reasonable principle that the party making a positive claim should be the one to support it.
 
 The framework is also not bound to a specific context or timeframe. It can be tested against the entire historical record of human innovation and discovery, and it would be falsified by a single clear counterexample. Finally, it does not ask the naturalist to give up anything that actually works.
 

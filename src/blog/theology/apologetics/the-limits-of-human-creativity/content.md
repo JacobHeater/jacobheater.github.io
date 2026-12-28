@@ -38,6 +38,8 @@ That being said, it would be a cheap move to go straight from "we can't build a 
 
 So the question I actually care about concerns the representations in our heads. Where did the information in them come from? The limits of our machines are a useful illustration, because they show the dependency in a form that nobody disputes. The real argument is the one about ancestry. Every representation I have examined, from the unicorn to the imaginary number, can be traced back to something encountered. If the idea of God is the exception, I'd like to see the trace.
 
+To be clear, this post only establishes what reorganization has been shown to produce. Where our awareness of God came from is the question for the next post, and this is the background against which it has to be asked.
+
 ## What I Can't Know from the Inside
 
 I am trying to describe the boundaries of human thought while using human thought to do it. I cannot step outside of my own mind and survey its edges. So when it looks as though we cannot conceive of something, I can't always tell why. It could be that we are built in a way that makes the thing unthinkable. It could also be that we have simply never encountered it. A person born blind does not lack intelligence, and no amount of rearranging sounds and textures will show him the color red. What he lacks is the encounter.

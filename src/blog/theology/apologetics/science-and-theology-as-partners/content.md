@@ -16,7 +16,7 @@ It affirms human innovation. The automobile, the airplane, and the computer are 
 
 It affirms a limit, as a matter of observation. There is not one single human invention or innovation that does not rely on the properties and behaviors of nature. In the absence of examples to the contrary, the pattern is that human creations do not exceed what they are built from, and that human ideas have ancestors.
 
-And it leaves room for a reality that we did not produce. If the idea of a transcendent Creator has no ancestry that anyone can show in the natural world, then the reasonable inference is that it came from him. This ultimately leads us to a logical, rational, and empirical case for belief in God.
+And it leaves room for a reality that we did not produce. If nobody can show where in the natural world our awareness of a transcendent Creator came from, then the better explanation, as I have argued, is that it came from him. This ultimately leads us to a logical, rational, and empirical case for belief in God.
 
 ## Not a God of the Gaps
 
@@ -36,6 +36,6 @@ The correlation of this framework with the God of the Bible is intentional, as i
 
 All of that being said, the responsibility of accepting or denying the Biblical truths that bolster this framework is entirely up to the reader. I make no effort to coerce you into accepting my positions, but I do present what I believe is a compelling case for them. Ultimately, the role of faith is to accept compelling evidence where no physical evidence can be called upon at will.
 
-Finally, given that God is a transcendent God who resides in a dimension that is inaccessible to us by definition, and that only God can choose to move between his and ours, our faith in God resides in the acceptance of that fact. Despite the strength of the framework, God himself cannot be empirically validated. We cannot put him under a microscope or design an experiment that forces him to appear, and if we could, we would have power over him, and that would not be God. What is empirically validated is the pattern in everything that humans create, and the idea of God does not fit that pattern.
+Finally, given that God is a transcendent God who resides in a dimension that is inaccessible to us by definition, and that only God can choose to move between his and ours, our faith in God resides in the acceptance of that fact. Despite the strength of the framework, God himself cannot be empirically validated. We cannot put him under a microscope or design an experiment that forces him to appear, and if we could, we would have power over him, and that would not be God. What is empirically validated is the pattern in everything that humans create, and nobody has shown that our awareness of God fits that pattern.
 
 Knowing that we can reason about God's existence, however, provides a compelling case for belief in God.
