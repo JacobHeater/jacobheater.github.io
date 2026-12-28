@@ -105,6 +105,9 @@
   /* Always show the scrollbar track, so short pages line up with long ones */
   html {
     overflow-y: scroll;
+    /* Room for the fixed header and the blog's sticky bar, so a focused or
+       jumped-to element does not land underneath them */
+    scroll-padding-top: 8rem;
   }
 
   body {

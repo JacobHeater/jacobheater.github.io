@@ -8,6 +8,8 @@ import { Badge } from '@/app/components/badge';
 import { buttonClasses } from '@/app/components/button';
 
 interface BlogRendererCommonProps {
+  /** Anchor for the article, used by the sticky bar on series pages. */
+  id?: string;
   blog: BlogEntry;
   blogChildren?: BlogEntry[];
   className?: string;
@@ -16,6 +18,8 @@ interface BlogRendererCommonProps {
   seriesButton?: boolean;
   /** Heading level for the entry title. Use 2 when several entries share a page. */
   headingLevel?: 1 | 2;
+  /** Controls shown beside the dates, e.g. the PDF export button. */
+  actions?: React.ReactNode;
   content: string;
 }
 
@@ -27,6 +31,7 @@ const seriesButtonClass = buttonClasses({ variant: 'secondary', size: 'sm' });
  * set by <main> in layout-client.tsx, so prose's own max-width is disabled here.
  */
 export function BlogRendererCommon({
+  id,
   blog,
   backArrow = true,
   blogChildren,
@@ -34,6 +39,7 @@ export function BlogRendererCommon({
   dividerBar = false,
   seriesButton = false,
   headingLevel = 1,
+  actions,
   content,
 }: BlogRendererCommonProps) {
   const blogPath = blog.path.startsWith('/') ? blog.path.slice(1) : blog.path;
@@ -43,7 +49,9 @@ export function BlogRendererCommon({
 
   return (
     <>
-      <article className={`prose max-w-none break-words ${className ?? ''}`}>
+      <article
+        id={id}
+        className={`prose max-w-none break-words scroll-mt-32 ${className ?? ''}`}>
         {dividerBar && (
           <div className="not-prose">
             <DividerBar
@@ -112,6 +120,7 @@ export function BlogRendererCommon({
               </span>
             </div>
           )}
+          {actions && <div className="mt-2 sm:mt-0 sm:ml-auto">{actions}</div>}
         </div>
         {blog.description && (
           <p className="not-prose mb-8 text-lg leading-relaxed text-muted">
