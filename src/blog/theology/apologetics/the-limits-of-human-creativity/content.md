@@ -34,7 +34,7 @@ I am spending time on this because infinity is the usual reply to everything I h
 
 An empirical analysis will reveal to the critical thinker that not a single human invention has ever created something of higher magnitude than the properties and behaviors of the natural order that governs it. Human inventions do not instantiate matter ex nihilo. They do not instantiate new universes. The functions of the airplane are made possible by the properties of nature that are governed by physics, and computers would not be possible without the natural properties of electricity. There is not a single human invention that exceeds the natural order that governs it.
 
-That being said, it would be a cheap move to go straight from "we can't build a universe" to "we can't imagine God." A novelist can write about a new universe without having to build one. Building and conceiving are different acts, and the claim that God is a human invention is a claim about conceiving.
+Of course, building and conceiving are different acts. A novelist can write about a new universe without having to build one. The claim that God is a human invention is a claim about conceiving, so that is where the pattern has to be tested, and it holds there too.
 
 So the question I actually care about concerns the representations in our heads. Where did the information in them come from? The limits of our machines are a useful illustration, because they show the dependency in a form that nobody disputes. The real argument is the one about ancestry. Every representation I have examined, from the unicorn to the imaginary number, can be traced back to something encountered. If the idea of God is the exception, I'd like to see the trace.
 
@@ -44,7 +44,7 @@ To be clear, this post only establishes what reorganization has been shown to pr
 
 I am trying to describe the boundaries of human thought while using human thought to do it. I cannot step outside of my own mind and survey its edges. So when it looks as though we cannot conceive of something, I can't always tell why. It could be that we are built in a way that makes the thing unthinkable. It could also be that we have simply never encountered it. A person born blind does not lack intelligence, and no amount of rearranging sounds and textures will show him the color red. What he lacks is the encounter.
 
-That second possibility is the more interesting one, and it cuts in two directions. I cannot claim to have proven that the human mind is incapable of originating a truly unprecedented category. I'm not in a position to know that, and neither is anyone else. But for the same reason, nobody is in a position to simply assume that the mind can do it. The fact that we have run out of our own categories tells us nothing about what else exists. If someone wants to claim that the mind produced something with no ancestry in experience, that claim needs a demonstration.
+That second possibility is the more interesting one. Nobody is in a position to simply assume that the human mind can originate a truly unprecedented category. The fact that we have run out of our own categories tells us nothing about what else exists. If someone wants to claim that the mind produced something with no ancestry in experience, that claim needs a demonstration.
 
 ## An Invitation to Falsify
 
@@ -54,6 +54,6 @@ Name a human creation, concrete or abstract, that cannot be traced back to revea
 
 Virtual reality is light, perception, and circuitry. Artificial intelligence is electricity, mathematics, and an enormous amount of recorded human language. Science fiction has had more than a century to invent something alien, and its aliens keep turning out to be insects, octopuses, and men with unusual foreheads.
 
-I have looked for a counterexample and have not found one. That does not make one impossible, but it does make this a pattern with no known exception, and any explanation of where the idea of God came from has to account for it.
+I have looked for a counterexample and have not found one. That makes this a pattern with no known exception, and any explanation of where the idea of God came from has to account for it.
 
 If the pattern holds, it raises a series of questions about the myths that are perpetuated against religion, and primarily about the claim that humans invented God.

@@ -22,7 +22,7 @@ Revelation is the meeting of a conscious observer and something that was already
 
 Reorganization is what we do with what has been revealed. The automobile reorganizes combustion, friction, and the behavior of round objects. However, humans do not grant the flammable attributes to gasoline, nor do they govern that round things roll better than jagged things.
 
-The same holds for ideas. The unicorn borrows from horses and horned animals. Abstract mathematics is built on number systems that began with counting. Every reorganization depends on a prior revelation, so that every idea has an ancestry which can be traced back to something that was encountered. I know of no human creation, concrete or abstract, that breaks the pattern. Of course, nobody can map the limits of the human mind from inside it, so I make no claim that one is impossible.
+The same holds for ideas. The unicorn borrows from horses and horned animals. Abstract mathematics is built on number systems that began with counting. Every reorganization depends on a prior revelation, so that every idea has an ancestry which can be traced back to something that was encountered. I know of no human creation, concrete or abstract, that breaks the pattern.
 
 ## The God in the Storm
 
@@ -56,7 +56,7 @@ Carl Sagan popularized the saying that extraordinary claims require extraordinar
 
 If God is a revelation, the next question is how he revealed himself. The Bible records him doing so in ways that people perceived with their senses. He was heard walking in the Garden, and his voice came from the burning bush, from the whirlwind, and from heaven. It also records him speaking through dreams, visions, and a low whisper. In none of these accounts is the human being in control of the encounter.
 
-These accounts are testimony, and I weigh them as testimony. They are documents of what people said that they encountered. What they describe fits the way that we come to know anything. Parts of the story, above all the life and execution of Jesus, are corroborated from outside the Bible. None of that proves a miracle, and the fit alone cannot authenticate the testimony, but together they are the evidence that the revelation account has to offer.
+These accounts are testimony, and I weigh them as testimony. They are documents of what people said that they encountered. What they describe fits the way that we come to know anything. The geography and historicity of the Bible are reliable, and the corroboration is strongest with Christ. None of that proves a miracle, and the fit alone cannot authenticate the testimony, but together they are the evidence that the revelation account has to offer. I hold that record to be God's revealed word, and it is unlike any other that I know of. It claims that God spoke in the hearing of a whole nation. It was written by many authors over more than a thousand years. Its Creator is not the world and has no rival. And it says that the Creator of everything became a man and was executed under a named Roman governor for the people who rebelled against him.
 
 More to the point, he speaks. The people in these accounts do not work out who made the world by watching a storm. They are told, by someone who identifies himself and says that he made it. When God answers Job out of the whirlwind, the storm is only where the conversation takes place, and what Job learns about the foundation of the earth he learns from what is said to him.
 
@@ -72,6 +72,6 @@ It would also account for the fact that the universe is intelligible, and that r
 
 The Logos became flesh, a man that people could see, hear, and touch. He lived among us, died on a cross for our sins, and rose from the dead. When humans invent gods we amplify ourselves, whereas here the Creator of everything is executed as a criminal on behalf of the people who rebelled against him. To the best of my knowledge, that is not a story we tell when we are making gods up.
 
-I haven't proven any of that to you. What I have done is make the case that belief in the God of the Bible is a reasonable response to the evidence that we have, and that the people who say that we made him up carry a burden of proof of their own. If that case holds, then the right response is to humble ourselves to faith in a creator that has made himself known to us time and time again.
+What I have done is make the case that belief in the God of the Bible is a reasonable response to the evidence that we have, and that the people who say that we made him up carry a burden of proof of their own. If that case holds, then the right response is to humble ourselves to faith in a creator who has made himself known to us time and time again.
 
 The twelve posts that follow make the case in full.

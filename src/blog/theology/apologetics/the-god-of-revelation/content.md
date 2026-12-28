@@ -1,6 +1,6 @@
 I believe as a first act of this writing that it is imperative that I declare my faith in my Lord and Savior, Jesus Christ. I believe that Jesus was not merely a man, nor merely a rabbi. I believe that Jesus is God <abbr title="Embodied in flesh; in human form">incarnate</abbr>, divinity in the flesh. I believe that Jesus came to die on the cross as the final sacrifice for our sins and that He rose again on the third day, completing the final <abbr title="The reconciliation of God and humanity through the death of Christ">atonement</abbr> for our sins. I believe that Jesus is alive today and that He reigns on the throne as Lord over all. I believe as John wrote in his Gospel that Christ is the Word of God, the Logos. I believe that nothing came into existence except through Him. Finally, I believe that not a single person will stand blameless before the Father except through the proclamation of faith in Christ as their Lord and Savior.
 
-I say that first so you know exactly where I stand. I am not a neutral party, and I won't pretend to be one. What I will do is show my work.
+I say that first so you know exactly where I stand. What I will do is show my work.
 
 ## The Goal
 
@@ -38,23 +38,23 @@ I call them myths because they are usually asserted and rarely demonstrated. I'l
 
 Can humans invent God?
 
-That is the question as it is usually put, and it is the one that I will keep coming back to. Underneath it is a more exact one. What best explains how humanity acquired enough information to name a transcendent God, one whose nature we admit that we cannot fully comprehend? Everything in the first half of this series is in service of that question. If the human mind can be shown to have produced that information from its own resources, then God may well be a social construct. If nobody can show that it did, then our awareness of him is better explained some other way.
+That is the question as it is usually put, and it is the one that I will keep coming back to. Underneath it is a more exact one. What best explains how humanity acquired enough information to name a transcendent God, one whose nature we admit that we cannot fully comprehend? Everything in the first half of this series is in service of that question. If the human mind can be shown to have produced that information from its own resources, then the claim that God is a social construct stands. If nobody can show that it did, then our awareness of him is better explained some other way.
 
 To get there, I will start somewhere that may seem unrelated, which is language. Language is the basis for thought and for the acquisition of knowledge, and primitive language, by which I mean the words that name something we have directly encountered, cannot be developed apart from direct experience. It is also where awareness leaves a record that we can go and look at. From that foundation I will classify the acquisition of knowledge into two categories, which I call revelation and reorganization. Revelation is how we come to know what was already there, and reorganization is what we do with it afterward.
 
-The observation that drives the argument is that reorganization depends on revelation. Every invention, every abstraction, and every work of imagination that I have been able to examine can be traced back to something that was first encountered. Ideas have ancestors. So when someone tells me that humanity invented the transcendent Creator of all things, I want to know where the information came from. In asking that, this series breaks the artificial barrier between empirical and theological systems by examining whether the systems that govern the acquisition of knowledge permit humans to create concepts that transcend the reality of the natural order in which we live.
+The observation that drives the argument is that reorganization depends on revelation. Every invention, every abstraction, and every work of imagination that I have been able to examine can be traced back to something that was first encountered. Ideas have ancestors. So when someone tells me that humanity invented the transcendent Creator of all things, I want to know where the information came from. In asking that, this series breaks the artificial barrier between empirical and theological systems by showing that the systems that govern the acquisition of knowledge have never been shown to permit humans to create concepts that transcend the reality of the natural order in which we live.
 
 ## Why the Bible
 
-This series makes no effort to offer a full comparative analysis of religions. Where it touches on other traditions, it does so briefly and to the best of my knowledge, and where it engages in theological references, the Bible will be the reference. This choice is intentional for several reasons.
+This series makes no effort to offer a full comparative analysis of religions. Where it sets other traditions beside the Bible, as it does in the seventh post, it does so to the best of my knowledge, and where it engages in theological references, the Bible will be the reference. This choice is intentional for several reasons.
 
 1. I am a Christian and have professed my faith in Jesus Christ in alignment with John 3:16.
-2. The Bible portrays God as interacting with his creation in a multitude of ways.
-3. The Bible portrays Christ as God incarnate, and demonstrates God's revelation to humanity through Christ in human form.
-4. The Bible supports its claims with testimony, most notably in the New Testament through accounts that present themselves as coming from eyewitnesses, and through recorded interactions with God in both the Old and New Testaments.
-5. I hold the geography and <abbr title="Historical authenticity; the quality of being part of recorded history rather than legend">historicity</abbr> of the Bible to be reliable, even if that is not fully agreed upon by secular institutions.
+2. The Bible uniquely portrays God making himself known openly, to many people over many centuries, in ways that they could see and hear, and not privately to a single recipient.
+3. The Bible uniquely portrays Christ as God incarnate, and demonstrates God's revelation to humanity through Christ in human form.
+4. The Bible substantiates its claims by a variety of means, but most notably in the New Testament through a series of eyewitness accounts, and well-documented interactions with God in both the Old and New Testaments.
+5. The geography and <abbr title="Historical authenticity; the quality of being part of recorded history rather than legend">historicity</abbr> of the Bible are reliable, even if that is not fully agreed upon by secular institutions.
 
-I am not qualified to speak for other religions and I won't try. Where I say that something is distinctive about the Bible, I am saying it to the best of my knowledge.
+This series does not speak for other religions. I report what their texts say, and where I conclude that the Bible is unique among them, I will show you what I compared.
 
 ## Where This Is Going
 

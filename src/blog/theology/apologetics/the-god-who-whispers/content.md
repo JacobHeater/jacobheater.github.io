@@ -1,6 +1,6 @@
 In the last post we saw God make himself known through the senses. Throughout the Biblical text there is a second way that God communicates, and most of it does not go through the eyes or the ears. He speaks in dreams, in visions, and in a voice so quiet that it barely qualifies as sound.
 
-To be fair, a dream about God is still a dream, and I am not offering dreams as proof of anything. Interestingly, Scripture is aware of the problem, and in at least one case builds a test for it.
+Of course, a dream about God is still a dream. Interestingly, Scripture is aware of the problem, and in at least one case builds a test for it.
 
 ## The Necessity of Spirit
 
@@ -16,7 +16,7 @@ Revelation, as I defined it before, is knowledge that is acquired by direct expe
 
 Therefore, we must classify revelation into two categories, material revelation and spiritual revelation. Being that God is transcendent and we are not, we cannot <abbr title="To force someone to do something">coerce</abbr> God to reveal himself in either way. God reveals himself to us as he chooses.
 
-To be clear, this is where the word takes on its theological sense. In the first half of the series, revelation meant an observer meeting something in time and space. Spiritual revelation keeps what matters in that definition, which is that the knower receives something that he did not produce, and drops the requirement that it arrive through the eyes or the ears. It does not ask anything unfamiliar of the recipient. Everyone dreams, and the mind takes in what is in a dream and makes sense of it in the same way that it does with anything else. What these accounts claim to be out of the ordinary is the source of the content. A skeptic is free to say that this is where I leave what can be checked, and he would be right, which is why I do not offer it as evidence.
+To be clear, this is where the word takes on its theological sense. In the first half of the series, revelation meant an observer meeting something in time and space. Spiritual revelation keeps what matters in that definition, which is that the knower receives something that he did not produce, and drops the requirement that it arrive through the eyes or the ears. It does not ask anything unfamiliar of the recipient. Everyone dreams, and the mind takes in what is in a dream and makes sense of it in the same way that it does with anything else. What these accounts claim to be out of the ordinary is the source of the content.
 
 Theologians call God's direct disclosure of himself special revelation, as distinct from what can be gathered about him from the created world in general, and both of the categories here belong to it. Revelation and reorganization keep their positions as the two systems through which we gather knowledge. However, revelation is subdivided into two categories. The framework is not diminished by the clarification. It needs the nuance in order to do justice to the transcendent nature of God.
 
@@ -34,7 +34,7 @@ The entirety of Daniel 2 is about the spiritual revelation of the Lord to King N
 
 This is the test that I mentioned. Nebuchadnezzar has a troubling dream, and he doesn't trust his wise men to interpret it honestly. So he demands that they tell him what the dream was before they tell him what it means. Their answer is the right one. "There is not a man on earth who can meet the king's demand... no one can show it to the king except the gods, whose dwelling is not with flesh" (Daniel 2:10-11 ESV).
 
-The king understood something that I have been arguing for several posts. Anyone can produce an interpretation, because that is reorganization. The content of another man's dream is information, and information has to come from somewhere. Daniel had no natural access to it, so when he supplies it anyway, the only explanation that the account leaves open is that it was given to him. Of course, a skeptic will say that the story could simply have been written that way. What I am pointing out is that its writer understood the difference between interpreting and knowing.
+The king understood something that I have been arguing for several posts. Anyone can produce an interpretation, because that is reorganization. The content of another man's dream is information, and information has to come from somewhere. Daniel had no natural access to it, so when he supplies it anyway, the only explanation that the account leaves open is that it was given to him.
 
 ## Joseph's Dream
 
@@ -96,7 +96,7 @@ _'And he became hungry and wanted something to eat, but while they were preparin
 
 _Acts 10:10-16 ESV_
 
-What interests me about this account is that there are two visions, given to two men in two different towns who had never met, and the visions fit together. Cornelius is told where to find a man named Peter and whose house he is staying in. Peter is prepared for visitors that he would otherwise have turned away. Neither man had the information that the other was given. Like the dream in Daniel, as told, it is the kind of detail that is hard to attribute to imagination, because imagination only has access to what a person already knows.
+What interests me about this account is that there are two visions, given to two men in two different towns who had never met, and the visions fit together. Cornelius is told where to find a man named Peter and whose house he is staying in. Peter is prepared for visitors that he would otherwise have turned away. Neither man had the information that the other was given. Like the dream in Daniel, it is the kind of detail that is hard to attribute to imagination, because imagination only has access to what a person already knows.
 
 ## Spiritual Awareness
 
@@ -108,9 +108,9 @@ _'Father, glorify your name." Then a voice came from heaven: "I have glorified i
 
 _John 12:28-29 ESV_
 
-Everyone present heard something. Some heard thunder and others heard speech, which is the distinction that I drew earlier between an experience and the interpretation of it. Of course, the skeptic will side with the people who heard thunder, and the passage cannot settle that for him.
+Everyone present heard something. Some heard thunder and others heard speech, which is the distinction that I drew earlier between an experience and the interpretation of it.
 
-On the Bible's own account, the fact that some people in the audience could perceive the voice as a voice and some could not suggests that people can share an experience and differ in their awareness of what it is.
+The fact that some people in the audience could perceive the voice as a voice and some could not indicates that spiritual awareness is present in some and not in others.
 
 ## The Dualistic Nature of Humans
 

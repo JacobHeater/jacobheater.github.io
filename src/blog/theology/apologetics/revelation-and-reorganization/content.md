@@ -58,7 +58,7 @@ Reason can even point to things that we have not met yet. Astronomers predicted 
 
 Being wrong looks like another candidate. Suppose that I hear a noise in the woods and conclude that a bear is coming, when the noise was a falling branch. Where did the bear come from? There are three things going on here, and they should be kept apart. The first is the experience, which was real. I heard a sound, and that is revelation. The second is the interpretation. I supplied the bear from what I already knew about animals, movement, and danger, and that is reorganization. The third is whether the resulting belief is true, which in this case it is not. A mistake is a reorganization that turned out to be wrong, and it needs no third source to explain it.
 
-That applies in both directions. The fact that someone had an experience does not establish that his interpretation of its source is correct. That holds for the man who hears a bear, and it holds equally for the naturalist and for the theologian. It will matter a great deal when we come to the question of whether people who thought they had met a god had met anything at all.
+The fact that someone had an experience does not establish that his interpretation of its source is correct. That holds for the man who hears a bear, and it holds equally for the naturalist. It will matter a great deal when we come to the question of whether people who thought they had met a god had met anything at all.
 
 I cannot prove that the list is complete. What I can say is that I have looked for a third way and have not found one, and that until evidence emerges demonstrating that there are more than these two ways of acquiring knowledge, I will proceed as though there are two.
 

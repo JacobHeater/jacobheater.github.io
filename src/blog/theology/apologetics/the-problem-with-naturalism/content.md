@@ -26,7 +26,7 @@ The shared meaning of words in public discourse is accomplished by representing 
 
 Then is it ever useful to say that natural phenomena have natural causes? As a working rule it is. It tells the scientist where to look. But the slogan is routinely used for more than that. It is used as an argument that nothing other than nature exists, and at that point it stops being a harmless tautology and becomes <abbr title="An argument that assumes its own conclusion in one of its premises">circular reasoning</abbr>. The conclusion that there are only natural causes has been assumed in the definition of what counts as a phenomenon. So when naturalists claim that natural phenomena have natural causes, is it any wonder that they see what they want to see?
 
-Of course, not everything that gets called circular is. Every position starts from assumptions that it cannot prove, mine included. Reasoning from a track record is induction, and a system that refers to itself is not automatically reasoning in a circle. The fallacy occurs when the conclusion is already sitting among the premises, and that is what happens when "there are only natural causes" is drawn from a definition of phenomena that admits only natural causes to begin with.
+Of course, not everything that gets called circular is. Reasoning from a track record is induction, and a system that refers to itself is not automatically reasoning in a circle. The fallacy occurs when the conclusion is already sitting among the premises, and that is what happens when "there are only natural causes" is drawn from a definition of phenomena that admits only natural causes to begin with.
 
 ## Residents of the System
 
@@ -50,7 +50,7 @@ Being intellectually honest, if the assertion is that nature explains its own or
 
 ## Proving a Negative
 
-Strictly philosophically speaking, it is usually easier to show that something exists than to show that it does not. The core of my argument is a positive statement, which is that the conceptualization of the supernatural exists. While I make no claim that this is proof of the supernatural, the conceptualization of phenomena that exist outside of the naturalist framework raises plenty of questions.
+Strictly philosophically speaking, it is usually easier to show that something exists than to show that it does not. The core of my argument is a positive statement, which is that the conceptualization of the supernatural exists. The conceptualization of phenomena that exist outside of the naturalist framework raises plenty of questions.
 
 The naturalist rebuttal to the believer in the supernatural is just as silly as the <abbr title="A claim put forward as a basis for argument">postulation</abbr> of the supernatural is to the naturalist. Believers know the supernatural doesn't make itself available to human observation on demand. It's no surprise, then, that the naturalist does not find the supernatural in naturalist terms. In fact, if believers could summon God on demand and put him under a microscope, the naturalist would rightly conclude that he was one more part of nature. That is a different thing from God choosing to make himself perceptible, which is what the Bible describes, and which I'll come to.
 
@@ -76,7 +76,7 @@ Emergent theory describes how higher-order properties or patterns arise from the
 
 Life and consciousness are the usual examples. We know the chemistry of a living cell in great detail, and nobody has shown how that chemistry first came to be alive. We can map the nervous system of a worm down to the last cell, and the map does not tell us whether anyone is home. These phenomena are called emergent, which is a perfectly good description. It becomes a problem when the description is offered as though it were the explanation. Saying that consciousness emerges from matter describes its arrival and explains nothing about its cause.
 
-This presents a challenge for naturalism, in that there are natural phenomena with no verified natural cause. Naturalists will necessarily inject the word "yet." However, empirical evidence does not deal in hypotheticals, or in what may potentially be. The introduction of "yet" is a promise, and a promise is not evidence, however good the track record behind it. Treating an expectation as a result is a particularly dogmatic posture.
+This presents a challenge for naturalism, in that there are natural phenomena with no verified natural cause. Naturalists will necessarily inject the word "yet." However, empirical evidence does not deal in hypotheticals, or in what may potentially be. The introduction of "yet" is a promise, and a promise is not evidence. My own pattern is made of things found, which is every idea that I have been able to trace. The naturalist's "yet" is offered in place of something that has not been found. Treating an expectation as a result is a particularly dogmatic posture.
 
 Interestingly, and perhaps ironically, it is in these spaces that naturalists are most likely to inject emergent theory where there are gaps in knowledge. This shall appropriately be named the emergence of the gaps. To be clear, I am not placing God in these gaps, and my argument does not depend on them staying open. I am pointing out that the naturalist has gaps too, and fills them with a word.
 
@@ -86,7 +86,7 @@ Carl Sagan popularized the maxim that extraordinary claims require extraordinary
 
 A claim is extraordinary relative to what you already believe. If you begin by assuming that nature is all there is, then God is as extraordinary as a claim can be. But that assumption is precisely what is in dispute. Used this way, the maxim cannot referee the argument, because it only repeats one side's starting position.
 
-Use it evenhandedly and it becomes more interesting. The claim that everything came from nothing, or from something that needs no explanation, is extraordinary. So is the claim that minds which have only ever recombined their experience managed to produce an idea that nothing in their experience has been shown to supply. Indeed, Mr. Sagan, I accept the standard, provided that it applies to everyone. Of course, I also end with something that needs no further explanation, which is God. Neither of us gets to call the other's stopping point extraordinary and our own ordinary.
+Use it evenhandedly and it becomes more interesting. The claim that everything came from nothing, or from something that needs no explanation, is extraordinary. So is the claim that minds which have only ever recombined their experience managed to produce an idea that nothing in their experience has been shown to supply. Indeed, Mr. Sagan, I accept the standard, provided that it applies to everyone.
 
 However, which worldview best explains the whole of existence is not the comparison that this series is built on. My argument is the narrower one from the last post, about where one particular piece of information came from. I raise the question of origins here only because naturalism's claim to be the default position depends on it.
 
@@ -102,11 +102,11 @@ We've reached a place where naturalism is unable to conclusively state that all 
 
 A fair reader will ask whether my own framework does any better, so let me say what it rests on.
 
-Revelation and reorganization do not describe the driving forces behind knowledge acquisition. They are a description of what we observe. These modes of knowledge acquisition are not dependent on religious terms, but on empirical ones. They are rooted in observation, and anyone can repeat the observations. As far as I can tell, there are no transcendent reorganizations, whether in abstract mathematics, the arts, or other subjects.
+Revelation and reorganization do not describe the driving forces behind knowledge acquisition. They are a description of what we observe. These modes of knowledge acquisition are not dependent on religious terms, but on empirical ones. They are rooted in observation, and anyone can repeat the observations. There are no known transcendent reorganizations, whether in abstract mathematics, the arts, or other subjects.
 
 The conclusion that God is revealed to us is not based on tautology or circular reasoning. It is based on the observation that ideas have ancestors, and that nobody has produced the ancestry of this one without the idea already in hand. It is based on the observation that humans have not been shown to arrive at a personal Creator of nature without some pre-existing notion of one. It is based on the reasonable principle that the party making a positive claim should be the one to support it.
 
-The framework is also not bound to a specific context or timeframe. It can be tested against the entire historical record of human innovation and discovery, and it would be falsified by a single clear counterexample. I said in the last two posts what I would count as one, and I admitted there that for the narrower claim about God no test available today can be a clean one. Finally, it does not ask the naturalist to give up anything that actually works.
+The framework is also not bound to a specific context or timeframe. It can be tested against the entire historical record of human innovation and discovery, and it would be falsified by a single clear counterexample. I said in the last two posts what I would count as one. Finally, it does not ask the naturalist to give up anything that actually works.
 
 ## Revelation Empowers Naturalism
 
