@@ -60,14 +60,11 @@ export default function Blog() {
           organizations.
         </p>
       </div>
-      <SectionTitle>Blog Entries</SectionTitle>
-      <div className="mt-4">
-        <BlogSearch>
-          {blogEntryErd.getRootEntries().map((root) => (
-            <RenderTree key={root.id} entry={root} level={0} />
-          ))}
-        </BlogSearch>
-      </div>
+      <BlogSearch heading={<SectionTitle>Blog Entries</SectionTitle>}>
+        {blogEntryErd.getRootEntries().map((root) => (
+          <RenderTree key={root.id} entry={root} level={0} />
+        ))}
+      </BlogSearch>
     </div>
   );
 }
