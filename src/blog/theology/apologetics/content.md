@@ -25,7 +25,7 @@ a strictly dogmatic claim.
 You may have heard the statement popularized by Carl Sagan, "Extraordinary
 claims require extraordinary evidence." What this means is that Mr. Sagan
 and others who are subscribers to that philosophy believe that our claim of
-belief in God, or that there is a God is an extraordinary claim. Of course,
+belief in God, or that there is a God, is an extraordinary claim. Of course,
 this position is <abbr title="Founded or based on; dependent upon as a condition or cause">predicated</abbr> on the notion that God is extraordinary, or
 unlike anything else in nature. Indeed, Mr. Sagan, God is extraordinary
 because there is nothing like Him.
@@ -34,41 +34,43 @@ The rub, I assure you, is not because God as revealed in the Bible claims
 to be unlike anything in nature. It's because the analysis that God exists
 is approached from a perspective that only natural things exist. It's a pity
 that the naturalists can't see the dogmatism in this perspective, because
-in order for it to be true, one necessarily must ignore the <abbr title="A sequence of reasoning or justification that goes on indefinitely, where each step requires further explanation leading to an endless chain">infinite regress</abbr>
-that comes of it. Ignoring <abbr title="Errors in reasoning that invalidate an argument; flawed logic">logical fallacies</abbr> or unproven information
-is a dogmatic position, for the record.
+in order for it to stand, one must treat as settled the very thing that is in question.
+Treating an unproven assumption as settled is a dogmatic position, for the record.
 
 ## Extraordinary Evidence
 
-Indeed, the claim that nature produces nature is an extraordinary claim in that,
-as far as I can tell, there's no basis in reality where this is proven. It seems
-to me that many are simply accepting the <abbr title="A philosophical viewpoint which refuses to believe that the supernatural exists">naturalist</abbr> position simply because
+It seems to me that many are accepting the <abbr title="A philosophical viewpoint which refuses to believe that the supernatural exists">naturalist</abbr> position simply because
 naturalists <abbr title="In a way that leaves no doubt; unambiguously; with absolute certainty">unequivocally</abbr> claim that naturalism provides the most <abbr title="The simplest explanation with the fewest assumptions; economical in explanation (related to Occam's Razor)">parsimonious</abbr> explanation for all that exists. Who said that naturalism was the most parsimonious?
 What evidence is there for its ease of explanation?
 
-Contrarily, the more you press the naturalist, the more they rely on logical
-fallacies, complex webs of allegedly connected empirical facts, and storytelling
-to create a loosely held together version of reality. The common denominator in
-the naturalist position is that given enough time, and enough spontaneity in a
-system, diversity will emerge in said system—an interesting conclusion considering
-that said perspective is both impossible to prove simply due to its scope of
-inquiry, and impossible to reproduce. In fact, I would argue that the naturalist
-position is the least simple explanation for reality because it requires the most
-explaining away of what ought to be simple answers, which contradicts the very
-heart of <abbr title="The problem-solving principle that recommends searching for explanations constructed with the smallest possible set of elements">Occam's Razor</abbr>.
+I am not going to settle which worldview best explains the whole of reality, and
+this series does not try. It asks a narrower question, which is how we came to
+know about God at all. The naturalist has an answer to that as well, which is
+that we made him up. That is a claim about history and about the human mind, and
+it needs evidence every bit as much as mine does. Ironically, the more you press
+for that evidence, the more you are handed stories about how it might have
+happened, which is the very thing that the religious get accused of.
 
 ## The Apologetic
 
+If you would like the condensed argument before you commit to twelve posts,
+start with the [TL;DR](/blog/theology/apologetics/tldr). It covers the whole case in a few minutes.
+
 I encourage you to read through the series on apologetics. I will walk you through
-why God as the Creator of all reality is the most parsimonious, or simplest explanation
-why anything exists at all. We'll engage with the arguments and alleged claims that
-theology is extraordinary and debunk that position by demonstrating that there is
-a simple path to proving the existence of God both empirically and logically.
-The apologetic will lay out a simple empirical <abbr title="A system of methods used in a particular area of study or activity">methodology</abbr> to demonstrate how
-humans are aware of God, and why God could not be a product of the human mind.
-We'll do this without weaving together a web of stories or <abbr title="Fundamentally different or distinct in kind; not able to be compared">disparate</abbr> facts.
-At the end of this series, you can easily debunk the claim that God's existence
-is an extraordinary claim, and subsequently prove that naturalism is the least
-parsimonious explanation for why anything exists at all.
+why God making himself known is the more parsimonious explanation
+for how we came to know about him at all. We'll engage with the claim that
+theology is extraordinary, and challenge it by showing that there is
+a simple path to defending belief in God both empirically and logically.
+The apologetic will lay out a simple empirical <abbr title="A system of methods used in a particular area of study or activity">methodology</abbr> for how
+humans acquire knowledge, ask what it tells us about how we became aware of God, and show why the claim that God is a product of the human mind
+has never been substantiated. We'll do this without weaving together a web of stories
+or <abbr title="Fundamentally different or distinct in kind; not able to be compared">disparate</abbr> facts.
+
+To be clear, I am not offering a definitive proof of God, and I would be suspicious
+of anyone who told you they had one. What I am offering is an explanation for how
+we came to know about him, along with an open invitation to produce a better one.
+At the end of this series, you will be able to answer the claim that God's existence
+is an extraordinary claim, and make the case that naturalism has no right
+to be treated as the default.
 
 Thanks for reading!

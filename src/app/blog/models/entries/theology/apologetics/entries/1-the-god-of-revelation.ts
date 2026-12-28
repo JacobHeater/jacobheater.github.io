@@ -4,8 +4,9 @@ import { uuid } from '@/app/utils/uuid';
 export const theGodOfRevelationEntry: BlogEntry = {
   id: uuid(),
   publicationDate: { year: 2026, month: 2, day: 2 },
+  lastUpdatedDate: { year: 2026, month: 12, day: 27 },
   contentPath: '/blog/content/theology/apologetics/the-god-of-revelation/content.md',
-  description: 'A rigorous, evidence-based, logical, and empirical defense of the Christian faith',
+  description: 'A rational defense of the Christian faith, and what it does and does not claim',
   path: '/theology/apologetics/the-god-of-revelation',
   seoTitle: 'The God of Revelation - A Rational Defense of Christian Faith',
   seoDescription:

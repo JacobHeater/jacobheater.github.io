@@ -2,83 +2,76 @@
 
 ## The Question
 
-Can humans invent God?
+The word "God" exists, and it means something. The believer and the <abbr title="A person who holds that nature is all that exists">naturalist</abbr> both use it, and each knows what the other is talking about. As the Bible uses it, the word names a <abbr title="Existing apart from and not subject to the limitations of the material universe">transcendent</abbr> being, one who exists apart from the material universe and who made it. That much is common ground. What is in dispute is where the information came from.
 
-That is the question this writing exists to answer. The question is not "does God exist" as a bare assertion. It is something more precise, and more importantly, something testable: is it even possible for human beings to have generated the concept of a <abbr title="Existing apart from and not subject to the limitations of the material universe">transcendent</abbr> God through their own cognitive processes?
+So the question of this series is narrower than whether God exists, and it is one that we can actually investigate. What best explains how humanity acquired enough information to name a transcendent God, whom we admit that we cannot fully comprehend? The popular answer is that we made him up. My answer is that he made himself known to us.
 
-The answer, argued on <abbr title="Based on observation, measurement, and direct experience rather than on theory or pure reasoning">empirical</abbr> grounds, is no. The implications of that answer are significant.
+To be clear, this series is not a definitive proof of God. It is an argument that revelation is the more <abbr title="The simplest explanation with the fewest assumptions">parsimonious</abbr> explanation of the two, along with an open invitation to show me otherwise.
 
-## How Humans Acquire Knowledge
+## How Words Get Their Meaning
 
-Human knowledge acquisition operates through two and only two <abbr title="Distinct ways or modes through which something is done or occurs">modalities</abbr>, which this writing classifies as **revelation** and **reorganization**.
+I start with language, because language is where what we are aware of becomes something that can be inspected.
 
-Revelation is the coincidence of a conscious observer and an observable entity intersecting at a shared point in time and space. The birdwatcher who discovers a new species did not create the bird. The chemist who identifies a new element did not create the element. The reality existed before the observer encountered it. It is crucial to remember that these behaviors and attributes of nature exist independently of human discovery. Our revelations merely uncover what was already present.
+A word gets its meaning in one of two ways. Either someone meets a thing and names it, or someone builds the word out of meanings that we already had. Notice that naming does not require understanding. People named the sun long before anyone knew what it was. Becoming aware of a thing, naming it, describing it over time, and comprehending it completely are four different stages, and the last is rarely if ever reached. So how we became aware of God and how we developed the vocabulary to describe him are two different questions, and they need not have the same answer.
 
-Reorganization is what humans do with revealed knowledge. We take the properties and behaviors of nature that we have discovered and recombine them in new ways. The automobile reorganizes combustion, friction, and the behavior of round objects. The airplane reorganizes combustion and aerodynamics. The computer reorganizes the properties of electricity and semiconductor physics. However, humans do not grant the flammable attributes to gasoline, nor do they govern that round things roll better than jagged things.
+## How We Come to Know Things
 
-Every human invention, without exception, is a reorganization of revealed natural properties. This is not a limitation unique to technology. It applies equally to mathematics, music, and art. The unicorn borrows from horses and horned animals. Abstract mathematics relies on number systems derived from quantifying objects in the real world. Music depends on the revealed behavior of <abbr title="The overtones or secondary frequencies that sound along with a main musical note and give it its character">harmonics</abbr> and <abbr title="A harsh, discordant mixture of sounds; lack of harmony between notes">dissonance</abbr> in sound.
+Knowledge is acquired in the same two ways, which I call **revelation** and **reorganization**.
 
-## The Critical Constraint
+Revelation is the meeting of a conscious observer and something that was already there. The birdwatcher who discovers a new species did not create the bird. The behaviors and attributes of nature exist independently of human discovery. Our revelations merely uncover what was already present.
 
-Here is the empirical observation that anchors the entire argument:
+Reorganization is what we do with what has been revealed. The automobile reorganizes combustion, friction, and the behavior of round objects. However, humans do not grant the flammable attributes to gasoline, nor do they govern that round things roll better than jagged things.
 
-**No human reorganization has ever produced an output that exceeds the properties and behaviors of the natural order.**
+The same holds for ideas. The unicorn borrows from horses and horned animals. Abstract mathematics is built on number systems that began with counting. Every reorganization depends on a prior revelation, so that every idea has an ancestry which can be traced back to something that was encountered. I know of no human creation, concrete or abstract, that breaks the pattern. Of course, nobody can map the limits of the human mind from inside it, so I make no claim that one is impossible.
 
-Not one. Across the entire documented history of human invention, innovation, and abstraction, spanning every culture and civilization, not a single human creation has ever transcended the constraints of nature. We do not create matter from nothing. We do not instantiate new universes. We do not exceed the laws of physics through cleverness or imagination.
+## The God in the Storm
 
-This claim is <abbr title="Capable of being proven false by evidence; a testable claim that some possible observation could disprove">falsifiable</abbr>, and that is precisely its strength. If you can identify a single human creation that genuinely exceeds the natural order, the framework fails. The fact that no such example has ever emerged is not a trivial observation. It is one of the most consistently demonstrated empirical patterns in the entire historical record of human innovation.
+The usual reply is that we got to God by negating our own limits. We are finite, so we imagined the infinite. I am happy to grant that negation helps us describe a God we already know of. However, describing someone is not the same as becoming aware of him, and saying what God is not does not explain how we came to know who he is.
 
-## Why the Circularity Is Inevitable
+The stronger reply is that people see agents behind events. A wicked man is struck by lightning, and his neighbors conclude that someone powerful, knowing, and just has punished him. I think that is very likely how a great many gods got started, so I grant it and follow it, and I find that three things are still owed.
 
-The circularity embedded in <abbr title="Relating to naturalism: the view that everything that exists arises from natural causes and that nothing supernatural exists">naturalist</abbr> origin claims is not merely a rhetorical habit. It is structurally inevitable, and a result from the history of logic helps explain why.
+1. **Scope.** The storm shows a power that I cannot resist and an authority over storms. It shows nothing about unlimited power or authority over everything, because failing to see an agent's limits tells me nothing about whether he has any. The gods that everyone agrees were invented look like Zeus and Superman, who are extraordinary residents of a world that was there before them.
+2. **Convergence.** Even granting, for the sake of argument, that we could reach unlimited knowledge and unlimited power by negation, nothing about negation requires them to belong to one personal being. If the subject came first, their unity needs no explanation.
+3. **Authorship.** Even granting both, storms happen inside a world that already exists. Universes do not appear when lightning strikes. Calling him "the maker of everything" does not close the gap by itself, because every making that we know is a rearranging, "everything" only widens the scope, and nobody has shown why anyone would reach past that unprompted. At what point does jurisdiction over reality become authorship of reality?
 
-In 1931, Kurt Gödel demonstrated that any system of inquiry resting on <abbr title="Based on axioms: foundational statements assumed to be true without proof, used as the starting point for further reasoning">axiomatic</abbr> foundations cannot fully verify those foundations from within the system itself. <abbr title="The theory that all knowledge comes from sensory experience and observation">Empiricism</abbr> rests on exactly such foundations, namely the uniformity of nature, the reliability of sensory experience, and the validity of <abbr title="Reasoning that draws general conclusions from specific observations; conclusions are probable rather than guaranteed">inductive reasoning</abbr>. These are not conclusions that empiricism derives from evidence. They are the preconditions that make empirical inquiry possible at all.
+Each of these survives my conceding the one before it. To be clear, I am granting those steps for the sake of argument, and I am not saying that anyone has shown them to have happened.
 
-When naturalism attempts to use that same framework to make authoritative claims about the origins of the system from which all of its evidence is drawn, it is attempting something its own structure disqualifies it from doing. The circularity is not an error to be corrected. It is the predictable outcome of a system reaching past its own <abbr title="Relating to knowledge: what can be known and how it can be known">epistemic</abbr> boundaries.
+## Epistemological Robbery
 
-## The Problem This Creates for Naturalism
+The person who sketches how the mind could have built the idea of God already has the idea. He inherited it from the theology that he is trying to explain away, and he is working backward from the finished product. Reconstructing a concept in hindsight does not show that this is how it was first acquired, and demanding that the theologian then prove the reconstruction impossible is what I call epistemological robbery.
 
-It is necessary to assert that God is either transcendent or he is not. Transcendent means existing apart from and not subject to the limitations of the material universe. This is not a theological assertion imposed from outside. It is what God must be if the word is to mean anything at all. A god constrained by the laws of nature is not God. A god that humans can measure, manipulate, and leverage is not God, for humans that manipulate that version of god have power and dominion over that force.
+So I also ask for a demonstration. If the human mind can produce a concept like this one from its own resources, then it could do that again, and again, and again. Use any tools you like, including negation. The only results I rule out are God under a new name, his attributes redistributed, and nature with the limits turned up.
 
-So if humans cannot produce transcendent concepts through reorganization, and yet we possess an awareness of a transcendent God, then only one of two possibilities remains.
+## Who Owes What
 
-1. Humans somehow invented a transcendent concept despite having never demonstrated the capacity to do so before or since.
-2. God revealed himself to us.
+Doubting that God exists is skepticism, and nobody owes me a defense of it. Asserting that humans invented God is a positive claim about history and about the mind. It requires evidence like any other such claim, and the evidence that would show it has not been supplied. I am making a positive claim as well, which commits me to there being a God, and the second half of the series is my evidence for it. I ask only that the two be weighed on the same scale, by what each explains, what each can show, and what each asks you to assume.
 
-Option one requires believing that human cognition, which has never once produced a transcendent output across all of recorded history, managed to do exactly that in the singular case of God. The evolved brain, which produced an enormous and diverse catalog of reorganized natural concepts across every culture independently, somehow generated exactly one transcendent concept and never replicated the feat.
+## The Problem with Naturalism
 
-That is the extraordinary claim. It is not the existence of God. The naturalist insistence that God is a human invention is the position that requires extraordinary evidence, and none has been offered.
+The naturalist will say that all of this is beside the point, because everything has a natural cause. Of course, a method that only looks for natural explanations will only ever find natural explanations, as it ought to by definition, so is it any wonder that they see what they want to see? We are residents of the system whose origin is in question. We can learn a great deal about it from the inside, but we cannot establish from the inside that there is nothing outside.
 
-## The Vantage Point Problem
+Carl Sagan popularized the saying that extraordinary claims require extraordinary evidence. Indeed, Mr. Sagan, and the standard applies to everyone. The claim that minds which have only ever recombined their experience produced the idea of a Creator who stands outside of all experience is an extraordinary claim.
 
-The naturalist response to questions about origins typically appeals to science, inference, and the explanatory power of natural causes. These are legitimate tools within their proper domain. But there is a structural problem with deploying them to make authoritative claims about ultimate origins, and it is worth examining carefully.
+## How God Made Himself Known
 
-Any valid claim about the origins of a system requires a vantage point that is prior to or outside that system. A detective can make valid inferences about a crime because the detective is external to the events being reconstructed. A geologist can make valid inferences about ancient rock formations because the geologist occupies a position outside the process being analyzed.
+If God is a revelation, the next question is how he revealed himself. The Bible records him doing so in ways that people perceived with their senses. He was heard walking in the Garden, and his voice came from the burning bush, from the whirlwind, and from heaven. It also records him speaking through dreams, visions, and a low whisper. In none of these accounts is the human being in control of the encounter.
 
-Humans are not external to the universe. We are constituents of it. More specifically, we are artifacts of the <abbr title="In cosmology, the initial point of infinite density from which the universe is theorized to have expanded">singularity</abbr> that originated it. Every tool of cognition we possess, every inferential framework we deploy, and every piece of evidence we examine is itself downstream of the system whose origins we are attempting to explain.
+These accounts are testimony, and I weigh them as testimony. They are documents of what people said that they encountered. What they describe fits the way that we come to know anything. Parts of the story, above all the life and execution of Jesus, are corroborated from outside the Bible. None of that proves a miracle, and the fit alone cannot authenticate the testimony, but together they are the evidence that the revelation account has to offer.
 
-This does not make internal inquiry irrational. It makes authoritative origin claims epistemically unwarranted. There is a difference between making claims about the internal workings of a system you inhabit and making claims about what preceded and originated that system. The first is legitimate. The second requires a vantage point that no human being possesses. The naturalist who confidently dismisses divinity as an origin is not making a scientific claim. He is making an implicit assertion to comprehensive knowledge of both the interior of the universe and whatever exists outside and prior to it. That is not a humble scientific posture. That is a claim approaching omniscience, deployed to rule out a question the claimant is structurally disqualified from answering.
+More to the point, he speaks. The people in these accounts do not work out who made the world by watching a storm. They are told, by someone who identifies himself and says that he made it. When God answers Job out of the whirlwind, the storm is only where the conversation takes place, and what Job learns about the foundation of the earth he learns from what is said to him.
 
-## The Singularity Does Not Escape This
+The Bible also explains why we can perceive him at all. We are made in his image, built to receive a revelation that we did not manufacture. A finite creature does not have to contain an infinite God in order to receive something true from him, which is also why our words for him always fall short.
 
-Some will appeal to cosmological models to close off this line of inquiry. If time itself began with the universe, the argument goes, then "before" and "outside" have no referent. There is nothing prior to the system because the system is the totality of what exists.
+## The Logos
 
-But this move requires exactly the vantage point it claims is unavailable. To assert that nothing exists outside the universe, you must first know what exists outside the universe. The claim is self-defeating.
+John's Gospel calls Christ the Logos, the Word through whom all things were made. God speaks and things come to be, and Christian teaching, drawing on the whole of Scripture, is that he made them from nothing, whereas we, bearing his likeness, make things from something. Our creativity reflects his and is different in kind, which accounts for the fact that we can rearrange nature endlessly and not once have we exceeded it.
 
-Beyond that, the singularity itself is a <abbr title="Existing but not necessarily so; something that depends on something else and did not have to exist">contingent</abbr> thing. It existed. It had properties. It occupied some relationship to whatever context permitted its existence. A singularity does not <abbr title="Account for or sustain its own existence without depending on anything outside itself">self-host</abbr>. It does not explain its own existence or account for the conditions that allowed it to be. Whatever the singularity was, it required a host, and that host is not something any human being, as an artifact of the singularity, has any epistemic access to. This is not a theological claim. It is a basic observation about contingent things. Anything that exists but did not have to exist requires an explanation for its existence. The singularity is such a thing, and no amount of internal investigation of the universe it produced can supply that explanation.
+It would also account for the fact that the universe is intelligible, and that reason and revelation agree. If both come from the same source, they should.
 
-## What This Means
+## Where It Ends
 
-Taken together, these observations produce a conclusion that is defensible on purely empirical and logical grounds, without importing theological assumptions.
+The Logos became flesh, a man that people could see, hear, and touch. He lived among us, died on a cross for our sins, and rose from the dead. When humans invent gods we amplify ourselves, whereas here the Creator of everything is executed as a criminal on behalf of the people who rebelled against him. To the best of my knowledge, that is not a story we tell when we are making gods up.
 
-Human beings possess an awareness of a transcendent God. That awareness cannot be attributed to human reorganization, because human reorganization has never produced a transcendent concept and demonstrably lacks the machinery to do so. Naturalism cannot account for the origin of the concept through its own terms. And no human being occupies the vantage point necessary to make authoritative claims about what did or did not originate the system in which we all reside.
+I haven't proven any of that to you. What I have done is make the case that belief in the God of the Bible is a reasonable response to the evidence that we have, and that the people who say that we made him up carry a burden of proof of their own. If that case holds, then the right response is to humble ourselves to faith in a creator that has made himself known to us time and time again.
 
-The concept of a transcendent God is therefore not the extraordinary claim in this conversation. It is the most epistemically coherent explanation for an awareness that cannot be otherwise accounted for.
-
-The extraordinary claim is the confident naturalist dismissal of divinity as an origin, issued from inside a system whose origins are not understood, using cognitive tools that are themselves artifacts of that system, by beings who have never once demonstrated the capacity to generate the concept they claim to have invented.
-
-## What Comes Next
-
-The twelve-part series that follows builds this argument in full. It examines the formation of language and thought, defines revelation and reorganization precisely, tests the limits of human creativity against the evidence, critiques the circular reasoning embedded in naturalist claims, and explores the Biblical record of God revealing himself to humanity through both sensory and spiritual means.
-
-The goal is not to demand belief. It is to demonstrate that belief in the God of the Bible is not an irrational retreat from evidence. It is, on careful examination, the most rationally defensible response to the evidence we actually have.
+The twelve posts that follow make the case in full.

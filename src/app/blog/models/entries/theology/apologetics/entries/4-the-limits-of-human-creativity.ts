@@ -4,13 +4,14 @@ import { uuid } from '@/app/utils/uuid';
 export const theLimitsOfHumanCreativityEntry: BlogEntry = {
   id: uuid(),
   publicationDate: { year: 2026, month: 2, day: 2 },
+  lastUpdatedDate: { year: 2026, month: 12, day: 27 },
   contentPath:
     '/blog/content/theology/apologetics/the-limits-of-human-creativity/content.md',
-  description: 'Why We Can Reorganize but Not Transcend',
+  description: 'What human creativity has been shown to do',
   path: '/theology/apologetics/the-limits-of-human-creativity',
   seoTitle: 'The Limits of Human Creativity - Math, Music, and Art',
   seoDescription:
-    'Why human creativity can reorganize nature but not transcend it, tested against mathematics, music, and art.',
+    'What human creativity has been shown to do: reorganize nature without exceeding it, tested against mathematics, music, and art.',
   tags: [
     'theology',
     'faith',
