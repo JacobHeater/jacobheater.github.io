@@ -22,7 +22,7 @@ And it leaves room for a reality that we did not produce. If nobody can show whe
 
 Another of the myths is that God is a "God of the gaps." On that view he is invoked to explain whatever science has not yet explained, and he shrinks every time science advances.
 
-That criticism would land if my argument depended on something that science has yet to explain. It depends on a pattern in what we know about ourselves, namely that everything we make can be traced to something that we were first given, and that pattern becomes better established with every invention.
+That criticism would land if my argument depended on something that science has yet to explain. It depends on a pattern in what we know about ourselves, namely that everything we make can be traced to something that we were first given, and I know of no exception to that pattern.
 
 There is also a question that science was never designed to close. The gaps that are now filled with empirical analysis have not dictated where the properties and behaviors of nature came from, only that we have observed them. We know a tremendous amount about how combustion works. The fact that there is such a thing as combustion, in a universe orderly enough to rely on, belongs to a different order of question.
 
@@ -30,7 +30,7 @@ God cannot be relegated to the gaps. He is found in the observation that humans 
 
 ## Leaving Room for Faith
 
-While the strength of the revelation and reorganization framework is in its observable claims, the acceptance of where it points is still a matter of personal belief and choice. The Bible is clear on the right to self-determination, even if that means being wrong. This framework is not intended to replace faith with <abbr title="The doctrine that all events are fixed in advance by prior causes">determinism</abbr>. The intention is to illuminate the logical basis for faith in God.
+While the strength of the revelation and reorganization framework is in its observable claims, the acceptance of where it points is still a matter of personal belief and choice. The Bible is clear that each person answers for his own response, even if that means being wrong. This framework is not intended to replace faith with <abbr title="The doctrine that all events are fixed in advance by prior causes">determinism</abbr>. The intention is to illuminate the logical basis for faith in God.
 
 The correlation of this framework with the God of the Bible is intentional, as it reflects my beliefs. However, it is not without support from the Bible itself. The Bible makes the case for a God who dwells with humans and who created humans in his spiritual likeness. It makes the case for a God who interacts with humans in a sensory fashion and in a spiritual fashion. It makes the case for a God who bestowed upon us a reflection of the Logos, which is demonstrated in our ability to reorganize nature in intelligible ways.
 

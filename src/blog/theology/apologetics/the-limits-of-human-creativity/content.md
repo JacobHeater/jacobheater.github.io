@@ -8,7 +8,7 @@ Whether mathematical truths exist independently of us is one of the oldest argum
 
 Look at how the strangest parts of mathematics were arrived at. Negative numbers extend counting in the other direction. Imaginary numbers come from asking what happens if a rule we already had is allowed to apply where it previously could not. Non-Euclidean geometry came from taking one of Euclid's <abbr title="Statements accepted as true without proof, used as starting points for reasoning">axioms</abbr> and denying it to see what followed. In every case someone took an existing system and extended it, negated part of it, or recombined it. That is reorganization.
 
-A proper way to test this lies in a simple question. Can abstract mathematics exist as a singular abstraction without the more fundamental elements that it is composed of? The answer is most assuredly no, because every abstraction in mathematics is defined in terms of simpler ones, and the chain ends in things like counting, collecting, and comparing, which we learned by doing them. Were this in any way false, then math itself would be transcendent.
+A proper way to test this lies in a simple question. Can abstract mathematics exist as a singular abstraction without the more fundamental elements that it is composed of? The answer is most assuredly no, because every abstraction in mathematics is defined in terms of simpler ones, and the chain ends in things like counting, collecting, and comparing, which we learned by doing them.
 
 The hardest case is infinity. Nobody has ever seen an infinite number of anything. Doesn't that prove we can conceive of things beyond our experience? I'll come back to it shortly, because the answer matters more than any other in this post.
 
@@ -48,7 +48,7 @@ That second possibility is the more interesting one, and it cuts in two directio
 
 ## An Invitation to Falsify
 
-If the pattern above is <abbr title="Shown to be false by evidence">falsified</abbr>, then the human mind has originated something with no source in nature, and humans are truly creators in the <abbr title="Relating to the fundamental nature of reality, beyond the physical">metaphysical</abbr> sense. So I'll extend an invitation, and I mean it sincerely.
+If the pattern above is <abbr title="Shown to be false by evidence">falsified</abbr>, then the human mind has originated something with no source in nature, and my argument is in real trouble. So I'll extend an invitation, and I mean it sincerely.
 
 Name a human creation, concrete or abstract, that cannot be traced back to revealed properties of the natural world or to earlier reorganizations of them. I am not asking for an invention that is clever, and there are thousands of those. I am asking for one whose parts did not come from anywhere.
 

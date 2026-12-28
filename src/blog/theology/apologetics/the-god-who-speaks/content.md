@@ -4,9 +4,9 @@ From here on I am going to quote a great many verses, so I should say what I thi
 
 The first is that they are documents. I said early on that writing is a snapshot of what was in someone's mind, and these are snapshots of what their authors said that they saw and heard. Whatever else is true of them, they are real evidence of what a people claimed to have encountered.
 
-The second is that what they describe fits the way that we come to know anything. If God made himself known, then we should expect to find a certain kind of record, in which someone acts, someone perceives it, and language preserves it, in encounters that the people did not arrange and could not control. I want to show you that this is the record we have. I worked that pattern out from birds and inventions before I quoted a verse, and the fit is part of why I judge revelation to be the better explanation. To be clear, a fit of that kind cannot authenticate the testimony, since an account can describe an ordinary-looking encounter and still be false.
+The second is that what they describe fits the way that we come to know anything. If God made himself known, then we should expect to find a certain kind of record, in which someone acts, someone perceives it, and language preserves it, in encounters that the people did not arrange and could not control. I want to show you that this is the record we have. I worked that pattern out from birds and inventions before I quoted a verse, and the fit is part of why I judge revelation to be the better explanation. Of course, a fit of that kind cannot authenticate the testimony. An invented account would also be written in the terms of ordinary experience, and I built the framework as a Christian, so the fit counts for less than I would like.
 
-The third is corroboration from outside the texts, and it varies a great deal. For some of the people and events there is a good deal of it, and for others there is little or none. It is strongest where the record ends, with Christ, and I'll come to it there.
+The third is corroboration from outside the texts, and it varies a great deal. For some of the people and events there is a good deal of it, and for others there is little or none. It is strongest where the record ends, with Christ, and I'll come to it in the final post.
 
 ## Two Possibilities
 
@@ -210,6 +210,22 @@ That is a storm, and it is worth setting it beside the other one. In my thunders
 
 To be clear, this demonstrates what the Biblical testimony claims, which is that this people's knowledge of God as the maker of everything was told to them. Whether that testimony is reliable is a separate question, and quoting it does not settle it. Historians argue about when these texts were written, and most of them date this part of Isaiah to the exile in Babylon. What I am pointing to is the kind of claim that is being made.
 
+## The Same Questions for Everyone
+
+I said two posts ago that the people of the Bible are not the only ones who say that their religion was given to them. So here is what I would ask of any such account, the Bible's included.
+
+1. Does it describe an encounter with someone, or a conclusion that somebody reached?
+2. Does the one encountered speak and say who he is?
+3. Does he identify himself as the author of the natural order, and not only as a power within it?
+4. Does the way that the knowledge was received look like the way that we come to know anything else?
+5. Is the account an independent one, with testimony that can be weighed, or did it arise where the idea was already available?
+
+Several traditions do well on some of these, and none of them should be waved away. In the Bhagavad Gita, Krishna speaks in the first person and calls himself the origin of all. That is a personal God who says who he is, and it owes nothing to the Bible. Where it differs is on the third question. As the Gita is usually read, the world comes forth from him and returns to him, and is his body or his manifestation, which is a different relationship from an author to something that he made and that is not himself. Zoroaster's hymns call Ahura Mazda the creator of all things, although in the hymn best known for it, it is the prophet who puts the questions to him, and the answer is left implied. The Quran presents one transcendent Creator who speaks. On the last question, the Quran came six centuries after the New Testament and identifies its God as the God of Abraham, so by its own account it is not a separate origin of the idea. Zoroaster's dates are uncertain by centuries, so nobody can say with confidence who came first. Coming first would not show who borrowed from whom in any case, or who was right, and that caution applies to the Bible as much as to anyone. Israel shared imagery and literary forms with its neighbors, and scholars disagree about how the names El and Yahweh are related. Sharing a form is a different thing from deriving a theology, but it has to be argued and not assumed, in both directions.
+
+This comparison has a cost, and it should be stated. If those other accounts are human compositions, then people got a good part of the way there without help, and what my argument stands on is narrower than it may have sounded. If they preserve something real, then the Bible is not the only place where he has been heard. I hold the comparison knowing that.
+
+My judgment, to the best of my knowledge, is that the Biblical account answers those five questions together better than the alternatives that I know of. I hold that as a comparison and not as a claim that the Bible is unique on every count.
+
 ## Which God Is This?
 
 These passages answer the question I started with. The God of the Bible is the second kind. In the Garden, God dwelt with Adam and Eve, and they heard him walking and heard his voice. His voice came from the whirlwind and from heaven, and he appeared in fire that did not consume.
@@ -224,4 +240,4 @@ To be clear, power over nature is not transcendence, as I argued two posts ago. 
 
 Given that ideas have ancestors, and that the invention account still owes the three steps that I laid out two posts ago, nobody has shown that humans produced the idea of the author of the natural order from their own resources. Asserting otherwise with nothing to show for it is <abbr title="An opinion formed on incomplete information; a guess">conjecture</abbr>. These accounts, by contrast, say where the information came from.
 
-Sensory revelation is not the only way that God has made himself known. Scripture also testifies to dreams, visions, and a still small voice, and that is where I'll turn next.
+Sensory revelation is not the only way that God has made himself known. Scripture also testifies to dreams, visions, and a low whisper, and that is where I'll turn next.

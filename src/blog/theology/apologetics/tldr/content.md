@@ -32,7 +32,7 @@ The stronger reply is that people see agents behind events. A wicked man is stru
 
 1. **Scope.** The storm shows a power that I cannot resist and an authority over storms. It shows nothing about unlimited power or authority over everything, because failing to see an agent's limits tells me nothing about whether he has any. The gods that everyone agrees were invented look like Zeus and Superman, who are extraordinary residents of a world that was there before them.
 2. **Convergence.** Even granting, for the sake of argument, that we could reach unlimited knowledge and unlimited power by negation, nothing about negation requires them to belong to one personal being. If the subject came first, their unity needs no explanation.
-3. **Authorship.** Even granting both, storms happen inside a world that already exists. Universes do not appear when lightning strikes. Calling him "the maker of everything" does not close the gap, because every making that we know is a rearranging, and "everything" only widens the scope. At what point does jurisdiction over reality become authorship of reality?
+3. **Authorship.** Even granting both, storms happen inside a world that already exists. Universes do not appear when lightning strikes. Calling him "the maker of everything" does not close the gap by itself, because every making that we know is a rearranging, "everything" only widens the scope, and nobody has shown why anyone would reach past that unprompted. At what point does jurisdiction over reality become authorship of reality?
 
 Each of these survives my conceding the one before it. To be clear, I am granting those steps for the sake of argument, and I am not saying that anyone has shown them to have happened.
 
@@ -54,7 +54,7 @@ Carl Sagan popularized the saying that extraordinary claims require extraordinar
 
 ## How God Made Himself Known
 
-If God is a revelation, the next question is how he revealed himself. The Bible records him doing so in ways that people perceived with their senses. He was heard walking in the Garden, and his voice came from the burning bush, from the whirlwind, and from heaven. It also records him speaking through dreams, visions, and a still small voice. In none of these accounts is the human being in control of the encounter.
+If God is a revelation, the next question is how he revealed himself. The Bible records him doing so in ways that people perceived with their senses. He was heard walking in the Garden, and his voice came from the burning bush, from the whirlwind, and from heaven. It also records him speaking through dreams, visions, and a low whisper. In none of these accounts is the human being in control of the encounter.
 
 These accounts are testimony, and I weigh them as testimony. They are documents of what people said that they encountered. What they describe fits the way that we come to know anything. Parts of the story, above all the life and execution of Jesus, are corroborated from outside the Bible. None of that proves a miracle, and the fit alone cannot authenticate the testimony, but together they are the evidence that the revelation account has to offer.
 

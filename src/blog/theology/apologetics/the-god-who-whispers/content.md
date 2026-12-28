@@ -1,4 +1,4 @@
-In the last post we saw God make himself known through the senses. Throughout the Biblical text there is a second way that God communicates, and it does not go through the eyes or the ears. He speaks in dreams, in visions, and in a voice so quiet that it barely qualifies as sound.
+In the last post we saw God make himself known through the senses. Throughout the Biblical text there is a second way that God communicates, and most of it does not go through the eyes or the ears. He speaks in dreams, in visions, and in a voice so quiet that it barely qualifies as sound.
 
 To be fair, a dream about God is still a dream, and I am not offering dreams as proof of anything. Interestingly, Scripture is aware of the problem, and in at least one case builds a test for it.
 
@@ -96,7 +96,7 @@ _'And he became hungry and wanted something to eat, but while they were preparin
 
 _Acts 10:10-16 ESV_
 
-What interests me about this account is that there are two visions, given to two men in two different towns who had never met, and the visions fit together. Cornelius is told where to find a man named Peter and whose house he is staying in. Peter is prepared for visitors that he would otherwise have turned away. Neither man had the information that the other was given. Like the dream in Daniel, it is the kind of detail that is hard to attribute to imagination, because imagination only has access to what a person already knows.
+What interests me about this account is that there are two visions, given to two men in two different towns who had never met, and the visions fit together. Cornelius is told where to find a man named Peter and whose house he is staying in. Peter is prepared for visitors that he would otherwise have turned away. Neither man had the information that the other was given. Like the dream in Daniel, as told, it is the kind of detail that is hard to attribute to imagination, because imagination only has access to what a person already knows.
 
 ## Spiritual Awareness
 
@@ -114,8 +114,8 @@ On the Bible's own account, the fact that some people in the audience could perc
 
 ## The Dualistic Nature of Humans
 
-In these passages, God communicates with his creation through dreams, visions, and an inner voice, which is distinctly different from the booming voice that audiences are documented as having heard like thunder. This is consistent with the <abbr title="Having two parts or aspects; here, both physical and spiritual">dualistic</abbr> nature of humans and, more importantly, it shows a God who is not limited to the physical realm to communicate with humans, and who ultimately chooses how he communicates with us.
+In these passages, God communicates with his creation through dreams, visions, and a whisper, which is distinctly different from the booming voice that audiences are documented as having heard like thunder. This is consistent with the <abbr title="Having two parts or aspects; here, both physical and spiritual">dualistic</abbr> nature of humans and, more importantly, it shows a God who is not limited to the physical realm to communicate with humans, and who ultimately chooses how he communicates with us.
 
-Humans, being made in the image of God, are able to perceive God because God created us in his likeness. This doesn't mean that we are God, but we have a unique connection to our creator in that we bear his likeness. This is a spiritual connection. God chose humans to bear his likeness, and since God is transcendent, we bear the ability to perceive the transcendent. This fits what I have argued, in that we have not been shown to be able to reorganize natural phenomena into God, and yet we have an awareness of him. God sometimes chooses to reveal himself to us through physical means, and many documented cases exist where he communicates with his creation through spiritual means.
+God sometimes chooses to reveal himself to us through physical means, and Scripture records many cases where he communicates with his creation through spiritual means.
 
 Why we can perceive him at all is a question that I have only touched on, and it is the subject of the next post.

@@ -22,7 +22,7 @@ Look at the range of that first entry. Logos is something said, including the th
 
 ## The Word John Chose
 
-To be clear, Greek philosophy records the concept of the Logos much earlier than the coming of Christ. Around six hundred years before John wrote, Heraclitus was using the word for the rational principle that orders the universe, and the Stoics later built a good part of their philosophy on it. To a Greek reader, the Logos was the reason that the world makes sense.
+Greek philosophy records the concept of the Logos much earlier than the coming of Christ. Around six hundred years before John wrote, Heraclitus was using the word for the rational principle that orders the universe, and the Stoics later built a good part of their philosophy on it. To a Greek reader, the Logos was the reason that the world makes sense.
 
 So why does John take such liberties as to attach Christ to this ancient idea? A reader who has followed this series might put it more sharply. Isn't John doing exactly what I said humans always do? He took an existing concept and applied it to something new, and I have been calling that reorganization.
 
@@ -72,7 +72,7 @@ I owe the same standard to the Egyptian accounts that I mentioned earlier. Water
 
 ## Making Things from What Exists
 
-Through the concept of revelation and reorganization, we can see that bringing something into existence from nothing, as the Christian doctrine of creation holds that God did, is unique to our transcendent creator. However, we also see that God grants humans the ability to leverage the properties and behaviors of nature to our advantage.
+The framework shows that we have never brought something into existence from nothing. Christian doctrine holds that God did. However, we also see that God grants humans the ability to leverage the properties and behaviors of nature to our advantage.
 
 _'And God blessed them. And God said to them, "Be fruitful and multiply and fill the earth and subdue it, and have dominion over the fish of the sea and over the birds of the heavens and over every living thing that moves on the earth."'_
 
@@ -92,7 +92,7 @@ _a primitive root; to increase (in whatever respect):--(bring in) abundance (X -
 
 This command from God, which goes on to tell us to subdue the earth and have dominion over it, instructs humans to use the properties and behaviors of the nature that we live in to our benefit, and to use God's resources efficiently. Notice that God never grants us permission to become mini-gods who can usurp nature and create new universes.
 
-From the very outset in Genesis we can see that God only gives us the ability to reorganize nature in ways that we can be fruitful from. Nothing in it grants us the means to transcend the natural order. More importantly, the same Logos that God used to speak things into existence is the Logos that is reflected in each and every person when we reorganize nature to our advantage.
+From the very outset in Genesis we can see that God only gives us the ability to reorganize nature in ways that we can be fruitful from. Nothing in it grants us the means to transcend the natural order. More importantly, the same Logos through whom God spoke things into existence is the Logos that is reflected in each and every person when we reorganize nature to our advantage.
 
 ## A Difference in Kind
 
@@ -126,7 +126,7 @@ It has not, for a reason that I gave when I described epistemological robbery. B
 
 And if God is the Logos, it should hold together. If the rational order of the world and the revelation of God come from the same source, then logic will harmonize with what has been disclosed. The agreement between reason and revelation is what Christian theology predicts.
 
-To be fair, this proves nothing by itself. Interestingly, and perhaps ironically, it leaves the skeptic unable to complain that theology is unreasonable, and equally unable to complain that because it is reasonable we must have reasoned it up.
+This proves nothing by itself. Interestingly, and perhaps ironically, it leaves the skeptic unable to complain that theology is unreasonable, and equally unable to complain that because it is reasonable we must have reasoned it up.
 
 ## Christ's Authority over Nature
 
@@ -166,15 +166,15 @@ Read together with the opening of John, the claim is that the one who told the s
 
 ## The Divinity of Christ
 
-Throughout the Gospels, many miracles of Christ are documented which display his authority over the laws of nature. He healed lepers, the lame, and the blind. People were healed at the touch of his garment. He raised the dead and turned water into wine. He did this in ways that defied our understanding of nature, and the people who were there perceived it with their senses. This testimony, along with the testimony of those who said that they saw him risen in the body, indicates that Christ was not constrained by the properties and behaviors of nature, a constraint that every other human mind and body is obviously under.
+Throughout the Gospels, many miracles of Christ are documented which display his authority over the laws of nature. He healed lepers, the lame, and the blind. People were healed at the touch of his garment. He raised the dead and turned water into wine. He did this in ways that defied our understanding of nature, and the people who were there perceived it with their senses. This testimony, along with the testimony of those who said that they saw him risen in the body, indicates that Christ exercised an authority over the properties and behaviors of nature that no other human being has.
 
 Many wonder how God could be human and God at the same time. It is quite a profound question. Given the limitations of the human mind in constructing transcendent realities, it is only natural that this would defy our understanding. However, the reality of it being so is not predicated on our understanding of it. This is a fundamental property of revelation in this framework. Something that is revealed to us is not made true by our awareness of it. I said earlier that a finite mind which encounters a transcendent subject should expect to come away with an incomplete representation of him, and the incarnation is where that expectation is tested the hardest. We can state it, and I don't believe that anyone has ever fully comprehended it.
 
 Many examples demonstrate that human understanding doesn't dictate the laws of nature. Human understanding only gives names to natural phenomena. Trees, rocks, water, and animals would still exist in the absence of our naming or understanding them. To suggest that our consciousness breathes life into the animal kingdom, or gives mass to rocks and trees, would place humans squarely in the realm of creators of matter. We have ample evidence against that and none for it.
 
-Even if we don't accept the eyewitness and Gospel accounts of Christ's command over nature, the idea of a transcendent God still needs a source, and I have argued that we have not been shown to be it. Even if we don't accept the personhood of Christ, the account of God in the Garden in Genesis has him making himself perceptible to humans, and nothing suggests that he cannot do so any time he wants.
+Even if we don't accept the Gospel accounts of Christ's command over nature, the idea of a transcendent God still needs a source, and I have argued that we have not been shown to be it. Even if we don't accept the divinity of Christ, the account of God in the Garden in Genesis has him making himself perceptible to humans, and nothing suggests that he cannot do so any time he wants.
 
-The improbability of Christ's divinity based on human understanding is not a compelling case against it. Our ability to conceive of his full divinity and full humanity is not necessary for it to be so. If our awareness of the transcendent is not of our own making, then we are in no position to impose our empirical or <abbr title="Relating to the theory of knowledge and how we know things">epistemological</abbr> expectations on it. The claim that humans can reorganize abstract concepts into the idea of a transcendent God remains unsubstantiated. Christ's divinity, like the idea of God itself, is better understood as something revealed than as something that we worked out.
+The improbability of Christ's divinity based on human understanding is not a compelling case against it. Our ability to conceive of his full divinity and full humanity is not necessary for it to be so. If our awareness of the transcendent is not of our own making, then our difficulty in comprehending it is not evidence against it, although the testimony still has to be weighed like any other. The claim that humans can reorganize abstract concepts into the idea of the transcendent Creator remains unsubstantiated. Christ's divinity, like the idea of God itself, is better understood as something revealed than as something that we worked out.
 
 ## The Word Made Flesh
 
@@ -192,8 +192,8 @@ _'No one has ever seen God; God the only Son, who is at the Father's side, he ha
 
 _John 1:18 ESV_
 
-A comparison is worth making here, with the caution that I am no authority on the text. In the eleventh chapter of the Bhagavad Gita, Arjuna asks to see Krishna's divine form, and Krishna tells him that he cannot see it with his own eyes and gives him divine sight for the purpose. To be fair, most of the Gita is an ordinary conversation between the two of them, and the Bible has extraordinary visions of its own, so I don't want to make too much of the contrast. In that scene, though, the disclosure requires that the recipient be given a capacity that he does not ordinarily have. In the Gospels it goes the other way. The Creator takes on human nature, and he can be seen with ordinary eyes, heard with ordinary ears, and touched. Recognizing who he was is another matter. Plenty of people saw him and did not believe, and the New Testament itself says that this recognition is given by God. The man himself was as available to the senses as any other man.
+Compare the eleventh chapter of the Bhagavad Gita. Arjuna asks to see Krishna's divine form, and Krishna tells him that he cannot see it with his own eyes and gives him divine sight for the purpose. Of course, most of the Gita is an ordinary conversation between the two of them, and the Bible has extraordinary visions of its own. However, in that scene the disclosure requires that the recipient be given a capacity that he does not ordinarily have. In the Gospels it goes the other way. The Creator takes on human nature, and he can be seen with ordinary eyes, heard with ordinary ears, and touched. Recognizing who he was is another matter. Plenty of people saw him and did not believe, and the New Testament itself says that this recognition is given by God. The man himself was as available to the senses as any other man.
 
 Earlier I argued that when humans invent gods, we amplify. We take a man and turn him up until he is stronger, wiser, and harder to kill. The <abbr title="God taking on human flesh in the person of Jesus Christ">incarnation</abbr> runs in the opposite direction. The Creator takes on hunger and fatigue, and he ends up on a Roman cross. Paul admitted that this was a stumbling block to Jews and folly to Gentiles (1 Corinthians 1:23). It was not what anyone was hoping for in a god.
 
-To be fair, mythology has gods who suffer and die. Osiris is murdered, and Baldr is killed. What I cannot find is the sole Creator of everything submitting to execution as a criminal, under a named Roman governor, on behalf of the people who rebelled against him. This is not proof, but it most assuredly does not look like the gods that we know how to make.
+Of course, mythology has gods who suffer and die. Osiris is murdered, and Baldr is killed. What I cannot find is the sole Creator of everything submitting to execution as a criminal, under a named Roman governor, on behalf of the people who rebelled against him. This is not proof, but it most assuredly does not look like the gods that we know how to make.
