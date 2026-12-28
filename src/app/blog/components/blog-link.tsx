@@ -25,8 +25,8 @@ export function BlogTagLink({ tag }: { tag: string }) {
   return (
     <Link
       href={`/blog/tag/${tag}`}
-      className="group not-prose inline-flex items-center rounded-full border border-border px-2.5 py-0.5 hover:border-border-strong hover:bg-surface transition-colors duration-150">
-      <span className="text-xs font-medium text-muted group-hover:text-foreground transition-colors duration-150">
+      className="group not-prose inline-flex items-center rounded-full border border-border px-2.5 py-0.5 hover:border-primary hover:bg-primary-soft transition-colors duration-150">
+      <span className="text-xs font-medium text-muted group-hover:text-primary transition-colors duration-150">
         {tag}
       </span>
     </Link>

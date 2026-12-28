@@ -3,6 +3,14 @@ import { BlogRendererCommon } from './blog-renderer-common';
 import { blogEntryErd } from '../models/blog-map';
 import { DividerBar } from '@/app/components/divider-bar';
 import { BlogTagLink } from './blog-link';
+import { BlogPdfExport } from './blog-pdf-export';
+import { toBlogPdfEntry } from '../models/blog-pdf';
+import { BlogStickyNav } from './blog-sticky-nav';
+
+/** `id` of an entry's article on the series page, for the sticky bar. */
+function sectionId(entry: BlogEntry) {
+  return `entry${entry.path.replace(/\//g, '-')}`;
+}
 
 interface BlogRendererProps {
   blog: BlogEntry;
@@ -16,15 +24,29 @@ export function BlogSeriesRenderer({
   contents,
 }: BlogRendererProps) {
   const tags = blogEntryErd.getDistinctTagsForSelfAndDescendants(blog);
+  const pdfEntries = [blog, ...blogChildren].map(toBlogPdfEntry);
+  const sections = [blog, ...blogChildren].map((entry, index) => ({
+    id: sectionId(entry),
+    title: entry.title,
+    context:
+      index === 0
+        ? `${blog.title} series`
+        : `${blog.title} series · ${index} of ${blogChildren.length}`,
+  }));
 
   return (
     <div>
+      <BlogStickyNav title={blog.title} sections={sections} />
       <h1 className="text-3xl my-10 text-center font-bold tracking-tight">
         You are reading the{' '}
         <span className="text-[var(--accent)]">{blog.title}</span>
         {'  series'}
       </h1>
+      <div className="-mt-4 mb-10 flex justify-center">
+        <BlogPdfExport entries={pdfEntries} series />
+      </div>
       <BlogRendererCommon
+        id={sectionId(blog)}
         blog={blog}
         blogChildren={blogChildren}
         headingLevel={2}
@@ -36,6 +58,7 @@ export function BlogSeriesRenderer({
             className="mt-10"
             dividerBar={true}
             backArrow={false}
+            id={sectionId(child)}
             blog={child}
             headingLevel={2}
             content={contents[child.contentPath]}
@@ -57,6 +80,12 @@ export function BlogSeriesRenderer({
             ))}
           </div>
         </div>
+        <BlogPdfExport
+          entries={pdfEntries}
+          series
+          variant="section"
+          className="mt-10"
+        />
       </div>
     </div>
   );

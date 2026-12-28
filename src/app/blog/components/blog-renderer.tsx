@@ -1,11 +1,13 @@
-import Link from 'next/link';
-import { ChevronLeft, ChevronRight } from '@mui/icons-material';
 import { RenderTree } from './blog-tree-renderer';
 import { BlogEntry } from '../models/blog-entry';
 import { blogEntryErd } from '../models/blog-map';
 import { DividerBar } from '@/app/components/divider-bar';
 import { BlogLink, BlogTagLink } from './blog-link';
 import { BlogRendererCommon } from './blog-renderer-common';
+import { BlogPdfExport } from './blog-pdf-export';
+import { toBlogPdfEntry } from '../models/blog-pdf';
+import { BlogSeriesPager } from './blog-series-pager';
+import { BlogStickyNav } from './blog-sticky-nav';
 
 interface BlogRendererProps {
   blog: BlogEntry;
@@ -22,13 +24,27 @@ export function BlogRenderer({ blog, content }: BlogRendererProps) {
   const previous = index > 0 ? siblings[index - 1] : null;
   const next =
     index >= 0 && index < siblings.length - 1 ? siblings[index + 1] : null;
+  const pdfEntries = [toBlogPdfEntry(blog)];
 
   return (
     <div>
+      <BlogStickyNav
+        title={blog.title}
+        context={
+          blogParent && index >= 0
+            ? `${blogParent.title} · ${index + 1} of ${siblings.length}`
+            : undefined
+        }
+        previous={
+          previous && { href: `/blog${previous.path}`, title: previous.title }
+        }
+        next={next && { href: `/blog${next.path}`, title: next.title }}
+      />
       <BlogRendererCommon
         blog={blog}
         blogChildren={blogChildren || []}
         seriesButton={true}
+        actions={<BlogPdfExport entries={pdfEntries} />}
         content={content}
       />
       <div className="my-10 flex items-center">
@@ -39,6 +55,7 @@ export function BlogRenderer({ blog, content }: BlogRendererProps) {
           ))}
         </div>
       </div>
+      <BlogPdfExport entries={pdfEntries} variant="section" />
       {blogChildren && (
         <div>
           <DividerBar
@@ -71,55 +88,14 @@ export function BlogRenderer({ blog, content }: BlogRendererProps) {
           </div>
         </div>
       )}
-      {(previous || next) && (
-        <div className="mt-12 pt-8 border-t border-[var(--border)]">
-          <div className="text-xs font-medium text-muted mb-4 uppercase tracking-wide">
-            Continue Reading
-          </div>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-            {previous ? (
-              <Link
-                prefetch={true}
-                href={`/blog${previous.path}`}
-                className="group relative flex items-center gap-4 p-5 rounded-xl border border-border hover:border-border-strong hover:bg-surface transition-colors duration-150">
-                <div className="flex-shrink-0 w-10 h-10 rounded-full bg-surface flex items-center justify-center">
-                  <ChevronLeft className="w-6 h-6 text-muted group-hover:text-foreground transition-colors duration-150" />
-                </div>
-                <div className="min-w-0 flex-1">
-                  <div className="text-xs font-medium text-[var(--muted)] mb-1">
-                    Previous
-                  </div>
-                  <div className="font-semibold text-[var(--foreground)] truncate">
-                    {previous.title}
-                  </div>
-                </div>
-              </Link>
-            ) : (
-              <div />
-            )}
-
-            {next ? (
-              <Link
-                prefetch={true}
-                href={`/blog${next.path}`}
-                className="group relative flex items-center gap-4 p-5 rounded-xl border border-border hover:border-border-strong hover:bg-surface transition-colors duration-150 md:flex-row-reverse md:text-right">
-                <div className="flex-shrink-0 w-10 h-10 rounded-full bg-surface flex items-center justify-center">
-                  <ChevronRight className="w-6 h-6 text-muted group-hover:text-foreground transition-colors duration-150" />
-                </div>
-                <div className="min-w-0 flex-1">
-                  <div className="text-xs font-medium text-[var(--muted)] mb-1">
-                    Next
-                  </div>
-                  <div className="font-semibold text-[var(--foreground)] truncate">
-                    {next.title}
-                  </div>
-                </div>
-              </Link>
-            ) : (
-              <div />
-            )}
-          </div>
-        </div>
+      {blogParent && (previous || next) && (
+        <BlogSeriesPager
+          seriesTitle={blogParent.title}
+          index={index}
+          total={siblings.length}
+          previous={previous}
+          next={next}
+        />
       )}
     </div>
   );
