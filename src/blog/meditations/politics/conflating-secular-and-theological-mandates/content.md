@@ -106,8 +106,8 @@ root cause is the same: outsourcing your thinking and personal responsibility to
 a higher power, even if that power is human.
 
 The Christian can make the case that the government is much more efficient at
-feeding the homeless than I am individually. But that case is wrong.
-Decentralization is always more efficient and less prone to error than
+feeding the homeless than any one person is individually. But that case is
+wrong. Decentralization is always more efficient and less prone to error than
 centralization. That's why the church, being a decentralized system, is much
 more effective at meeting the needs of the community than the state and federal
 governments. Churches know their communities best. But that would put you, if
