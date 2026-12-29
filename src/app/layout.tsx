@@ -65,6 +65,12 @@ const themeInitScript = `
 })();
 `;
 
+// Cloudflare Web Analytics: cookieless page views. The site token is public by
+// design, and Cloudflare only accepts beacons from jacobheater.com.
+const cloudflareBeaconConfig = JSON.stringify({
+  token: '7317cc14d775487fa2497d0ecdb02e62',
+});
+
 export default function RootLayout({
   children,
 }: Readonly<{
@@ -78,6 +84,13 @@ export default function RootLayout({
         className={`antialiased bg-background text-foreground relative flex flex-col min-h-[calc(100vh-74px)] dark print:m-0 print:p-0`}>
         <script dangerouslySetInnerHTML={{ __html: themeInitScript }} />
         <LayoutClient>{children}</LayoutClient>
+        {process.env.NODE_ENV === 'production' && (
+          <script
+            defer
+            src="https://static.cloudflareinsights.com/beacon.min.js"
+            data-cf-beacon={cloudflareBeaconConfig}
+          />
+        )}
       </body>
     </html>
   );
