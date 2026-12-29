@@ -24,6 +24,8 @@ import {
   whyWouldINotSufferEntry,
   aBlankSlateEntry,
   resistanceIsFutileEntry,
+  politicsEntry,
+  conflatingSecularAndTheologicalMandatesEntry,
 } from './entries/meditations/entries';
 
 interface BlogEntryRelationship {
@@ -143,12 +145,19 @@ blogEntryErd.defineRelationship(apologeticsEntry, [
   godChoseUsEntry,
 ]);
 
-blogEntryErd.defineRelationship(meditationsEntry, [sufferingEntry]);
+blogEntryErd.defineRelationship(meditationsEntry, [
+  sufferingEntry,
+  politicsEntry,
+]);
 
 blogEntryErd.defineRelationship(sufferingEntry, [
   whyWouldINotSufferEntry,
   aBlankSlateEntry,
   resistanceIsFutileEntry,
+]);
+
+blogEntryErd.defineRelationship(politicsEntry, [
+  conflatingSecularAndTheologicalMandatesEntry,
 ]);
 
 export const blogFlatMap: Array<BlogEntry> = blogEntryErd.getAllEntries();
