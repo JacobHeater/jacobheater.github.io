@@ -60,3 +60,27 @@ export const resistanceIsFutileEntry: BlogEntry = {
   contentPath: '/blog/content/meditations/suffering/resistance-is-futile/content.md',
   tags: ['suffering', 'christianity', 'faith', 'meditation', 'surrender'],
 };
+
+export const politicsEntry: BlogEntry = {
+  id: uuid(),
+  publicationDate: { year: 2026, month: 12, day: 28 },
+  title: 'Politics',
+  path: '/meditations/politics',
+  seoTitle: 'Politics - Christian Meditations on Faith and Government',
+  description: 'Christian meditations on politics, government, and faith.',
+  contentPath: '/blog/content/meditations/politics/content.md',
+  tags: ['politics', 'christianity', 'theology', 'faith'],
+};
+
+export const conflatingSecularAndTheologicalMandatesEntry: BlogEntry = {
+  id: uuid(),
+  publicationDate: { year: 2026, month: 12, day: 28 },
+  title: 'Conflating Secular and Theological Mandates',
+  path: '/meditations/politics/conflating-secular-and-theological-mandates',
+  seoTitle: 'Conflating Secular and Theological Mandates',
+  description:
+    'A Christian perspective on personal responsibility and hiding behind politics.',
+  contentPath:
+    '/blog/content/meditations/politics/conflating-secular-and-theological-mandates/content.md',
+  tags: ['politics', 'christianity', 'faith', 'theology', 'meditation'],
+};
